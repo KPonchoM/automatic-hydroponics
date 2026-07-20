@@ -24,8 +24,8 @@
     </li>
   </results>
   <autoExtract>true</autoExtract>
-  <sustainerWhenWorking>true</sustainerWhenWorking>
-  <sustainerDef>Recipe_CookMeal</sustainerDef>
+
+
 </PipeSystem.ProcessDef>
 
 <!--Onion-->
@@ -51,8 +51,8 @@
     </li>
   </results>
   <autoExtract>true</autoExtract>
-  <sustainerWhenWorking>true</sustainerWhenWorking>
-  <sustainerDef>Recipe_CookMeal</sustainerDef>
+
+
 </PipeSystem.ProcessDef>
 
 <!--Pumpkin-->
@@ -78,8 +78,8 @@
     </li>
   </results>
   <autoExtract>true</autoExtract>
-  <sustainerWhenWorking>true</sustainerWhenWorking>
-  <sustainerDef>Recipe_CookMeal</sustainerDef>
+
+
 </PipeSystem.ProcessDef>
 
 <!--Pepper-->
@@ -105,8 +105,8 @@
     </li>
   </results>
   <autoExtract>true</autoExtract>
-  <sustainerWhenWorking>true</sustainerWhenWorking>
-  <sustainerDef>Recipe_CookMeal</sustainerDef>
+
+
 </PipeSystem.ProcessDef>
 
 <!--Peas-->
@@ -132,8 +132,8 @@
     </li>
   </results>
   <autoExtract>true</autoExtract>
-  <sustainerWhenWorking>true</sustainerWhenWorking>
-  <sustainerDef>Recipe_CookMeal</sustainerDef>
+
+
 </PipeSystem.ProcessDef>
 
 <!--Eggplant-->
@@ -159,8 +159,8 @@
     </li>
   </results>
   <autoExtract>true</autoExtract>
-  <sustainerWhenWorking>true</sustainerWhenWorking>
-  <sustainerDef>Recipe_CookMeal</sustainerDef>
+
+
 </PipeSystem.ProcessDef>
 
 <!--Cabbage-->
@@ -186,8 +186,8 @@
     </li>
   </results>
   <autoExtract>true</autoExtract>
-  <sustainerWhenWorking>true</sustainerWhenWorking>
-  <sustainerDef>Recipe_CookMeal</sustainerDef>
+
+
 </PipeSystem.ProcessDef>
 
 <!--Beet-->
@@ -213,8 +213,8 @@
     </li>
   </results>
   <autoExtract>true</autoExtract>
-  <sustainerWhenWorking>true</sustainerWhenWorking>
-  <sustainerDef>Recipe_CookMeal</sustainerDef>
+
+
 </PipeSystem.ProcessDef>
 
 <!--Tomato-->
@@ -240,7 +240,7 @@
     </li>
   </results>
   <autoExtract>true</autoExtract>
-  <sustainerWhenWorking>true</sustainerWhenWorking>
-  <sustainerDef>Recipe_CookMeal</sustainerDef>
+
+
 </PipeSystem.ProcessDef>
 </Defs>

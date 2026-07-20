@@ -24,8 +24,8 @@
     </li>
   </results>
   <autoExtract>true</autoExtract>
-  <sustainerWhenWorking>true</sustainerWhenWorking>
-  <sustainerDef>Recipe_CookMeal</sustainerDef>
+
+
 </PipeSystem.ProcessDef>
 
 </Defs>

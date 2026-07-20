@@ -9,6 +9,7 @@
 		<li IfModActive="argon.meatleaf">1.6/Mods/Meatleaf</li>
 		<li IfModActive="vanillaexpanded.vplantse">1.6/Mods/VPE</li>
 		<li IfModActive="lingluo.giantcrop">1.6/Mods/GiantCrops</li>
+		<li IfModActive="vanillaexpanded.gravship">1.6/Mods/VGE</li>
 	</v1.6>	
 </loadFolders>
 

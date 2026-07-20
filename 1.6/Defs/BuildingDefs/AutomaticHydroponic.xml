@@ -21,6 +21,8 @@ One auto hydroponic is equal to eight hydroponics working all day and all night.
 <wipesPlants>true</wipesPlants>
   <passability>Standable</passability>
     <size>(3,3)</size>
+    <hasInteractionCell>True</hasInteractionCell>
+		<interactionCellOffset>(0,0,-2)</interactionCellOffset>
   <statBases>
     <MaxHitPoints>500</MaxHitPoints>
     <Flammability>0.1</Flammability>
@@ -110,6 +112,9 @@ One auto hydroponic is equal to eight hydroponics working all day and all night.
         <!--Erin's Hot Drinks-->
         <li MayRequire="erin.hotdrink">AutoHydroponic_EHDCoffee</li>
         <li MayRequire="erin.hotdrink">AutoHydroponic_EHDTea</li>
+        <!--VGE-->
+        <li MayRequire="vanillaexpanded.gravship">AutoHydroponic_VGEOxyalgae</li>
+        <li MayRequire="vanillaexpanded.gravship">AutoHydroponic_VGEOxyalgaeNetwork</li>
       </processes>
       <progressBarOffset>(0,0,-0.5)</progressBarOffset>
       <inProgressTexture>WorkingAutoHydroponic</inProgressTexture>
@@ -131,6 +136,9 @@ One auto hydroponic is equal to eight hydroponics working all day and all night.
       </li>
       <li Class="PipeSystem.CompProperties_Resource" MayRequire="vanillaexpanded.vchemfuele">
         <pipeNet MayRequire="vanillaexpanded.vchemfuele">VCHE_ChemfuelNet</pipeNet>
+      </li>
+      <li Class="PipeSystem.CompProperties_Resource" MayRequire="vanillaexpanded.gravship">
+        <pipeNet MayRequire="vanillaexpanded.gravship">VGE_OxygenNet</pipeNet>
       </li>
       <li Class="PipeSystem.CompProperties_Resource" MayRequire="vanillaracesexpanded.android,kongkim.farmableneutroamine">
         <pipeNet MayRequire="vanillaracesexpanded.android,kongkim.farmableneutroamine">VREA_NeutroamineNet</pipeNet>
@@ -154,7 +162,6 @@ One auto hydroponic is equal to eight hydroponics working all day and all night.
 <ThingDef ParentName="BuildingBase">
   <defName>SmallAutoHydroponic</defName>
   <label>small auto hydroponic</label>
-  <rotatable>false</rotatable>
   <description>A small automatic hydroponics bay that can grow various plants without the help of a person, instead utilizing mechanical saws and growers. Plants are grown deep in the ground, causing them to be resistant to temperature and toxicity, special gene modding allows plants to grow for a full twenty-four hours a day. 
   
 One auto hydroponic is equal to four hydroponics working all day and all night.</description>
@@ -171,6 +178,8 @@ One auto hydroponic is equal to four hydroponics working all day and all night.<
 <wipesPlants>true</wipesPlants>
   <passability>Standable</passability>
     <size>(2,2)</size>
+    <hasInteractionCell>True</hasInteractionCell>
+		<interactionCellOffset>(0,0,-1)</interactionCellOffset>
   <statBases>
     <MaxHitPoints>250</MaxHitPoints>
     <Flammability>0.1</Flammability>
@@ -260,6 +269,9 @@ One auto hydroponic is equal to four hydroponics working all day and all night.<
         <!--Erin's Hot Drinks-->
         <li MayRequire="erin.hotdrink">AutoHydroponic_EHDCoffeeSm</li>
         <li MayRequire="erin.hotdrink">AutoHydroponic_EHDTeaSm</li>
+        <!--VGE-->
+        <li MayRequire="vanillaexpanded.gravship">AutoHydroponic_VGEOxyalgaeSm</li>
+        <li MayRequire="vanillaexpanded.gravship">AutoHydroponic_VGEOxyalgaeNetworkSm</li>
       </processes>
       <progressBarOffset>(0,0,-0.5)</progressBarOffset>
       <inProgressTexture>WorkingAutoHydroponicSmall</inProgressTexture>
@@ -284,6 +296,9 @@ One auto hydroponic is equal to four hydroponics working all day and all night.<
       </li>
       <li Class="PipeSystem.CompProperties_Resource" MayRequire="vanillaracesexpanded.android,kongkim.farmableneutroamine">
         <pipeNet MayRequire="vanillaracesexpanded.android,kongkim.farmableneutroamine">VREA_NeutroamineNet</pipeNet>
+      </li>
+      <li Class="PipeSystem.CompProperties_Resource" MayRequire="vanillaexpanded.gravship">
+        <pipeNet MayRequire="vanillaexpanded.gravship">VGE_OxygenNet</pipeNet>
       </li>
   </comps>
   <inspectorTabs>

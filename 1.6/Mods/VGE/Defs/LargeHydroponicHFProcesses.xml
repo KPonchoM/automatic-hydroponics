@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+<!--oxyalgae-->
+<!--i had lost my formula for calculating plant yield and grow time so the output may be grossly off-->
+
+<PipeSystem.ProcessDef MayRequire="vanillaexpanded.gravship">
+  <defName>AutoHydroponic_VGEOxyalgae</defName>
+  <label>Growing oxyalgae</label>
+  <description>Grow oxyalgae.</description>
+  <spawnOnInteractionCell>true</spawnOnInteractionCell>
+  <labelOverride>Grow 384 oxyalgae in 3.3 days</labelOverride>
+  <priorityInBillList>0</priorityInBillList>
+  <ticks>198000</ticks> <!-- 3.3 in-game days -->
+  <ingredients>
+  <li>
+    <thing>WoodLog</thing>
+    <countNeeded>0</countNeeded>
+  </li>
+</ingredients>
+  <results>
+    <li>
+      <thing>VGE_Oxyalgae</thing>
+      <count>384</count>
+    </li>
+  </results>
+  <autoExtract>true</autoExtract>
+
+
+      <researchPrerequisites>
+        <li>StandardGravtech</li>
+      </researchPrerequisites>
+</PipeSystem.ProcessDef>
+
+<!--oxyalgae network-->
+
+<PipeSystem.ProcessDef MayRequire="vanillaexpanded.gravship">
+  <defName>AutoHydroponic_VGEOxyalgaeNetwork</defName>
+  <label>Growing oxyalgae to be pumped into network</label>
+  <description>Grow oxyalgae to be pumped into your network.</description>
+  <spawnOnInteractionCell>true</spawnOnInteractionCell>
+  <labelOverride>Produce  384 oxyalgae to your network</labelOverride>
+  <priorityInBillList>0</priorityInBillList>
+  <ticks>198000</ticks> <!-- 3.3 in-game days -->
+  <ingredients>
+  <li>
+    <thing>WoodLog</thing>
+    <countNeeded>0</countNeeded>
+  </li>
+</ingredients>
+  <results>
+    <li>
+      <pipeNet>VGE_OxygenNet</pipeNet>
+      <thing>VGE_OxygenCanister</thing>
+      <count>384</count>
+    </li>
+  </results>
+  <autoExtract>true</autoExtract>
+
+      <researchPrerequisites>
+        <li>StandardGravtech</li>
+      </researchPrerequisites>
+</PipeSystem.ProcessDef>
+
+</Defs>

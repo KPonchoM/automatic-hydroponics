@@ -24,8 +24,7 @@
     </li>
   </results>
   <autoExtract>true</autoExtract>
-  <sustainerWhenWorking>true</sustainerWhenWorking>
-  <sustainerDef>Recipe_CookMeal</sustainerDef>
+
 </PipeSystem.ProcessDef>
 
 <!--Healroot-->
@@ -51,8 +50,7 @@
     </li>
   </results>
   <autoExtract>true</autoExtract>
-  <sustainerWhenWorking>true</sustainerWhenWorking>
-  <sustainerDef>Recipe_CookMeal</sustainerDef>
+
 </PipeSystem.ProcessDef>
 
 <!--Hay-->
@@ -78,8 +76,7 @@
     </li>
   </results>
   <autoExtract>true</autoExtract>
-  <sustainerWhenWorking>true</sustainerWhenWorking>
-  <sustainerDef>Recipe_CookMeal</sustainerDef>
+
 </PipeSystem.ProcessDef>
 
 <!--Potatos-->
@@ -105,8 +102,7 @@
     </li>
   </results>
   <autoExtract>true</autoExtract>
-  <sustainerWhenWorking>true</sustainerWhenWorking>
-  <sustainerDef>Recipe_CookMeal</sustainerDef>
+
 </PipeSystem.ProcessDef>
 
 <!--Nutrifungus-->
@@ -132,8 +128,7 @@
     </li>
   </results>
   <autoExtract>true</autoExtract>
-  <sustainerWhenWorking>true</sustainerWhenWorking>
-  <sustainerDef>Recipe_CookMeal</sustainerDef>
+
 </PipeSystem.ProcessDef>
 
 <!--Straw Berries-->
@@ -159,8 +154,7 @@
     </li>
   </results>
   <autoExtract>true</autoExtract>
-  <sustainerWhenWorking>true</sustainerWhenWorking>
-  <sustainerDef>Recipe_CookMeal</sustainerDef>
+
 </PipeSystem.ProcessDef>
 
 <!--Fibercorn-->
@@ -186,8 +180,7 @@
     </li>
   </results>
   <autoExtract>true</autoExtract>
-  <sustainerWhenWorking>true</sustainerWhenWorking>
-  <sustainerDef>Recipe_CookMeal</sustainerDef>
+
 </PipeSystem.ProcessDef>
 
 <!--Corn-->
@@ -213,8 +206,7 @@
     </li>
   </results>
   <autoExtract>true</autoExtract>
-  <sustainerWhenWorking>true</sustainerWhenWorking>
-  <sustainerDef>Recipe_CookMeal</sustainerDef>
+
 </PipeSystem.ProcessDef>
 
 <!--Nutrient Paste-->
@@ -240,8 +232,7 @@
     </li>
   </results>
   <autoExtract>true</autoExtract>
-  <sustainerWhenWorking>true</sustainerWhenWorking>
-  <sustainerDef>Recipe_CookMeal</sustainerDef>
+
       <researchPrerequisites>
         <li>AdvancedFabrication</li>
         <li>NutrientPaste</li>
@@ -272,8 +263,7 @@
     </li>
   </results>
   <autoExtract>true</autoExtract>
-  <sustainerWhenWorking>true</sustainerWhenWorking>
-  <sustainerDef>Recipe_CookMeal</sustainerDef>
+
       <researchPrerequisites>
         <li>AdvancedFabrication</li>
         <li>NutrientPaste</li>
@@ -303,8 +293,7 @@
     </li>
   </results>
   <autoExtract>true</autoExtract>
-  <sustainerWhenWorking>true</sustainerWhenWorking>
-  <sustainerDef>Recipe_CookMeal</sustainerDef>
+
       <researchPrerequisites>
         <li>AdvancedFabrication</li>
         <li>NutrientPaste</li>
@@ -335,8 +324,7 @@
     </li>
   </results>
   <autoExtract>true</autoExtract>
-  <sustainerWhenWorking>true</sustainerWhenWorking>
-  <sustainerDef>Recipe_CookMeal</sustainerDef>
+
       <researchPrerequisites>
         <li>AdvancedFabrication</li>
         <li>BiofuelRefining</li>
@@ -366,8 +354,7 @@
     </li>
   </results>
   <autoExtract>true</autoExtract>
-  <sustainerWhenWorking>true</sustainerWhenWorking>
-  <sustainerDef>Recipe_CookMeal</sustainerDef>
+
 </PipeSystem.ProcessDef>
 
 <!--Psychoid-->
@@ -393,8 +380,7 @@
     </li>
   </results>
   <autoExtract>true</autoExtract>
-  <sustainerWhenWorking>true</sustainerWhenWorking>
-  <sustainerDef>Recipe_CookMeal</sustainerDef>
+
 </PipeSystem.ProcessDef>
 
 <!--Smokeleaf-->
@@ -420,8 +406,7 @@
     </li>
   </results>
   <autoExtract>true</autoExtract>
-  <sustainerWhenWorking>true</sustainerWhenWorking>
-  <sustainerDef>Recipe_CookMeal</sustainerDef>
+
 </PipeSystem.ProcessDef>
 
 <!--Tinctoria-->
@@ -447,8 +432,7 @@
     </li>
   </results>
   <autoExtract>true</autoExtract>
-  <sustainerWhenWorking>true</sustainerWhenWorking>
-  <sustainerDef>Recipe_CookMeal</sustainerDef>
+
 </PipeSystem.ProcessDef>
 
 <!--Cotton-->
@@ -474,8 +458,7 @@
     </li>
   </results>
   <autoExtract>true</autoExtract>
-  <sustainerWhenWorking>true</sustainerWhenWorking>
-  <sustainerDef>Recipe_CookMeal</sustainerDef>
+
 </PipeSystem.ProcessDef>
 
 <!--Devilstrand-->
@@ -501,8 +484,7 @@
     </li>
   </results>
   <autoExtract>true</autoExtract>
-  <sustainerWhenWorking>true</sustainerWhenWorking>
-  <sustainerDef>Recipe_CookMeal</sustainerDef>
+
   <researchPrerequisites>
     <li>Devilstrand</li>
   </researchPrerequisites>

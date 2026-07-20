@@ -24,8 +24,8 @@
     </li>
   </results>
   <autoExtract>true</autoExtract>
-  <sustainerWhenWorking>true</sustainerWhenWorking>
-  <sustainerDef>Recipe_CookMeal</sustainerDef>
+
+
       <researchPrerequisites>
         <li>Devilstrand</li>
       </researchPrerequisites>
