@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <AutoHydroponic_VGEOxyalgae.description>Выращивать кислодросли.</AutoHydroponic_VGEOxyalgae.description>
+  <AutoHydroponic_VGEOxyalgae.label>Выращивание кислодрослей</AutoHydroponic_VGEOxyalgae.label>
+  <AutoHydroponic_VGEOxyalgae.labelOverride>Вырастить 384 ед. кислодрослей за 3,3 дня</AutoHydroponic_VGEOxyalgae.labelOverride>
+  <AutoHydroponic_VGEOxyalgaeNetwork.description>Выращивать кислодросли для подачи в сеть.</AutoHydroponic_VGEOxyalgaeNetwork.description>
+  <AutoHydroponic_VGEOxyalgaeNetwork.label>Выращивание кислодрослей для подачи в сеть</AutoHydroponic_VGEOxyalgaeNetwork.label>
+  <AutoHydroponic_VGEOxyalgaeNetwork.labelOverride>Подать 384 ед. кислодрослей в сеть</AutoHydroponic_VGEOxyalgaeNetwork.labelOverride>
+  <AutoHydroponic_VGEOxyalgaeNetworkSm.description>Выращивать кислодросли для подачи в сеть.</AutoHydroponic_VGEOxyalgaeNetworkSm.description>
+  <AutoHydroponic_VGEOxyalgaeNetworkSm.label>Выращивание кислодрослей для подачи в сеть</AutoHydroponic_VGEOxyalgaeNetworkSm.label>
+  <AutoHydroponic_VGEOxyalgaeNetworkSm.labelOverride>Подать 192 ед. кислодрослей в сеть</AutoHydroponic_VGEOxyalgaeNetworkSm.labelOverride>
+  <AutoHydroponic_VGEOxyalgaeSm.description>Выращивать кислодросли.</AutoHydroponic_VGEOxyalgaeSm.description>
+  <AutoHydroponic_VGEOxyalgaeSm.label>Выращивание кислодрослей</AutoHydroponic_VGEOxyalgaeSm.label>
+  <AutoHydroponic_VGEOxyalgaeSm.labelOverride>Вырастить 192 ед. кислодрослей за 3,3 дня</AutoHydroponic_VGEOxyalgaeSm.labelOverride>
+</LanguageData>
