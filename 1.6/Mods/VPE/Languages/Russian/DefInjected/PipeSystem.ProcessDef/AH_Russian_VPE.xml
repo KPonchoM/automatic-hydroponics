@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <AutoHydroponic_VPEAgave.description>Выращивать агаву.</AutoHydroponic_VPEAgave.description>
+  <AutoHydroponic_VPEAgave.label>Выращивание агавы</AutoHydroponic_VPEAgave.label>
+  <AutoHydroponic_VPEAgave.labelOverride>Вырастить 204 ед. агавы за 6,4 дня</AutoHydroponic_VPEAgave.labelOverride>
+  <AutoHydroponic_VPEAgaveSm.description>Выращивать агаву.</AutoHydroponic_VPEAgaveSm.description>
+  <AutoHydroponic_VPEAgaveSm.label>Выращивание агавы</AutoHydroponic_VPEAgaveSm.label>
+  <AutoHydroponic_VPEAgaveSm.labelOverride>Вырастить 102 ед. агавы за 6,4 дня</AutoHydroponic_VPEAgaveSm.labelOverride>
+  <AutoHydroponic_VPEBeet.description>Выращивать свёклу.</AutoHydroponic_VPEBeet.description>
+  <AutoHydroponic_VPEBeet.label>Выращивание свёклы</AutoHydroponic_VPEBeet.label>
+  <AutoHydroponic_VPEBeet.labelOverride>Вырастить 256 ед. свёклы за 4,7 дня</AutoHydroponic_VPEBeet.labelOverride>
+  <AutoHydroponic_VPEBeetSm.description>Выращивать свёклу.</AutoHydroponic_VPEBeetSm.description>
+  <AutoHydroponic_VPEBeetSm.label>Выращивание свёклы</AutoHydroponic_VPEBeetSm.label>
+  <AutoHydroponic_VPEBeetSm.labelOverride>Вырастить 128 ед. свёклы за 4,7 дня</AutoHydroponic_VPEBeetSm.labelOverride>
+  <AutoHydroponic_VPECabbage.description>Выращивать капусту.</AutoHydroponic_VPECabbage.description>
+  <AutoHydroponic_VPECabbage.label>Выращивание капусты</AutoHydroponic_VPECabbage.label>
+  <AutoHydroponic_VPECabbage.labelOverride>Вырастить 281 ед. капусты за 5,3 дня</AutoHydroponic_VPECabbage.labelOverride>
+  <AutoHydroponic_VPECabbageSm.description>Выращивать капусту.</AutoHydroponic_VPECabbageSm.description>
+  <AutoHydroponic_VPECabbageSm.label>Выращивание капусты</AutoHydroponic_VPECabbageSm.label>
+  <AutoHydroponic_VPECabbageSm.labelOverride>Вырастить 140 ед. капусты за 5,3 дня</AutoHydroponic_VPECabbageSm.labelOverride>
+  <AutoHydroponic_VPEEggplant.description>Выращивать баклажаны.</AutoHydroponic_VPEEggplant.description>
+  <AutoHydroponic_VPEEggplant.label>Выращивание баклажанов</AutoHydroponic_VPEEggplant.label>
+  <AutoHydroponic_VPEEggplant.labelOverride>Вырастить 256 ед. баклажанов за 5 дней</AutoHydroponic_VPEEggplant.labelOverride>
+  <AutoHydroponic_VPEEggplantSm.description>Выращивать баклажаны.</AutoHydroponic_VPEEggplantSm.description>
+  <AutoHydroponic_VPEEggplantSm.label>Выращивание баклажанов</AutoHydroponic_VPEEggplantSm.label>
+  <AutoHydroponic_VPEEggplantSm.labelOverride>Вырастить 128 ед. баклажанов за 5 дней</AutoHydroponic_VPEEggplantSm.labelOverride>
+  <AutoHydroponic_VPEOnion.description>Выращивать лук.</AutoHydroponic_VPEOnion.description>
+  <AutoHydroponic_VPEOnion.label>Выращивание лука</AutoHydroponic_VPEOnion.label>
+  <AutoHydroponic_VPEOnion.labelOverride>Вырастить 281 ед. лука за 4,7 дня</AutoHydroponic_VPEOnion.labelOverride>
+  <AutoHydroponic_VPEOnionSm.description>Выращивать лук.</AutoHydroponic_VPEOnionSm.description>
+  <AutoHydroponic_VPEOnionSm.label>Выращивание лука</AutoHydroponic_VPEOnionSm.label>
+  <AutoHydroponic_VPEOnionSm.labelOverride>Вырастить 140 ед. лука за 4,7 дня</AutoHydroponic_VPEOnionSm.labelOverride>
+  <AutoHydroponic_VPEPeas.description>Выращивать горох.</AutoHydroponic_VPEPeas.description>
+  <AutoHydroponic_VPEPeas.label>Выращивание гороха</AutoHydroponic_VPEPeas.label>
+  <AutoHydroponic_VPEPeas.labelOverride>Вырастить 307 ед. гороха за 4,3 дня</AutoHydroponic_VPEPeas.labelOverride>
+  <AutoHydroponic_VPEPeasSm.description>Выращивать горох.</AutoHydroponic_VPEPeasSm.description>
+  <AutoHydroponic_VPEPeasSm.label>Выращивание гороха</AutoHydroponic_VPEPeasSm.label>
+  <AutoHydroponic_VPEPeasSm.labelOverride>Вырастить 153 ед. гороха за 4,3 дня</AutoHydroponic_VPEPeasSm.labelOverride>
+  <AutoHydroponic_VPEPepper.description>Выращивать перец.</AutoHydroponic_VPEPepper.description>
+  <AutoHydroponic_VPEPepper.label>Выращивание перца</AutoHydroponic_VPEPepper.label>
+  <AutoHydroponic_VPEPepper.labelOverride>Вырастить 256 ед. перца за 4,3 дня</AutoHydroponic_VPEPepper.labelOverride>
+  <AutoHydroponic_VPEPepperSm.description>Выращивать перец.</AutoHydroponic_VPEPepperSm.description>
+  <AutoHydroponic_VPEPepperSm.label>Выращивание перца</AutoHydroponic_VPEPepperSm.label>
+  <AutoHydroponic_VPEPepperSm.labelOverride>Вырастить 128 ед. перца за 4,3 дня</AutoHydroponic_VPEPepperSm.labelOverride>
+  <AutoHydroponic_VPEPumpkin.description>Выращивать тыквы.</AutoHydroponic_VPEPumpkin.description>
+  <AutoHydroponic_VPEPumpkin.label>Выращивание тыкв</AutoHydroponic_VPEPumpkin.label>
+  <AutoHydroponic_VPEPumpkin.labelOverride>Вырастить 486 ед. тыквы за 11,1 дня</AutoHydroponic_VPEPumpkin.labelOverride>
+  <AutoHydroponic_VPEPumpkinSm.description>Выращивать тыквы.</AutoHydroponic_VPEPumpkinSm.description>
+  <AutoHydroponic_VPEPumpkinSm.label>Выращивание тыкв</AutoHydroponic_VPEPumpkinSm.label>
+  <AutoHydroponic_VPEPumpkinSm.labelOverride>Вырастить 243 ед. тыквы за 11,1 дня</AutoHydroponic_VPEPumpkinSm.labelOverride>
+  <AutoHydroponic_VPETomato.description>Выращивать помидоры.</AutoHydroponic_VPETomato.description>
+  <AutoHydroponic_VPETomato.label>Выращивание помидоров</AutoHydroponic_VPETomato.label>
+  <AutoHydroponic_VPETomato.labelOverride>Вырастить 256 ед. помидоров за 6 дней</AutoHydroponic_VPETomato.labelOverride>
+  <AutoHydroponic_VPETomatoSm.description>Выращивать помидоры.</AutoHydroponic_VPETomatoSm.description>
+  <AutoHydroponic_VPETomatoSm.label>Выращивание помидоров</AutoHydroponic_VPETomatoSm.label>
+  <AutoHydroponic_VPETomatoSm.labelOverride>Вырастить 128 ед. помидоров за 6 дней</AutoHydroponic_VPETomatoSm.labelOverride>
+</LanguageData>

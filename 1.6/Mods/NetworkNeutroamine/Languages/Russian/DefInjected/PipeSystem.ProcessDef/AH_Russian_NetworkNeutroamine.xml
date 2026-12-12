@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <AutoHydroponic_NNNeutroamine.description>Производить нейтроамин и подавать его в сеть.</AutoHydroponic_NNNeutroamine.description>
+  <AutoHydroponic_NNNeutroamine.label>Подача нейтроамина в сеть</AutoHydroponic_NNNeutroamine.label>
+  <AutoHydroponic_NNNeutroamine.labelOverride>Подать 15 ед. нейтроамина в сеть</AutoHydroponic_NNNeutroamine.labelOverride>
+  <AutoHydroponic_NNNeutroamineSm.description>Производить нейтроамин и подавать его в сеть.</AutoHydroponic_NNNeutroamineSm.description>
+  <AutoHydroponic_NNNeutroamineSm.label>Подача нейтроамина в сеть</AutoHydroponic_NNNeutroamineSm.label>
+  <AutoHydroponic_NNNeutroamineSm.labelOverride>Подать 7 ед. нейтроамина в сеть</AutoHydroponic_NNNeutroamineSm.labelOverride>
+</LanguageData>

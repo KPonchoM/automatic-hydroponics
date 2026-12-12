@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <AutoHydroponic_EHDCoffee.description>Выращивать кофе.</AutoHydroponic_EHDCoffee.description>
+  <AutoHydroponic_EHDCoffee.label>Выращивание кофе</AutoHydroponic_EHDCoffee.label>
+  <AutoHydroponic_EHDCoffee.labelOverride>Вырастить 384 ед. кофейных зёрен за 10 дней</AutoHydroponic_EHDCoffee.labelOverride>
+  <AutoHydroponic_EHDCoffeeSm.description>Выращивать кофе.</AutoHydroponic_EHDCoffeeSm.description>
+  <AutoHydroponic_EHDCoffeeSm.label>Выращивание кофе</AutoHydroponic_EHDCoffeeSm.label>
+  <AutoHydroponic_EHDCoffeeSm.labelOverride>Вырастить 192 ед. кофейных зёрен за 10 дней</AutoHydroponic_EHDCoffeeSm.labelOverride>
+  <AutoHydroponic_EHDTea.description>Выращивать чай.</AutoHydroponic_EHDTea.description>
+  <AutoHydroponic_EHDTea.label>Выращивание чая</AutoHydroponic_EHDTea.label>
+  <AutoHydroponic_EHDTea.labelOverride>Вырастить 307 ед. чайных листьев за 8,3 дня</AutoHydroponic_EHDTea.labelOverride>
+  <AutoHydroponic_EHDTeaSm.description>Выращивать чай.</AutoHydroponic_EHDTeaSm.description>
+  <AutoHydroponic_EHDTeaSm.label>Выращивание чая</AutoHydroponic_EHDTeaSm.label>
+  <AutoHydroponic_EHDTeaSm.labelOverride>Вырастить 153 ед. чайных листьев за 8,3 дня</AutoHydroponic_EHDTeaSm.labelOverride>
+</LanguageData>
