@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="AutoHydroponic"]/comps/li[@Class="PipeSystem.CompProperties_AdvancedResourceProcessor"]/processes</xpath>
+    <value>
+      <li>AutoHydroponic_VGPSteelLeaf</li>
+      <li>AutoHydroponic_VGPPlasteelLeaf</li>
+      <li>AutoHydroponic_VGPGoldLeaf</li>
+      <li>AutoHydroponic_VGPJadeLeaf</li>
+      <li>AutoHydroponic_VGPSilverLeaf</li>
+      <li>AutoHydroponic_VGPUraniumLeaf</li>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="SmallAutoHydroponic"]/comps/li[@Class="PipeSystem.CompProperties_AdvancedResourceProcessor"]/processes</xpath>
+    <value>
+      <li>AutoHydroponic_VGPSteelLeafSm</li>
+      <li>AutoHydroponic_VGPPlasteelLeafSm</li>
+      <li>AutoHydroponic_VGPGoldLeafSm</li>
+      <li>AutoHydroponic_VGPJadeLeafSm</li>
+      <li>AutoHydroponic_VGPSilverLeafSm</li>
+      <li>AutoHydroponic_VGPUraniumLeafSm</li>
+    </value>
+  </Operation>
+</Patch>

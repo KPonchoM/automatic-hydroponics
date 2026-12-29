@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <!-- One full VGP growDays cycle at 60,000 ticks/day. Batch = harvestYield x 32 plants. -->
+  <PipeSystem.ProcessDef MayRequire="dismarzero.vgp.vgpgardenresources">
+    <defName>AutoHydroponic_VGPSteelLeaf</defName>
+    <label>Growing steel shrooms</label>
+    <description>Grow steel shrooms.</description>
+    <spawnOnInteractionCell>true</spawnOnInteractionCell>
+    <labelOverride>Grow 512 steel shrooms in 12 days</labelOverride>
+    <priorityInBillList>0</priorityInBillList>
+    <ticks>720000</ticks>
+    <ingredients>
+      <li>
+        <thing>WoodLog</thing>
+        <countNeeded>0</countNeeded>
+      </li>
+    </ingredients>
+    <results>
+      <li>
+        <thing>RawSteelLeaf</thing>
+        <count>512</count>
+      </li>
+    </results>
+    <autoExtract>true</autoExtract>
+    <researchPrerequisites>
+      <li>resourceleafs</li>
+    </researchPrerequisites>
+  </PipeSystem.ProcessDef>
+  <PipeSystem.ProcessDef MayRequire="dismarzero.vgp.vgpgardenresources">
+    <defName>AutoHydroponic_VGPPlasteelLeaf</defName>
+    <label>Growing plasteel bulb chunks</label>
+    <description>Grow plasteel bulb chunks.</description>
+    <spawnOnInteractionCell>true</spawnOnInteractionCell>
+    <labelOverride>Grow 512 plasteel bulb chunks in 16 days</labelOverride>
+    <priorityInBillList>0</priorityInBillList>
+    <ticks>960000</ticks>
+    <ingredients>
+      <li>
+        <thing>WoodLog</thing>
+        <countNeeded>0</countNeeded>
+      </li>
+    </ingredients>
+    <results>
+      <li>
+        <thing>RawPlasteelLeaf</thing>
+        <count>512</count>
+      </li>
+    </results>
+    <autoExtract>true</autoExtract>
+    <researchPrerequisites>
+      <li>resourceleafs</li>
+    </researchPrerequisites>
+  </PipeSystem.ProcessDef>
+  <PipeSystem.ProcessDef MayRequire="dismarzero.vgp.vgpgardenresources">
+    <defName>AutoHydroponic_VGPGoldLeaf</defName>
+    <label>Growing gold fern leaves</label>
+    <description>Grow gold fern leaves.</description>
+    <spawnOnInteractionCell>true</spawnOnInteractionCell>
+    <labelOverride>Grow 512 gold fern leaves in 16 days</labelOverride>
+    <priorityInBillList>0</priorityInBillList>
+    <ticks>960000</ticks>
+    <ingredients>
+      <li>
+        <thing>WoodLog</thing>
+        <countNeeded>0</countNeeded>
+      </li>
+    </ingredients>
+    <results>
+      <li>
+        <thing>RawGoldLeaf</thing>
+        <count>512</count>
+      </li>
+    </results>
+    <autoExtract>true</autoExtract>
+    <researchPrerequisites>
+      <li>resourceleafs</li>
+    </researchPrerequisites>
+  </PipeSystem.ProcessDef>
+  <PipeSystem.ProcessDef MayRequire="dismarzero.vgp.vgpgardenresources">
+    <defName>AutoHydroponic_VGPJadeLeaf</defName>
+    <label>Growing jade crystals</label>
+    <description>Grow jade crystals.</description>
+    <spawnOnInteractionCell>true</spawnOnInteractionCell>
+    <labelOverride>Grow 512 jade crystals in 16 days</labelOverride>
+    <priorityInBillList>0</priorityInBillList>
+    <ticks>960000</ticks>
+    <ingredients>
+      <li>
+        <thing>WoodLog</thing>
+        <countNeeded>0</countNeeded>
+      </li>
+    </ingredients>
+    <results>
+      <li>
+        <thing>RawJadeLeaf</thing>
+        <count>512</count>
+      </li>
+    </results>
+    <autoExtract>true</autoExtract>
+    <researchPrerequisites>
+      <li>resourceleafs</li>
+    </researchPrerequisites>
+  </PipeSystem.ProcessDef>
+  <PipeSystem.ProcessDef MayRequire="dismarzero.vgp.vgpgardenresources">
+    <defName>AutoHydroponic_VGPSilverLeaf</defName>
+    <label>Growing silver flower petals</label>
+    <description>Grow silver flower petals.</description>
+    <spawnOnInteractionCell>true</spawnOnInteractionCell>
+    <labelOverride>Grow 512 silver flower petals in 18 days</labelOverride>
+    <priorityInBillList>0</priorityInBillList>
+    <ticks>1080000</ticks>
+    <ingredients>
+      <li>
+        <thing>WoodLog</thing>
+        <countNeeded>0</countNeeded>
+      </li>
+    </ingredients>
+    <results>
+      <li>
+        <thing>RawSilverLeaf</thing>
+        <count>512</count>
+      </li>
+    </results>
+    <autoExtract>true</autoExtract>
+    <researchPrerequisites>
+      <li>resourceleafs</li>
+    </researchPrerequisites>
+  </PipeSystem.ProcessDef>
+  <PipeSystem.ProcessDef MayRequire="dismarzero.vgp.vgpgardenresources">
+    <defName>AutoHydroponic_VGPUraniumLeaf</defName>
+    <label>Growing uranium root bulbs</label>
+    <description>Grow uranium root bulbs.</description>
+    <spawnOnInteractionCell>true</spawnOnInteractionCell>
+    <labelOverride>Grow 512 uranium root bulbs in 20 days</labelOverride>
+    <priorityInBillList>0</priorityInBillList>
+    <ticks>1200000</ticks>
+    <ingredients>
+      <li>
+        <thing>WoodLog</thing>
+        <countNeeded>0</countNeeded>
+      </li>
+    </ingredients>
+    <results>
+      <li>
+        <thing>RawUraniumLeaf</thing>
+        <count>512</count>
+      </li>
+    </results>
+    <autoExtract>true</autoExtract>
+    <researchPrerequisites>
+      <li>resourceleafs</li>
+    </researchPrerequisites>
+  </PipeSystem.ProcessDef>
+</Defs>

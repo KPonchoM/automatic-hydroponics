@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <!-- One full VGP growDays cycle at 60,000 ticks/day. Batch = harvestYield x 32 plants. -->
+  <PipeSystem.ProcessDef MayRequire="dismarzero.vgp.vgpgardenmedicine">
+    <defName>AutoHydroponic_VGPNeutroFlower</defName>
+    <label>Growing neutro flower petals</label>
+    <description>Grow neutro flower petals.</description>
+    <spawnOnInteractionCell>true</spawnOnInteractionCell>
+    <labelOverride>Grow 160 neutro flower petals in 10 days</labelOverride>
+    <priorityInBillList>0</priorityInBillList>
+    <ticks>600000</ticks>
+    <ingredients>
+      <li>
+        <thing>WoodLog</thing>
+        <countNeeded>0</countNeeded>
+      </li>
+    </ingredients>
+    <results>
+      <li>
+        <thing>NeutroPetals</thing>
+        <count>160</count>
+      </li>
+    </results>
+    <autoExtract>true</autoExtract>
+    <researchPrerequisites>
+      <li>DrugProduction</li>
+    </researchPrerequisites>
+  </PipeSystem.ProcessDef>
+  <PipeSystem.ProcessDef MayRequire="dismarzero.vgp.vgpgardenmedicine">
+    <defName>AutoHydroponic_VGPAlyssum</defName>
+    <label>Growing alyssum trimmings</label>
+    <description>Grow alyssum trimmings.</description>
+    <spawnOnInteractionCell>true</spawnOnInteractionCell>
+    <labelOverride>Grow 64 alyssum trimmings in 15 days</labelOverride>
+    <priorityInBillList>0</priorityInBillList>
+    <ticks>900000</ticks>
+    <ingredients>
+      <li>
+        <thing>WoodLog</thing>
+        <countNeeded>0</countNeeded>
+      </li>
+    </ingredients>
+    <results>
+      <li>
+        <thing>AlyssumTrimings</thing>
+        <count>64</count>
+      </li>
+    </results>
+    <autoExtract>true</autoExtract>
+    <researchPrerequisites>
+      <li>VG_GlitterMeds</li>
+    </researchPrerequisites>
+  </PipeSystem.ProcessDef>
+  <PipeSystem.ProcessDef MayRequire="dismarzero.vgp.vgpgardenmedicine">
+    <defName>AutoHydroponic_VGPTobacco</defName>
+    <label>Growing tobacco</label>
+    <description>Grow tobacco.</description>
+    <spawnOnInteractionCell>true</spawnOnInteractionCell>
+    <labelOverride>Grow 320 tobacco in 10 days</labelOverride>
+    <priorityInBillList>0</priorityInBillList>
+    <ticks>600000</ticks>
+    <ingredients>
+      <li>
+        <thing>WoodLog</thing>
+        <countNeeded>0</countNeeded>
+      </li>
+    </ingredients>
+    <results>
+      <li>
+        <thing>RawTobacco</thing>
+        <count>320</count>
+      </li>
+    </results>
+    <autoExtract>true</autoExtract>
+  </PipeSystem.ProcessDef>
+  <PipeSystem.ProcessDef MayRequire="dismarzero.vgp.vgpgardenmedicine">
+    <defName>AutoHydroponic_VGPMedicineAmbrosia</defName>
+    <label>Growing ambrosia</label>
+    <description>Grow ambrosia.</description>
+    <spawnOnInteractionCell>true</spawnOnInteractionCell>
+    <labelOverride>Grow 128 ambrosia in 6 days</labelOverride>
+    <priorityInBillList>0</priorityInBillList>
+    <ticks>360000</ticks>
+    <ingredients>
+      <li>
+        <thing>WoodLog</thing>
+        <countNeeded>0</countNeeded>
+      </li>
+    </ingredients>
+    <results>
+      <li>
+        <thing>Ambrosia</thing>
+        <count>128</count>
+      </li>
+    </results>
+    <autoExtract>true</autoExtract>
+    <researchPrerequisites>
+      <li>VG_Ambrosia</li>
+    </researchPrerequisites>
+  </PipeSystem.ProcessDef>
+</Defs>
