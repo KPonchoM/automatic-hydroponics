@@ -1,0 +1,848 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <!-- I found these in the Garden Resources patches. Jewelry gets three of the same gems, so I only add those once. -->
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Jewelry</li>
+      <li>Gemstones</li>
+    </mods>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationAdd">
+          <xpath>Defs</xpath>
+          <value>
+            <PipeSystem.ProcessDef>
+              <defName>AutoHydroponic_VGPDiamond</defName>
+              <label>Growing diamond crystals</label>
+              <description>Grow diamond crystals.</description>
+              <uiIconPath>Things/Plants/Gemstone/Diamond</uiIconPath>
+              <spawnOnInteractionCell>true</spawnOnInteractionCell>
+              <labelOverride>Grow 128 diamond crystals in 20 days</labelOverride>
+              <priorityInBillList>0</priorityInBillList>
+              <ticks>1200000</ticks>
+              <ingredients>
+                <li>
+                  <thing>WoodLog</thing>
+                  <countNeeded>0</countNeeded>
+                </li>
+              </ingredients>
+              <results>
+                <li>
+                  <thing>RawDiamondLeaf</thing>
+                  <count>128</count>
+                </li>
+              </results>
+              <autoExtract>true</autoExtract>
+              <researchPrerequisites>
+                <li>resourceleafs</li>
+              </researchPrerequisites>
+            </PipeSystem.ProcessDef>
+            <PipeSystem.ProcessDef>
+              <defName>AutoHydroponic_VGPRuby</defName>
+              <label>Growing ruby crystals</label>
+              <description>Grow ruby crystals.</description>
+              <uiIconPath>Things/Plants/Gemstone/Ruby</uiIconPath>
+              <spawnOnInteractionCell>true</spawnOnInteractionCell>
+              <labelOverride>Grow 256 ruby crystals in 20 days</labelOverride>
+              <priorityInBillList>0</priorityInBillList>
+              <ticks>1200000</ticks>
+              <ingredients>
+                <li>
+                  <thing>WoodLog</thing>
+                  <countNeeded>0</countNeeded>
+                </li>
+              </ingredients>
+              <results>
+                <li>
+                  <thing>RawRubyLeaf</thing>
+                  <count>256</count>
+                </li>
+              </results>
+              <autoExtract>true</autoExtract>
+              <researchPrerequisites>
+                <li>resourceleafs</li>
+              </researchPrerequisites>
+            </PipeSystem.ProcessDef>
+            <PipeSystem.ProcessDef>
+              <defName>AutoHydroponic_VGPSapphire</defName>
+              <label>Growing sapphire crystals</label>
+              <description>Grow sapphire crystals.</description>
+              <uiIconPath>Things/Plants/Gemstone/Sapphire</uiIconPath>
+              <spawnOnInteractionCell>true</spawnOnInteractionCell>
+              <labelOverride>Grow 256 sapphire crystals in 20 days</labelOverride>
+              <priorityInBillList>0</priorityInBillList>
+              <ticks>1200000</ticks>
+              <ingredients>
+                <li>
+                  <thing>WoodLog</thing>
+                  <countNeeded>0</countNeeded>
+                </li>
+              </ingredients>
+              <results>
+                <li>
+                  <thing>RawSapphireLeaf</thing>
+                  <count>256</count>
+                </li>
+              </results>
+              <autoExtract>true</autoExtract>
+              <researchPrerequisites>
+                <li>resourceleafs</li>
+              </researchPrerequisites>
+            </PipeSystem.ProcessDef>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <xpath>Defs/ThingDef[defName="AutoHydroponic"]/comps/li[@Class="PipeSystem.CompProperties_AdvancedResourceProcessor"]/processes</xpath>
+          <value>
+            <li>AutoHydroponic_VGPDiamond</li>
+            <li>AutoHydroponic_VGPRuby</li>
+            <li>AutoHydroponic_VGPSapphire</li>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <xpath>Defs</xpath>
+          <value>
+            <PipeSystem.ProcessDef>
+              <defName>AutoHydroponic_VGPDiamondSm</defName>
+              <label>Growing diamond crystals</label>
+              <description>Grow diamond crystals.</description>
+              <uiIconPath>Things/Plants/Gemstone/Diamond</uiIconPath>
+              <spawnOnInteractionCell>true</spawnOnInteractionCell>
+              <labelOverride>Grow 64 diamond crystals in 20 days</labelOverride>
+              <priorityInBillList>0</priorityInBillList>
+              <ticks>1200000</ticks>
+              <ingredients>
+                <li>
+                  <thing>WoodLog</thing>
+                  <countNeeded>0</countNeeded>
+                </li>
+              </ingredients>
+              <results>
+                <li>
+                  <thing>RawDiamondLeaf</thing>
+                  <count>64</count>
+                </li>
+              </results>
+              <autoExtract>true</autoExtract>
+              <researchPrerequisites>
+                <li>resourceleafs</li>
+              </researchPrerequisites>
+            </PipeSystem.ProcessDef>
+            <PipeSystem.ProcessDef>
+              <defName>AutoHydroponic_VGPRubySm</defName>
+              <label>Growing ruby crystals</label>
+              <description>Grow ruby crystals.</description>
+              <uiIconPath>Things/Plants/Gemstone/Ruby</uiIconPath>
+              <spawnOnInteractionCell>true</spawnOnInteractionCell>
+              <labelOverride>Grow 128 ruby crystals in 20 days</labelOverride>
+              <priorityInBillList>0</priorityInBillList>
+              <ticks>1200000</ticks>
+              <ingredients>
+                <li>
+                  <thing>WoodLog</thing>
+                  <countNeeded>0</countNeeded>
+                </li>
+              </ingredients>
+              <results>
+                <li>
+                  <thing>RawRubyLeaf</thing>
+                  <count>128</count>
+                </li>
+              </results>
+              <autoExtract>true</autoExtract>
+              <researchPrerequisites>
+                <li>resourceleafs</li>
+              </researchPrerequisites>
+            </PipeSystem.ProcessDef>
+            <PipeSystem.ProcessDef>
+              <defName>AutoHydroponic_VGPSapphireSm</defName>
+              <label>Growing sapphire crystals</label>
+              <description>Grow sapphire crystals.</description>
+              <uiIconPath>Things/Plants/Gemstone/Sapphire</uiIconPath>
+              <spawnOnInteractionCell>true</spawnOnInteractionCell>
+              <labelOverride>Grow 128 sapphire crystals in 20 days</labelOverride>
+              <priorityInBillList>0</priorityInBillList>
+              <ticks>1200000</ticks>
+              <ingredients>
+                <li>
+                  <thing>WoodLog</thing>
+                  <countNeeded>0</countNeeded>
+                </li>
+              </ingredients>
+              <results>
+                <li>
+                  <thing>RawSapphireLeaf</thing>
+                  <count>128</count>
+                </li>
+              </results>
+              <autoExtract>true</autoExtract>
+              <researchPrerequisites>
+                <li>resourceleafs</li>
+              </researchPrerequisites>
+            </PipeSystem.ProcessDef>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <xpath>Defs/ThingDef[defName="SmallAutoHydroponic"]/comps/li[@Class="PipeSystem.CompProperties_AdvancedResourceProcessor"]/processes</xpath>
+          <value>
+            <li>AutoHydroponic_VGPDiamondSm</li>
+            <li>AutoHydroponic_VGPRubySm</li>
+            <li>AutoHydroponic_VGPSapphireSm</li>
+          </value>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Gemstones</li>
+    </mods>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationAdd">
+          <xpath>Defs</xpath>
+          <value>
+            <PipeSystem.ProcessDef>
+              <defName>AutoHydroponic_VGPAmethyst</defName>
+              <label>Growing amethyst crystals</label>
+              <description>Grow amethyst crystals.</description>
+              <uiIconPath>Things/Plants/Gemstone/Amethyst</uiIconPath>
+              <spawnOnInteractionCell>true</spawnOnInteractionCell>
+              <labelOverride>Grow 512 amethyst crystals in 20 days</labelOverride>
+              <priorityInBillList>0</priorityInBillList>
+              <ticks>1200000</ticks>
+              <ingredients>
+                <li>
+                  <thing>WoodLog</thing>
+                  <countNeeded>0</countNeeded>
+                </li>
+              </ingredients>
+              <results>
+                <li>
+                  <thing>RawamethystLeaf</thing>
+                  <count>512</count>
+                </li>
+              </results>
+              <autoExtract>true</autoExtract>
+              <researchPrerequisites>
+                <li>resourceleafs</li>
+              </researchPrerequisites>
+            </PipeSystem.ProcessDef>
+            <PipeSystem.ProcessDef>
+              <defName>AutoHydroponic_VGPChalcedony</defName>
+              <label>Growing chalcedony crystals</label>
+              <description>Grow chalcedony crystals.</description>
+              <uiIconPath>Things/Plants/Gemstone/Chalcedony</uiIconPath>
+              <spawnOnInteractionCell>true</spawnOnInteractionCell>
+              <labelOverride>Grow 512 chalcedony crystals in 20 days</labelOverride>
+              <priorityInBillList>0</priorityInBillList>
+              <ticks>1200000</ticks>
+              <ingredients>
+                <li>
+                  <thing>WoodLog</thing>
+                  <countNeeded>0</countNeeded>
+                </li>
+              </ingredients>
+              <results>
+                <li>
+                  <thing>RawChalcedonyLeaf</thing>
+                  <count>512</count>
+                </li>
+              </results>
+              <autoExtract>true</autoExtract>
+              <researchPrerequisites>
+                <li>resourceleafs</li>
+              </researchPrerequisites>
+            </PipeSystem.ProcessDef>
+            <PipeSystem.ProcessDef>
+              <defName>AutoHydroponic_VGPCitrine</defName>
+              <label>Growing citrine crystals</label>
+              <description>Grow citrine crystals.</description>
+              <uiIconPath>Things/Plants/Gemstone/Citrine</uiIconPath>
+              <spawnOnInteractionCell>true</spawnOnInteractionCell>
+              <labelOverride>Grow 512 citrine crystals in 20 days</labelOverride>
+              <priorityInBillList>0</priorityInBillList>
+              <ticks>1200000</ticks>
+              <ingredients>
+                <li>
+                  <thing>WoodLog</thing>
+                  <countNeeded>0</countNeeded>
+                </li>
+              </ingredients>
+              <results>
+                <li>
+                  <thing>RawCitrineLeaf</thing>
+                  <count>512</count>
+                </li>
+              </results>
+              <autoExtract>true</autoExtract>
+              <researchPrerequisites>
+                <li>resourceleafs</li>
+              </researchPrerequisites>
+            </PipeSystem.ProcessDef>
+            <PipeSystem.ProcessDef>
+              <defName>AutoHydroponic_VGPEmerald</defName>
+              <label>Growing emerald crystals</label>
+              <description>Grow emerald crystals.</description>
+              <uiIconPath>Things/Plants/Gemstone/Emerald</uiIconPath>
+              <spawnOnInteractionCell>true</spawnOnInteractionCell>
+              <labelOverride>Grow 256 emerald crystals in 20 days</labelOverride>
+              <priorityInBillList>0</priorityInBillList>
+              <ticks>1200000</ticks>
+              <ingredients>
+                <li>
+                  <thing>WoodLog</thing>
+                  <countNeeded>0</countNeeded>
+                </li>
+              </ingredients>
+              <results>
+                <li>
+                  <thing>RawEmeraldLeaf</thing>
+                  <count>256</count>
+                </li>
+              </results>
+              <autoExtract>true</autoExtract>
+              <researchPrerequisites>
+                <li>resourceleafs</li>
+              </researchPrerequisites>
+            </PipeSystem.ProcessDef>
+            <PipeSystem.ProcessDef>
+              <defName>AutoHydroponic_VGPGarnet</defName>
+              <label>Growing garnet crystals</label>
+              <description>Grow garnet crystals.</description>
+              <uiIconPath>Things/Plants/Gemstone/Garnet</uiIconPath>
+              <spawnOnInteractionCell>true</spawnOnInteractionCell>
+              <labelOverride>Grow 512 garnet crystals in 20 days</labelOverride>
+              <priorityInBillList>0</priorityInBillList>
+              <ticks>1200000</ticks>
+              <ingredients>
+                <li>
+                  <thing>WoodLog</thing>
+                  <countNeeded>0</countNeeded>
+                </li>
+              </ingredients>
+              <results>
+                <li>
+                  <thing>RawGarnetLeaf</thing>
+                  <count>512</count>
+                </li>
+              </results>
+              <autoExtract>true</autoExtract>
+              <researchPrerequisites>
+                <li>resourceleafs</li>
+              </researchPrerequisites>
+            </PipeSystem.ProcessDef>
+            <PipeSystem.ProcessDef>
+              <defName>AutoHydroponic_VGPLapis</defName>
+              <label>Growing lapis crystals</label>
+              <description>Grow lapis crystals.</description>
+              <uiIconPath>Things/Plants/Gemstone/Lapis</uiIconPath>
+              <spawnOnInteractionCell>true</spawnOnInteractionCell>
+              <labelOverride>Grow 512 lapis crystals in 20 days</labelOverride>
+              <priorityInBillList>0</priorityInBillList>
+              <ticks>1200000</ticks>
+              <ingredients>
+                <li>
+                  <thing>WoodLog</thing>
+                  <countNeeded>0</countNeeded>
+                </li>
+              </ingredients>
+              <results>
+                <li>
+                  <thing>RawLapisLeaf</thing>
+                  <count>512</count>
+                </li>
+              </results>
+              <autoExtract>true</autoExtract>
+              <researchPrerequisites>
+                <li>resourceleafs</li>
+              </researchPrerequisites>
+            </PipeSystem.ProcessDef>
+            <PipeSystem.ProcessDef>
+              <defName>AutoHydroponic_VGPQuartz</defName>
+              <label>Growing quartz crystals</label>
+              <description>Grow quartz crystals.</description>
+              <uiIconPath>Things/Plants/Gemstone/Quartz</uiIconPath>
+              <spawnOnInteractionCell>true</spawnOnInteractionCell>
+              <labelOverride>Grow 512 quartz crystals in 20 days</labelOverride>
+              <priorityInBillList>0</priorityInBillList>
+              <ticks>1200000</ticks>
+              <ingredients>
+                <li>
+                  <thing>WoodLog</thing>
+                  <countNeeded>0</countNeeded>
+                </li>
+              </ingredients>
+              <results>
+                <li>
+                  <thing>RawQuartzLeaf</thing>
+                  <count>512</count>
+                </li>
+              </results>
+              <autoExtract>true</autoExtract>
+              <researchPrerequisites>
+                <li>resourceleafs</li>
+              </researchPrerequisites>
+            </PipeSystem.ProcessDef>
+            <PipeSystem.ProcessDef>
+              <defName>AutoHydroponic_VGPSerpentine</defName>
+              <label>Growing serpentine crystals</label>
+              <description>Grow serpentine crystals.</description>
+              <uiIconPath>Things/Plants/Gemstone/Serpentine</uiIconPath>
+              <spawnOnInteractionCell>true</spawnOnInteractionCell>
+              <labelOverride>Grow 512 serpentine crystals in 20 days</labelOverride>
+              <priorityInBillList>0</priorityInBillList>
+              <ticks>1200000</ticks>
+              <ingredients>
+                <li>
+                  <thing>WoodLog</thing>
+                  <countNeeded>0</countNeeded>
+                </li>
+              </ingredients>
+              <results>
+                <li>
+                  <thing>RawSerpentineLeaf</thing>
+                  <count>512</count>
+                </li>
+              </results>
+              <autoExtract>true</autoExtract>
+              <researchPrerequisites>
+                <li>resourceleafs</li>
+              </researchPrerequisites>
+            </PipeSystem.ProcessDef>
+            <PipeSystem.ProcessDef>
+              <defName>AutoHydroponic_VGPTurquoise</defName>
+              <label>Growing turquoise crystals</label>
+              <description>Grow turquoise crystals.</description>
+              <uiIconPath>Things/Plants/Gemstone/Turquoise</uiIconPath>
+              <spawnOnInteractionCell>true</spawnOnInteractionCell>
+              <labelOverride>Grow 512 turquoise crystals in 20 days</labelOverride>
+              <priorityInBillList>0</priorityInBillList>
+              <ticks>1200000</ticks>
+              <ingredients>
+                <li>
+                  <thing>WoodLog</thing>
+                  <countNeeded>0</countNeeded>
+                </li>
+              </ingredients>
+              <results>
+                <li>
+                  <thing>RawTurquoiseLeaf</thing>
+                  <count>512</count>
+                </li>
+              </results>
+              <autoExtract>true</autoExtract>
+              <researchPrerequisites>
+                <li>resourceleafs</li>
+              </researchPrerequisites>
+            </PipeSystem.ProcessDef>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <xpath>Defs/ThingDef[defName="AutoHydroponic"]/comps/li[@Class="PipeSystem.CompProperties_AdvancedResourceProcessor"]/processes</xpath>
+          <value>
+            <li>AutoHydroponic_VGPAmethyst</li>
+            <li>AutoHydroponic_VGPChalcedony</li>
+            <li>AutoHydroponic_VGPCitrine</li>
+            <li>AutoHydroponic_VGPEmerald</li>
+            <li>AutoHydroponic_VGPGarnet</li>
+            <li>AutoHydroponic_VGPLapis</li>
+            <li>AutoHydroponic_VGPQuartz</li>
+            <li>AutoHydroponic_VGPSerpentine</li>
+            <li>AutoHydroponic_VGPTurquoise</li>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <xpath>Defs</xpath>
+          <value>
+            <PipeSystem.ProcessDef>
+              <defName>AutoHydroponic_VGPAmethystSm</defName>
+              <label>Growing amethyst crystals</label>
+              <description>Grow amethyst crystals.</description>
+              <uiIconPath>Things/Plants/Gemstone/Amethyst</uiIconPath>
+              <spawnOnInteractionCell>true</spawnOnInteractionCell>
+              <labelOverride>Grow 256 amethyst crystals in 20 days</labelOverride>
+              <priorityInBillList>0</priorityInBillList>
+              <ticks>1200000</ticks>
+              <ingredients>
+                <li>
+                  <thing>WoodLog</thing>
+                  <countNeeded>0</countNeeded>
+                </li>
+              </ingredients>
+              <results>
+                <li>
+                  <thing>RawamethystLeaf</thing>
+                  <count>256</count>
+                </li>
+              </results>
+              <autoExtract>true</autoExtract>
+              <researchPrerequisites>
+                <li>resourceleafs</li>
+              </researchPrerequisites>
+            </PipeSystem.ProcessDef>
+            <PipeSystem.ProcessDef>
+              <defName>AutoHydroponic_VGPChalcedonySm</defName>
+              <label>Growing chalcedony crystals</label>
+              <description>Grow chalcedony crystals.</description>
+              <uiIconPath>Things/Plants/Gemstone/Chalcedony</uiIconPath>
+              <spawnOnInteractionCell>true</spawnOnInteractionCell>
+              <labelOverride>Grow 256 chalcedony crystals in 20 days</labelOverride>
+              <priorityInBillList>0</priorityInBillList>
+              <ticks>1200000</ticks>
+              <ingredients>
+                <li>
+                  <thing>WoodLog</thing>
+                  <countNeeded>0</countNeeded>
+                </li>
+              </ingredients>
+              <results>
+                <li>
+                  <thing>RawChalcedonyLeaf</thing>
+                  <count>256</count>
+                </li>
+              </results>
+              <autoExtract>true</autoExtract>
+              <researchPrerequisites>
+                <li>resourceleafs</li>
+              </researchPrerequisites>
+            </PipeSystem.ProcessDef>
+            <PipeSystem.ProcessDef>
+              <defName>AutoHydroponic_VGPCitrineSm</defName>
+              <label>Growing citrine crystals</label>
+              <description>Grow citrine crystals.</description>
+              <uiIconPath>Things/Plants/Gemstone/Citrine</uiIconPath>
+              <spawnOnInteractionCell>true</spawnOnInteractionCell>
+              <labelOverride>Grow 256 citrine crystals in 20 days</labelOverride>
+              <priorityInBillList>0</priorityInBillList>
+              <ticks>1200000</ticks>
+              <ingredients>
+                <li>
+                  <thing>WoodLog</thing>
+                  <countNeeded>0</countNeeded>
+                </li>
+              </ingredients>
+              <results>
+                <li>
+                  <thing>RawCitrineLeaf</thing>
+                  <count>256</count>
+                </li>
+              </results>
+              <autoExtract>true</autoExtract>
+              <researchPrerequisites>
+                <li>resourceleafs</li>
+              </researchPrerequisites>
+            </PipeSystem.ProcessDef>
+            <PipeSystem.ProcessDef>
+              <defName>AutoHydroponic_VGPEmeraldSm</defName>
+              <label>Growing emerald crystals</label>
+              <description>Grow emerald crystals.</description>
+              <uiIconPath>Things/Plants/Gemstone/Emerald</uiIconPath>
+              <spawnOnInteractionCell>true</spawnOnInteractionCell>
+              <labelOverride>Grow 128 emerald crystals in 20 days</labelOverride>
+              <priorityInBillList>0</priorityInBillList>
+              <ticks>1200000</ticks>
+              <ingredients>
+                <li>
+                  <thing>WoodLog</thing>
+                  <countNeeded>0</countNeeded>
+                </li>
+              </ingredients>
+              <results>
+                <li>
+                  <thing>RawEmeraldLeaf</thing>
+                  <count>128</count>
+                </li>
+              </results>
+              <autoExtract>true</autoExtract>
+              <researchPrerequisites>
+                <li>resourceleafs</li>
+              </researchPrerequisites>
+            </PipeSystem.ProcessDef>
+            <PipeSystem.ProcessDef>
+              <defName>AutoHydroponic_VGPGarnetSm</defName>
+              <label>Growing garnet crystals</label>
+              <description>Grow garnet crystals.</description>
+              <uiIconPath>Things/Plants/Gemstone/Garnet</uiIconPath>
+              <spawnOnInteractionCell>true</spawnOnInteractionCell>
+              <labelOverride>Grow 256 garnet crystals in 20 days</labelOverride>
+              <priorityInBillList>0</priorityInBillList>
+              <ticks>1200000</ticks>
+              <ingredients>
+                <li>
+                  <thing>WoodLog</thing>
+                  <countNeeded>0</countNeeded>
+                </li>
+              </ingredients>
+              <results>
+                <li>
+                  <thing>RawGarnetLeaf</thing>
+                  <count>256</count>
+                </li>
+              </results>
+              <autoExtract>true</autoExtract>
+              <researchPrerequisites>
+                <li>resourceleafs</li>
+              </researchPrerequisites>
+            </PipeSystem.ProcessDef>
+            <PipeSystem.ProcessDef>
+              <defName>AutoHydroponic_VGPLapisSm</defName>
+              <label>Growing lapis crystals</label>
+              <description>Grow lapis crystals.</description>
+              <uiIconPath>Things/Plants/Gemstone/Lapis</uiIconPath>
+              <spawnOnInteractionCell>true</spawnOnInteractionCell>
+              <labelOverride>Grow 256 lapis crystals in 20 days</labelOverride>
+              <priorityInBillList>0</priorityInBillList>
+              <ticks>1200000</ticks>
+              <ingredients>
+                <li>
+                  <thing>WoodLog</thing>
+                  <countNeeded>0</countNeeded>
+                </li>
+              </ingredients>
+              <results>
+                <li>
+                  <thing>RawLapisLeaf</thing>
+                  <count>256</count>
+                </li>
+              </results>
+              <autoExtract>true</autoExtract>
+              <researchPrerequisites>
+                <li>resourceleafs</li>
+              </researchPrerequisites>
+            </PipeSystem.ProcessDef>
+            <PipeSystem.ProcessDef>
+              <defName>AutoHydroponic_VGPQuartzSm</defName>
+              <label>Growing quartz crystals</label>
+              <description>Grow quartz crystals.</description>
+              <uiIconPath>Things/Plants/Gemstone/Quartz</uiIconPath>
+              <spawnOnInteractionCell>true</spawnOnInteractionCell>
+              <labelOverride>Grow 256 quartz crystals in 20 days</labelOverride>
+              <priorityInBillList>0</priorityInBillList>
+              <ticks>1200000</ticks>
+              <ingredients>
+                <li>
+                  <thing>WoodLog</thing>
+                  <countNeeded>0</countNeeded>
+                </li>
+              </ingredients>
+              <results>
+                <li>
+                  <thing>RawQuartzLeaf</thing>
+                  <count>256</count>
+                </li>
+              </results>
+              <autoExtract>true</autoExtract>
+              <researchPrerequisites>
+                <li>resourceleafs</li>
+              </researchPrerequisites>
+            </PipeSystem.ProcessDef>
+            <PipeSystem.ProcessDef>
+              <defName>AutoHydroponic_VGPSerpentineSm</defName>
+              <label>Growing serpentine crystals</label>
+              <description>Grow serpentine crystals.</description>
+              <uiIconPath>Things/Plants/Gemstone/Serpentine</uiIconPath>
+              <spawnOnInteractionCell>true</spawnOnInteractionCell>
+              <labelOverride>Grow 256 serpentine crystals in 20 days</labelOverride>
+              <priorityInBillList>0</priorityInBillList>
+              <ticks>1200000</ticks>
+              <ingredients>
+                <li>
+                  <thing>WoodLog</thing>
+                  <countNeeded>0</countNeeded>
+                </li>
+              </ingredients>
+              <results>
+                <li>
+                  <thing>RawSerpentineLeaf</thing>
+                  <count>256</count>
+                </li>
+              </results>
+              <autoExtract>true</autoExtract>
+              <researchPrerequisites>
+                <li>resourceleafs</li>
+              </researchPrerequisites>
+            </PipeSystem.ProcessDef>
+            <PipeSystem.ProcessDef>
+              <defName>AutoHydroponic_VGPTurquoiseSm</defName>
+              <label>Growing turquoise crystals</label>
+              <description>Grow turquoise crystals.</description>
+              <uiIconPath>Things/Plants/Gemstone/Turquoise</uiIconPath>
+              <spawnOnInteractionCell>true</spawnOnInteractionCell>
+              <labelOverride>Grow 256 turquoise crystals in 20 days</labelOverride>
+              <priorityInBillList>0</priorityInBillList>
+              <ticks>1200000</ticks>
+              <ingredients>
+                <li>
+                  <thing>WoodLog</thing>
+                  <countNeeded>0</countNeeded>
+                </li>
+              </ingredients>
+              <results>
+                <li>
+                  <thing>RawTurquoiseLeaf</thing>
+                  <count>256</count>
+                </li>
+              </results>
+              <autoExtract>true</autoExtract>
+              <researchPrerequisites>
+                <li>resourceleafs</li>
+              </researchPrerequisites>
+            </PipeSystem.ProcessDef>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <xpath>Defs/ThingDef[defName="SmallAutoHydroponic"]/comps/li[@Class="PipeSystem.CompProperties_AdvancedResourceProcessor"]/processes</xpath>
+          <value>
+            <li>AutoHydroponic_VGPAmethystSm</li>
+            <li>AutoHydroponic_VGPChalcedonySm</li>
+            <li>AutoHydroponic_VGPCitrineSm</li>
+            <li>AutoHydroponic_VGPEmeraldSm</li>
+            <li>AutoHydroponic_VGPGarnetSm</li>
+            <li>AutoHydroponic_VGPLapisSm</li>
+            <li>AutoHydroponic_VGPQuartzSm</li>
+            <li>AutoHydroponic_VGPSerpentineSm</li>
+            <li>AutoHydroponic_VGPTurquoiseSm</li>
+          </value>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Astra Militarum Imperial Guard Core Mod v2.3</li>
+    </mods>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationAdd">
+          <xpath>Defs</xpath>
+          <value>
+            <PipeSystem.ProcessDef>
+              <defName>AutoHydroponic_VGPAdamantium</defName>
+              <label>Growing adamantium bulbs</label>
+              <description>Grow adamantium bulbs.</description>
+              <uiIconPath>Things/Plants/Adamantium</uiIconPath>
+              <spawnOnInteractionCell>true</spawnOnInteractionCell>
+              <labelOverride>Grow 512 adamantium bulbs in 20 days</labelOverride>
+              <priorityInBillList>0</priorityInBillList>
+              <ticks>1200000</ticks>
+              <ingredients>
+                <li>
+                  <thing>WoodLog</thing>
+                  <countNeeded>0</countNeeded>
+                </li>
+              </ingredients>
+              <results>
+                <li>
+                  <thing>RawAdamantiumbulbs</thing>
+                  <count>512</count>
+                </li>
+              </results>
+              <autoExtract>true</autoExtract>
+              <researchPrerequisites>
+                <li>resourceleafs</li>
+              </researchPrerequisites>
+            </PipeSystem.ProcessDef>
+            <PipeSystem.ProcessDef>
+              <defName>AutoHydroponic_VGPCeramite</defName>
+              <label>Growing ceramite bulbs</label>
+              <description>Grow ceramite bulbs.</description>
+              <uiIconPath>Things/Plants/Ceramite</uiIconPath>
+              <spawnOnInteractionCell>true</spawnOnInteractionCell>
+              <labelOverride>Grow 512 ceramite bulbs in 18 days</labelOverride>
+              <priorityInBillList>0</priorityInBillList>
+              <ticks>1080000</ticks>
+              <ingredients>
+                <li>
+                  <thing>WoodLog</thing>
+                  <countNeeded>0</countNeeded>
+                </li>
+              </ingredients>
+              <results>
+                <li>
+                  <thing>RawCeramiteBulb</thing>
+                  <count>512</count>
+                </li>
+              </results>
+              <autoExtract>true</autoExtract>
+              <researchPrerequisites>
+                <li>resourceleafs</li>
+              </researchPrerequisites>
+            </PipeSystem.ProcessDef>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <xpath>Defs/ThingDef[defName="AutoHydroponic"]/comps/li[@Class="PipeSystem.CompProperties_AdvancedResourceProcessor"]/processes</xpath>
+          <value>
+            <li>AutoHydroponic_VGPAdamantium</li>
+            <li>AutoHydroponic_VGPCeramite</li>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <xpath>Defs</xpath>
+          <value>
+            <PipeSystem.ProcessDef>
+              <defName>AutoHydroponic_VGPAdamantiumSm</defName>
+              <label>Growing adamantium bulbs</label>
+              <description>Grow adamantium bulbs.</description>
+              <uiIconPath>Things/Plants/Adamantium</uiIconPath>
+              <spawnOnInteractionCell>true</spawnOnInteractionCell>
+              <labelOverride>Grow 256 adamantium bulbs in 20 days</labelOverride>
+              <priorityInBillList>0</priorityInBillList>
+              <ticks>1200000</ticks>
+              <ingredients>
+                <li>
+                  <thing>WoodLog</thing>
+                  <countNeeded>0</countNeeded>
+                </li>
+              </ingredients>
+              <results>
+                <li>
+                  <thing>RawAdamantiumbulbs</thing>
+                  <count>256</count>
+                </li>
+              </results>
+              <autoExtract>true</autoExtract>
+              <researchPrerequisites>
+                <li>resourceleafs</li>
+              </researchPrerequisites>
+            </PipeSystem.ProcessDef>
+            <PipeSystem.ProcessDef>
+              <defName>AutoHydroponic_VGPCeramiteSm</defName>
+              <label>Growing ceramite bulbs</label>
+              <description>Grow ceramite bulbs.</description>
+              <uiIconPath>Things/Plants/Ceramite</uiIconPath>
+              <spawnOnInteractionCell>true</spawnOnInteractionCell>
+              <labelOverride>Grow 256 ceramite bulbs in 18 days</labelOverride>
+              <priorityInBillList>0</priorityInBillList>
+              <ticks>1080000</ticks>
+              <ingredients>
+                <li>
+                  <thing>WoodLog</thing>
+                  <countNeeded>0</countNeeded>
+                </li>
+              </ingredients>
+              <results>
+                <li>
+                  <thing>RawCeramiteBulb</thing>
+                  <count>256</count>
+                </li>
+              </results>
+              <autoExtract>true</autoExtract>
+              <researchPrerequisites>
+                <li>resourceleafs</li>
+              </researchPrerequisites>
+            </PipeSystem.ProcessDef>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <xpath>Defs/ThingDef[defName="SmallAutoHydroponic"]/comps/li[@Class="PipeSystem.CompProperties_AdvancedResourceProcessor"]/processes</xpath>
+          <value>
+            <li>AutoHydroponic_VGPAdamantiumSm</li>
+            <li>AutoHydroponic_VGPCeramiteSm</li>
+          </value>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+</Patch>

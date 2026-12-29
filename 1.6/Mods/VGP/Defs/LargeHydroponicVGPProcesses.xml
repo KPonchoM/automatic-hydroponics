@@ -1,10 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Defs>
-  <!-- One full VGP growDays cycle at 60,000 ticks/day. Batch = harvestYield x 32 plants. -->
+  <!-- I used one full growing cycle and counted 32 plants in this bay. -->
   <PipeSystem.ProcessDef MayRequire="dismarzero.vgp.vgpvegetablegarden">
     <defName>AutoHydroponic_VGPBarley</defName>
     <label>Growing barley</label>
     <description>Grow barley.</description>
+    <uiIconPath>Things/Plants/BarleyPlant</uiIconPath>
     <spawnOnInteractionCell>true</spawnOnInteractionCell>
     <labelOverride>Grow 416 barley in 7 days</labelOverride>
     <priorityInBillList>0</priorityInBillList>
@@ -27,6 +28,7 @@
     <defName>AutoHydroponic_VGPSnowbeet</defName>
     <label>Growing snow beets</label>
     <description>Grow snow beets.</description>
+    <uiIconPath>Things/Plants/SnowBeetPlant</uiIconPath>
     <spawnOnInteractionCell>true</spawnOnInteractionCell>
     <labelOverride>Grow 352 snow beets in 6 days</labelOverride>
     <priorityInBillList>0</priorityInBillList>
@@ -52,6 +54,7 @@
     <defName>AutoHydroponic_VGPRedLentil</defName>
     <label>Growing red lentils</label>
     <description>Grow red lentils.</description>
+    <uiIconPath>Things/Plants/RedLentilPlant</uiIconPath>
     <spawnOnInteractionCell>true</spawnOnInteractionCell>
     <labelOverride>Grow 192 red lentils in 3.75 days</labelOverride>
     <priorityInBillList>0</priorityInBillList>
@@ -77,6 +80,7 @@
     <defName>AutoHydroponic_VGPBean</defName>
     <label>Growing beans</label>
     <description>Grow beans.</description>
+    <uiIconPath>Things/Plants/beanPlant</uiIconPath>
     <spawnOnInteractionCell>true</spawnOnInteractionCell>
     <labelOverride>Grow 256 beans in 4.5 days</labelOverride>
     <priorityInBillList>0</priorityInBillList>
@@ -102,6 +106,7 @@
     <defName>AutoHydroponic_VGPGrape</defName>
     <label>Growing grapes</label>
     <description>Grow grapes.</description>
+    <uiIconPath>Things/Plants/grapePlant</uiIconPath>
     <spawnOnInteractionCell>true</spawnOnInteractionCell>
     <labelOverride>Grow 256 grapes in 6.5 days</labelOverride>
     <priorityInBillList>0</priorityInBillList>
@@ -127,6 +132,7 @@
     <defName>AutoHydroponic_VGPBlueberry</defName>
     <label>Growing blueberries</label>
     <description>Grow blueberries.</description>
+    <uiIconPath>Things/Plants/blueberryPlant</uiIconPath>
     <spawnOnInteractionCell>true</spawnOnInteractionCell>
     <labelOverride>Grow 256 blueberries in 6.5 days</labelOverride>
     <priorityInBillList>0</priorityInBillList>
@@ -152,6 +158,7 @@
     <defName>AutoHydroponic_VGPWatermelon</defName>
     <label>Growing watermelons</label>
     <description>Grow watermelons.</description>
+    <uiIconPath>Things/Plants/watermelonPlant</uiIconPath>
     <spawnOnInteractionCell>true</spawnOnInteractionCell>
     <labelOverride>Grow 192 watermelons in 5 days</labelOverride>
     <priorityInBillList>0</priorityInBillList>
@@ -177,6 +184,7 @@
     <defName>AutoHydroponic_VGPPineapple</defName>
     <label>Growing pineapples</label>
     <description>Grow pineapples.</description>
+    <uiIconPath>Things/Plants/pineapplePlant</uiIconPath>
     <spawnOnInteractionCell>true</spawnOnInteractionCell>
     <labelOverride>Grow 224 pineapples in 5.75 days</labelOverride>
     <priorityInBillList>0</priorityInBillList>
@@ -202,6 +210,7 @@
     <defName>AutoHydroponic_VGPCloudberry</defName>
     <label>Growing cloudberries</label>
     <description>Grow cloudberries.</description>
+    <uiIconPath>Things/Plants/cloudberryPlant</uiIconPath>
     <spawnOnInteractionCell>true</spawnOnInteractionCell>
     <labelOverride>Grow 224 cloudberries in 6 days</labelOverride>
     <priorityInBillList>0</priorityInBillList>
@@ -227,6 +236,7 @@
     <defName>AutoHydroponic_VGPGooseberry</defName>
     <label>Growing gooseberries</label>
     <description>Grow gooseberries.</description>
+    <uiIconPath>Things/Plants/gooseberryPlant</uiIconPath>
     <spawnOnInteractionCell>true</spawnOnInteractionCell>
     <labelOverride>Grow 224 gooseberries in 6.25 days</labelOverride>
     <priorityInBillList>0</priorityInBillList>
@@ -252,6 +262,7 @@
     <defName>AutoHydroponic_VGPCoffee</defName>
     <label>Growing coffee beans</label>
     <description>Grow coffee beans.</description>
+    <uiIconPath>Things/Plants/CoffeePlant</uiIconPath>
     <spawnOnInteractionCell>true</spawnOnInteractionCell>
     <labelOverride>Grow 160 coffee beans in 4.5 days</labelOverride>
     <priorityInBillList>0</priorityInBillList>
@@ -274,6 +285,7 @@
     <defName>AutoHydroponic_VGPTea</defName>
     <label>Growing tea leaves</label>
     <description>Grow tea leaves.</description>
+    <uiIconPath>Things/Plants/teaPlant</uiIconPath>
     <spawnOnInteractionCell>true</spawnOnInteractionCell>
     <labelOverride>Grow 160 tea leaves in 4.25 days</labelOverride>
     <priorityInBillList>0</priorityInBillList>
@@ -296,6 +308,7 @@
     <defName>AutoHydroponic_VGPMushroom</defName>
     <label>Growing mushrooms</label>
     <description>Grow mushrooms.</description>
+    <uiIconPath>Things/Plants/Mushroom/mushroomPlant_A</uiIconPath>
     <spawnOnInteractionCell>true</spawnOnInteractionCell>
     <labelOverride>Grow 160 mushrooms in 4.75 days</labelOverride>
     <priorityInBillList>0</priorityInBillList>
@@ -340,34 +353,10 @@
     </researchPrerequisites>
   </PipeSystem.ProcessDef>
   <PipeSystem.ProcessDef MayRequire="dismarzero.vgp.vgpvegetablegarden">
-    <defName>AutoHydroponic_VGPAgave</defName>
-    <label>Growing agave</label>
-    <description>Grow agave.</description>
-    <spawnOnInteractionCell>true</spawnOnInteractionCell>
-    <labelOverride>Grow 192 agave in 5 days</labelOverride>
-    <priorityInBillList>0</priorityInBillList>
-    <ticks>300000</ticks>
-    <ingredients>
-      <li>
-        <thing>WoodLog</thing>
-        <countNeeded>0</countNeeded>
-      </li>
-    </ingredients>
-    <results>
-      <li>
-        <thing>RawAgave</thing>
-        <count>192</count>
-      </li>
-    </results>
-    <autoExtract>true</autoExtract>
-    <researchPrerequisites>
-      <li>agricultureII</li>
-    </researchPrerequisites>
-  </PipeSystem.ProcessDef>
-  <PipeSystem.ProcessDef MayRequire="dismarzero.vgp.vgpvegetablegarden">
     <defName>AutoHydroponic_VGPCactus</defName>
     <label>Growing cactus fruit</label>
     <description>Grow cactus fruit.</description>
+    <uiIconPath>Things/Veg/CactusFruit</uiIconPath>
     <spawnOnInteractionCell>true</spawnOnInteractionCell>
     <labelOverride>Grow 96 cactus fruit in 2.5 days</labelOverride>
     <priorityInBillList>0</priorityInBillList>
@@ -386,10 +375,12 @@
     </results>
     <autoExtract>true</autoExtract>
   </PipeSystem.ProcessDef>
+  <!-- I checked the parent here. Regular bamboo uses the crop base. It's the bonsai that uses the fruit tree base. -->
   <PipeSystem.ProcessDef MayRequire="dismarzero.vgp.vgpvegetablegarden">
     <defName>AutoHydroponic_VGPBamboo</defName>
     <label>Growing bamboo</label>
     <description>Grow bamboo.</description>
+    <uiIconPath>Things/Plants/bambooPlant</uiIconPath>
     <spawnOnInteractionCell>true</spawnOnInteractionCell>
     <labelOverride>Grow 448 bamboo in 10 days</labelOverride>
     <priorityInBillList>0</priorityInBillList>
@@ -412,6 +403,7 @@
     <defName>AutoHydroponic_VGPCocoa</defName>
     <label>Growing chocolate</label>
     <description>Grow chocolate.</description>
+    <uiIconPath>Things/Plants/cocoaPlant</uiIconPath>
     <spawnOnInteractionCell>true</spawnOnInteractionCell>
     <labelOverride>Grow 64 chocolate in 6 days</labelOverride>
     <priorityInBillList>0</priorityInBillList>
@@ -451,6 +443,76 @@
       <li>
         <thing>RawFungus</thing>
         <count>544</count>
+      </li>
+    </results>
+    <autoExtract>true</autoExtract>
+  </PipeSystem.ProcessDef>
+  <!-- I checked the wild fruit too. Each has its own plant def, even when the harvest is the same. -->
+  <PipeSystem.ProcessDef MayRequire="dismarzero.vgp.vgpvegetablegarden">
+    <defName>AutoHydroponic_VGPWildPineapple</defName>
+    <label>Growing wild pineapple</label>
+    <description>Grow wild pineapple.</description>
+    <uiIconPath>Things/Plants/pineapplePlant</uiIconPath>
+    <spawnOnInteractionCell>true</spawnOnInteractionCell>
+    <labelOverride>Grow 192 wild pineapple in 5.75 days</labelOverride>
+    <priorityInBillList>0</priorityInBillList>
+    <ticks>345000</ticks>
+    <ingredients>
+      <li>
+        <thing>WoodLog</thing>
+        <countNeeded>0</countNeeded>
+      </li>
+    </ingredients>
+    <results>
+      <li>
+        <thing>Rawpineapple</thing>
+        <count>192</count>
+      </li>
+    </results>
+    <autoExtract>true</autoExtract>
+  </PipeSystem.ProcessDef>
+  <PipeSystem.ProcessDef MayRequire="dismarzero.vgp.vgpvegetablegarden">
+    <defName>AutoHydroponic_VGPWildCloudberry</defName>
+    <label>Growing wild cloudberry</label>
+    <description>Grow wild cloudberry.</description>
+    <uiIconPath>Things/Plants/cloudberryPlant</uiIconPath>
+    <spawnOnInteractionCell>true</spawnOnInteractionCell>
+    <labelOverride>Grow 224 wild cloudberry in 6.25 days</labelOverride>
+    <priorityInBillList>0</priorityInBillList>
+    <ticks>375000</ticks>
+    <ingredients>
+      <li>
+        <thing>WoodLog</thing>
+        <countNeeded>0</countNeeded>
+      </li>
+    </ingredients>
+    <results>
+      <li>
+        <thing>Rawcloudberry</thing>
+        <count>224</count>
+      </li>
+    </results>
+    <autoExtract>true</autoExtract>
+  </PipeSystem.ProcessDef>
+  <PipeSystem.ProcessDef MayRequire="dismarzero.vgp.vgpvegetablegarden">
+    <defName>AutoHydroponic_VGPWildGooseberry</defName>
+    <label>Growing wild gooseberry</label>
+    <description>Grow wild gooseberry.</description>
+    <uiIconPath>Things/Plants/gooseberryPlant</uiIconPath>
+    <spawnOnInteractionCell>true</spawnOnInteractionCell>
+    <labelOverride>Grow 224 wild gooseberry in 6.25 days</labelOverride>
+    <priorityInBillList>0</priorityInBillList>
+    <ticks>375000</ticks>
+    <ingredients>
+      <li>
+        <thing>WoodLog</thing>
+        <countNeeded>0</countNeeded>
+      </li>
+    </ingredients>
+    <results>
+      <li>
+        <thing>Rawgooseberry</thing>
+        <count>224</count>
       </li>
     </results>
     <autoExtract>true</autoExtract>

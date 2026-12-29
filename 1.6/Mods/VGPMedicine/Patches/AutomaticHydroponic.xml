@@ -1,20 +1,138 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Patch>
+  <!-- I missed the dandelions because they only had the Ground tag. They still give cuttings. -->
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="VG_Plant_Bloodroot"]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationAdd">
+          <xpath>Defs</xpath>
+          <value>
+            <PipeSystem.ProcessDef>
+              <defName>AutoHydroponic_VGPBloodroot</defName>
+              <label>Growing bloodroot pistils</label>
+              <description>Grow bloodroot pistils.</description>
+              <uiIconPath>Things/Plants/Bloodroot</uiIconPath>
+              <spawnOnInteractionCell>true</spawnOnInteractionCell>
+              <labelOverride>Grow 160 bloodroot pistils in 10 days</labelOverride>
+              <priorityInBillList>0</priorityInBillList>
+              <ticks>600000</ticks>
+              <ingredients>
+                <li>
+                  <thing>WoodLog</thing>
+                  <countNeeded>0</countNeeded>
+                </li>
+              </ingredients>
+              <results>
+                <li>
+                  <thing>VG_Bloodrootpistil</thing>
+                  <count>160</count>
+                </li>
+              </results>
+              <autoExtract>true</autoExtract>
+              <researchPrerequisites>
+                <li>DrugProduction</li>
+              </researchPrerequisites>
+            </PipeSystem.ProcessDef>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <xpath>Defs/ThingDef[defName="AutoHydroponic"]/comps/li[@Class="PipeSystem.CompProperties_AdvancedResourceProcessor"]/processes</xpath>
+          <value>
+            <li>AutoHydroponic_VGPBloodroot</li>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <xpath>Defs</xpath>
+          <value>
+            <PipeSystem.ProcessDef>
+              <defName>AutoHydroponic_VGPBloodrootSm</defName>
+              <label>Growing bloodroot pistils</label>
+              <description>Grow bloodroot pistils.</description>
+              <uiIconPath>Things/Plants/Bloodroot</uiIconPath>
+              <spawnOnInteractionCell>true</spawnOnInteractionCell>
+              <labelOverride>Grow 80 bloodroot pistils in 10 days</labelOverride>
+              <priorityInBillList>0</priorityInBillList>
+              <ticks>600000</ticks>
+              <ingredients>
+                <li>
+                  <thing>WoodLog</thing>
+                  <countNeeded>0</countNeeded>
+                </li>
+              </ingredients>
+              <results>
+                <li>
+                  <thing>VG_Bloodrootpistil</thing>
+                  <count>80</count>
+                </li>
+              </results>
+              <autoExtract>true</autoExtract>
+              <researchPrerequisites>
+                <li>DrugProduction</li>
+              </researchPrerequisites>
+            </PipeSystem.ProcessDef>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <xpath>Defs/ThingDef[defName="SmallAutoHydroponic"]/comps/li[@Class="PipeSystem.CompProperties_AdvancedResourceProcessor"]/processes</xpath>
+          <value>
+            <li>AutoHydroponic_VGPBloodrootSm</li>
+          </value>
+        </li>
+      </operations>
+    </match>
+  </Operation>
   <Operation Class="PatchOperationAdd">
     <xpath>Defs/ThingDef[defName="AutoHydroponic"]/comps/li[@Class="PipeSystem.CompProperties_AdvancedResourceProcessor"]/processes</xpath>
     <value>
       <li>AutoHydroponic_VGPNeutroFlower</li>
       <li>AutoHydroponic_VGPAlyssum</li>
       <li>AutoHydroponic_VGPTobacco</li>
+      <li>AutoHydroponic_VGPDandelion</li>
     </value>
   </Operation>
+  <!-- I found the same ambrosia bush in both mods. Medicine only needs this bill if Vegetable Garden didn't add it. -->
   <Operation Class="PatchOperationConditional">
-    <xpath>Defs/PipeSystem.ProcessDef[defName="AutoHydroponic_VGPAmbrosia"]</xpath>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>Defs/ThingDef[defName="AutoHydroponic"]/comps/li[@Class="PipeSystem.CompProperties_AdvancedResourceProcessor"]/processes</xpath>
-      <value>
-        <li>AutoHydroponic_VGPMedicineAmbrosia</li>
-      </value>
+    <xpath>Defs/PipeSystem.ProcessDef[defName="AutoHydroponic_VGPAmbrosia" and results/li/thing="Ambrosia"]</xpath>
+    <nomatch Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationAdd">
+          <xpath>Defs</xpath>
+          <value>
+            <PipeSystem.ProcessDef>
+              <defName>AutoHydroponic_VGPMedicineAmbrosia</defName>
+              <label>Growing ambrosia</label>
+              <description>Grow ambrosia.</description>
+              <spawnOnInteractionCell>true</spawnOnInteractionCell>
+              <labelOverride>Grow 128 ambrosia in 6 days</labelOverride>
+              <priorityInBillList>0</priorityInBillList>
+              <ticks>360000</ticks>
+              <ingredients>
+                <li>
+                  <thing>WoodLog</thing>
+                  <countNeeded>0</countNeeded>
+                </li>
+              </ingredients>
+              <results>
+                <li>
+                  <thing>Ambrosia</thing>
+                  <count>128</count>
+                </li>
+              </results>
+              <autoExtract>true</autoExtract>
+              <researchPrerequisites>
+                <li>VG_Ambrosia</li>
+              </researchPrerequisites>
+            </PipeSystem.ProcessDef>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <xpath>Defs/ThingDef[defName="AutoHydroponic"]/comps/li[@Class="PipeSystem.CompProperties_AdvancedResourceProcessor"]/processes</xpath>
+          <value>
+            <li>AutoHydroponic_VGPMedicineAmbrosia</li>
+          </value>
+        </li>
+      </operations>
     </nomatch>
   </Operation>
   <Operation Class="PatchOperationAdd">
@@ -23,15 +141,51 @@
       <li>AutoHydroponic_VGPNeutroFlowerSm</li>
       <li>AutoHydroponic_VGPAlyssumSm</li>
       <li>AutoHydroponic_VGPTobaccoSm</li>
+      <li>AutoHydroponic_VGPDandelionSm</li>
     </value>
   </Operation>
+  <!-- I found the same ambrosia bush in both mods. Medicine only needs this bill if Vegetable Garden didn't add it. -->
   <Operation Class="PatchOperationConditional">
-    <xpath>Defs/PipeSystem.ProcessDef[defName="AutoHydroponic_VGPAmbrosiaSm"]</xpath>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>Defs/ThingDef[defName="SmallAutoHydroponic"]/comps/li[@Class="PipeSystem.CompProperties_AdvancedResourceProcessor"]/processes</xpath>
-      <value>
-        <li>AutoHydroponic_VGPMedicineAmbrosiaSm</li>
-      </value>
+    <xpath>Defs/PipeSystem.ProcessDef[defName="AutoHydroponic_VGPAmbrosiaSm" and results/li/thing="Ambrosia"]</xpath>
+    <nomatch Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationAdd">
+          <xpath>Defs</xpath>
+          <value>
+            <PipeSystem.ProcessDef>
+              <defName>AutoHydroponic_VGPMedicineAmbrosiaSm</defName>
+              <label>Growing ambrosia</label>
+              <description>Grow ambrosia.</description>
+              <spawnOnInteractionCell>true</spawnOnInteractionCell>
+              <labelOverride>Grow 64 ambrosia in 6 days</labelOverride>
+              <priorityInBillList>0</priorityInBillList>
+              <ticks>360000</ticks>
+              <ingredients>
+                <li>
+                  <thing>WoodLog</thing>
+                  <countNeeded>0</countNeeded>
+                </li>
+              </ingredients>
+              <results>
+                <li>
+                  <thing>Ambrosia</thing>
+                  <count>64</count>
+                </li>
+              </results>
+              <autoExtract>true</autoExtract>
+              <researchPrerequisites>
+                <li>VG_Ambrosia</li>
+              </researchPrerequisites>
+            </PipeSystem.ProcessDef>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <xpath>Defs/ThingDef[defName="SmallAutoHydroponic"]/comps/li[@Class="PipeSystem.CompProperties_AdvancedResourceProcessor"]/processes</xpath>
+          <value>
+            <li>AutoHydroponic_VGPMedicineAmbrosiaSm</li>
+          </value>
+        </li>
+      </operations>
     </nomatch>
   </Operation>
 </Patch>

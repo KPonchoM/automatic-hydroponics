@@ -1,35 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Defs>
-  <!-- One full VGP growDays cycle at 60,000 ticks/day. Batch = harvestYield x 16 plants. -->
-  <PipeSystem.ProcessDef MayRequire="dismarzero.vgp.vgpgardenresources">
-    <defName>AutoHydroponic_VGPSteelLeafSm</defName>
-    <label>Growing steel shrooms</label>
-    <description>Grow steel shrooms.</description>
-    <spawnOnInteractionCell>true</spawnOnInteractionCell>
-    <labelOverride>Grow 256 steel shrooms in 12 days</labelOverride>
-    <priorityInBillList>0</priorityInBillList>
-    <ticks>720000</ticks>
-    <ingredients>
-      <li>
-        <thing>WoodLog</thing>
-        <countNeeded>0</countNeeded>
-      </li>
-    </ingredients>
-    <results>
-      <li>
-        <thing>RawSteelLeaf</thing>
-        <count>256</count>
-      </li>
-    </results>
-    <autoExtract>true</autoExtract>
-    <researchPrerequisites>
-      <li>resourceleafs</li>
-    </researchPrerequisites>
-  </PipeSystem.ProcessDef>
+  <!-- I used one full growing cycle and counted 16 plants in this bay. -->
   <PipeSystem.ProcessDef MayRequire="dismarzero.vgp.vgpgardenresources">
     <defName>AutoHydroponic_VGPPlasteelLeafSm</defName>
     <label>Growing plasteel bulb chunks</label>
     <description>Grow plasteel bulb chunks.</description>
+    <uiIconPath>Things/Plants/PlasteelPlant</uiIconPath>
     <spawnOnInteractionCell>true</spawnOnInteractionCell>
     <labelOverride>Grow 256 plasteel bulb chunks in 16 days</labelOverride>
     <priorityInBillList>0</priorityInBillList>
@@ -55,6 +31,7 @@
     <defName>AutoHydroponic_VGPGoldLeafSm</defName>
     <label>Growing gold fern leaves</label>
     <description>Grow gold fern leaves.</description>
+    <uiIconPath>Things/Plants/GoldPlant</uiIconPath>
     <spawnOnInteractionCell>true</spawnOnInteractionCell>
     <labelOverride>Grow 256 gold fern leaves in 16 days</labelOverride>
     <priorityInBillList>0</priorityInBillList>
@@ -80,6 +57,7 @@
     <defName>AutoHydroponic_VGPJadeLeafSm</defName>
     <label>Growing jade crystals</label>
     <description>Grow jade crystals.</description>
+    <uiIconPath>Things/Plants/JadePlant</uiIconPath>
     <spawnOnInteractionCell>true</spawnOnInteractionCell>
     <labelOverride>Grow 256 jade crystals in 16 days</labelOverride>
     <priorityInBillList>0</priorityInBillList>
@@ -105,6 +83,7 @@
     <defName>AutoHydroponic_VGPSilverLeafSm</defName>
     <label>Growing silver flower petals</label>
     <description>Grow silver flower petals.</description>
+    <uiIconPath>Things/Plants/SilverPlant</uiIconPath>
     <spawnOnInteractionCell>true</spawnOnInteractionCell>
     <labelOverride>Grow 256 silver flower petals in 18 days</labelOverride>
     <priorityInBillList>0</priorityInBillList>
@@ -130,6 +109,7 @@
     <defName>AutoHydroponic_VGPUraniumLeafSm</defName>
     <label>Growing uranium root bulbs</label>
     <description>Grow uranium root bulbs.</description>
+    <uiIconPath>Things/Plants/UraniumPlant</uiIconPath>
     <spawnOnInteractionCell>true</spawnOnInteractionCell>
     <labelOverride>Grow 256 uranium root bulbs in 20 days</labelOverride>
     <priorityInBillList>0</priorityInBillList>

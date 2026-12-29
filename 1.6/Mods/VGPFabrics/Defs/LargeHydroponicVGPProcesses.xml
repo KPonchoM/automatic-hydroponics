@@ -1,10 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Defs>
-  <!-- One full VGP growDays cycle at 60,000 ticks/day. Batch = harvestYield x 32 plants. -->
+  <!-- I used one full growing cycle and counted 32 plants in this bay. -->
   <PipeSystem.ProcessDef MayRequire="dismarzero.vgp.vgpgardenfabrics">
     <defName>AutoHydroponic_VGPFlax</defName>
     <label>Growing raw flax</label>
     <description>Grow raw flax.</description>
+    <uiIconPath>Things/Plants/flaxflower</uiIconPath>
     <spawnOnInteractionCell>true</spawnOnInteractionCell>
     <labelOverride>Grow 288 raw flax in 16.1 days</labelOverride>
     <priorityInBillList>0</priorityInBillList>

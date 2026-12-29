@@ -1,12 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Patch>
-  <!-- Prefer the VGP agave cycle when Vanilla Plants Expanded is also active. -->
-  <Operation Class="PatchOperationConditional">
-    <xpath>Defs/ThingDef[defName="AutoHydroponic"]/comps/li[@Class="PipeSystem.CompProperties_AdvancedResourceProcessor"]/processes/li[text()="AutoHydroponic_VPEAgave"]</xpath>
-    <match Class="PatchOperationRemove">
-      <xpath>Defs/ThingDef[defName="AutoHydroponic"]/comps/li[@Class="PipeSystem.CompProperties_AdvancedResourceProcessor"]/processes/li[text()="AutoHydroponic_VPEAgave"]</xpath>
-    </match>
-  </Operation>
+  <!-- I was getting two bills for agave. I kept VPE's when it's there since both give RawAgave. -->
   <Operation Class="PatchOperationAdd">
     <xpath>Defs/ThingDef[defName="AutoHydroponic"]/comps/li[@Class="PipeSystem.CompProperties_AdvancedResourceProcessor"]/processes</xpath>
     <value>
@@ -24,19 +18,58 @@
       <li>AutoHydroponic_VGPTea</li>
       <li>AutoHydroponic_VGPMushroom</li>
       <li>AutoHydroponic_VGPAmbrosia</li>
-      <li>AutoHydroponic_VGPAgave</li>
       <li>AutoHydroponic_VGPCactus</li>
       <li>AutoHydroponic_VGPBamboo</li>
       <li>AutoHydroponic_VGPCocoa</li>
       <li>AutoHydroponic_VGPAgarilux</li>
+      <li>AutoHydroponic_VGPWildPineapple</li>
+      <li>AutoHydroponic_VGPWildCloudberry</li>
+      <li>AutoHydroponic_VGPWildGooseberry</li>
     </value>
   </Operation>
-  <!-- Prefer the VGP agave cycle when Vanilla Plants Expanded is also active. -->
   <Operation Class="PatchOperationConditional">
-    <xpath>Defs/ThingDef[defName="SmallAutoHydroponic"]/comps/li[@Class="PipeSystem.CompProperties_AdvancedResourceProcessor"]/processes/li[text()="AutoHydroponic_VPEAgaveSm"]</xpath>
-    <match Class="PatchOperationRemove">
-      <xpath>Defs/ThingDef[defName="SmallAutoHydroponic"]/comps/li[@Class="PipeSystem.CompProperties_AdvancedResourceProcessor"]/processes/li[text()="AutoHydroponic_VPEAgaveSm"]</xpath>
-    </match>
+    <xpath>Defs/PipeSystem.ProcessDef[defName="AutoHydroponic_VPEAgave" and results/li/thing="RawAgave"]</xpath>
+    <nomatch Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationAdd">
+          <xpath>Defs</xpath>
+          <value>
+            <PipeSystem.ProcessDef>
+              <defName>AutoHydroponic_VGPAgave</defName>
+              <label>Growing agave</label>
+              <description>Grow agave.</description>
+              <uiIconPath>Things/Plants/Agave/AgaveA</uiIconPath>
+              <spawnOnInteractionCell>true</spawnOnInteractionCell>
+              <labelOverride>Grow 192 agave in 5 days</labelOverride>
+              <priorityInBillList>0</priorityInBillList>
+              <ticks>300000</ticks>
+              <ingredients>
+                <li>
+                  <thing>WoodLog</thing>
+                  <countNeeded>0</countNeeded>
+                </li>
+              </ingredients>
+              <results>
+                <li>
+                  <thing>RawAgave</thing>
+                  <count>192</count>
+                </li>
+              </results>
+              <autoExtract>true</autoExtract>
+              <researchPrerequisites>
+                <li>agricultureII</li>
+              </researchPrerequisites>
+            </PipeSystem.ProcessDef>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <xpath>Defs/ThingDef[defName="AutoHydroponic"]/comps/li[@Class="PipeSystem.CompProperties_AdvancedResourceProcessor"]/processes</xpath>
+          <value>
+            <li>AutoHydroponic_VGPAgave</li>
+          </value>
+        </li>
+      </operations>
+    </nomatch>
   </Operation>
   <Operation Class="PatchOperationAdd">
     <xpath>Defs/ThingDef[defName="SmallAutoHydroponic"]/comps/li[@Class="PipeSystem.CompProperties_AdvancedResourceProcessor"]/processes</xpath>
@@ -55,11 +88,57 @@
       <li>AutoHydroponic_VGPTeaSm</li>
       <li>AutoHydroponic_VGPMushroomSm</li>
       <li>AutoHydroponic_VGPAmbrosiaSm</li>
-      <li>AutoHydroponic_VGPAgaveSm</li>
       <li>AutoHydroponic_VGPCactusSm</li>
       <li>AutoHydroponic_VGPBambooSm</li>
       <li>AutoHydroponic_VGPCocoaSm</li>
       <li>AutoHydroponic_VGPAgariluxSm</li>
+      <li>AutoHydroponic_VGPWildPineappleSm</li>
+      <li>AutoHydroponic_VGPWildCloudberrySm</li>
+      <li>AutoHydroponic_VGPWildGooseberrySm</li>
     </value>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/PipeSystem.ProcessDef[defName="AutoHydroponic_VPEAgaveSm" and results/li/thing="RawAgave"]</xpath>
+    <nomatch Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationAdd">
+          <xpath>Defs</xpath>
+          <value>
+            <PipeSystem.ProcessDef>
+              <defName>AutoHydroponic_VGPAgaveSm</defName>
+              <label>Growing agave</label>
+              <description>Grow agave.</description>
+              <uiIconPath>Things/Plants/Agave/AgaveA</uiIconPath>
+              <spawnOnInteractionCell>true</spawnOnInteractionCell>
+              <labelOverride>Grow 96 agave in 5 days</labelOverride>
+              <priorityInBillList>0</priorityInBillList>
+              <ticks>300000</ticks>
+              <ingredients>
+                <li>
+                  <thing>WoodLog</thing>
+                  <countNeeded>0</countNeeded>
+                </li>
+              </ingredients>
+              <results>
+                <li>
+                  <thing>RawAgave</thing>
+                  <count>96</count>
+                </li>
+              </results>
+              <autoExtract>true</autoExtract>
+              <researchPrerequisites>
+                <li>agricultureII</li>
+              </researchPrerequisites>
+            </PipeSystem.ProcessDef>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <xpath>Defs/ThingDef[defName="SmallAutoHydroponic"]/comps/li[@Class="PipeSystem.CompProperties_AdvancedResourceProcessor"]/processes</xpath>
+          <value>
+            <li>AutoHydroponic_VGPAgaveSm</li>
+          </value>
+        </li>
+      </operations>
+    </nomatch>
   </Operation>
 </Patch>

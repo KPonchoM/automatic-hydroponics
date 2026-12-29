@@ -1,0 +1,161 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <!-- I kept getting finished cloth here. I check for the raw fibres directly so the loom still has a job even if the flax folder doesn't load. -->
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="RawCotton" and thingCategories/li="GardenFabrics"]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/PipeSystem.ProcessDef[defName="AutoHydroponic_Cotton" or defName="AutoHydroponic_CottonSm"]/results/li/thing</xpath>
+          <value>
+            <thing>RawCotton</thing>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/PipeSystem.ProcessDef[defName="AutoHydroponic_Cotton" or defName="AutoHydroponic_CottonSm"]/label</xpath>
+          <value>
+            <label>Growing raw cotton fibre</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/PipeSystem.ProcessDef[defName="AutoHydroponic_Cotton" or defName="AutoHydroponic_CottonSm"]/description</xpath>
+          <value>
+            <description>Harvest raw cotton fibre for weaving at the loom.</description>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <xpath>Defs/PipeSystem.ProcessDef[defName="AutoHydroponic_Cotton" or defName="AutoHydroponic_CottonSm"]</xpath>
+          <value>
+            <uiIconPath>Things/Item/RawCotton</uiIconPath>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/PipeSystem.ProcessDef[defName="AutoHydroponic_Cotton"]/results/li/count</xpath>
+          <value>
+            <count>320</count>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/PipeSystem.ProcessDef[defName="AutoHydroponic_Cotton"]/ticks</xpath>
+          <value>
+            <ticks>480000</ticks>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/PipeSystem.ProcessDef[defName="AutoHydroponic_Cotton"]/labelOverride</xpath>
+          <value>
+            <labelOverride>Grow 320 raw cotton fibre in 8 days</labelOverride>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/PipeSystem.ProcessDef[defName="AutoHydroponic_CottonSm"]/results/li/count</xpath>
+          <value>
+            <count>160</count>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/PipeSystem.ProcessDef[defName="AutoHydroponic_CottonSm"]/ticks</xpath>
+          <value>
+            <ticks>480000</ticks>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/PipeSystem.ProcessDef[defName="AutoHydroponic_CottonSm"]/labelOverride</xpath>
+          <value>
+            <labelOverride>Grow 160 raw cotton fibre in 8 days</labelOverride>
+          </value>
+        </li>
+        <!-- Medieval Overhaul uses its own cotton. I checked the item is there before switching the bill. -->
+        <li Class="PatchOperationConditional">
+          <xpath>Defs/ThingDef[defName="DankPyon_RawCotton"]</xpath>
+          <match Class="PatchOperationSequence">
+            <operations>
+              <li Class="PatchOperationFindMod">
+                <mods>
+                  <li>Medieval Overhaul</li>
+                </mods>
+                <match Class="PatchOperationSequence">
+                  <operations>
+                    <li Class="PatchOperationReplace">
+                      <xpath>Defs/PipeSystem.ProcessDef[defName="AutoHydroponic_Cotton" or defName="AutoHydroponic_CottonSm"]/results/li/thing</xpath>
+                      <value>
+                        <thing>DankPyon_RawCotton</thing>
+                      </value>
+                    </li>
+                  </operations>
+                </match>
+              </li>
+            </operations>
+          </match>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="RawDevilstrand" and thingCategories/li="GardenFabrics"]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/PipeSystem.ProcessDef[defName="AutoHydroponic_Devilstrand" or defName="AutoHydroponic_DevilstrandSm"]/results/li/thing</xpath>
+          <value>
+            <thing>RawDevilstrand</thing>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/PipeSystem.ProcessDef[defName="AutoHydroponic_Devilstrand" or defName="AutoHydroponic_DevilstrandSm"]/label</xpath>
+          <value>
+            <label>Growing raw devilstrand</label>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/PipeSystem.ProcessDef[defName="AutoHydroponic_Devilstrand" or defName="AutoHydroponic_DevilstrandSm"]/description</xpath>
+          <value>
+            <description>Harvest raw devilstrand for weaving at the loom.</description>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <xpath>Defs/PipeSystem.ProcessDef[defName="AutoHydroponic_Devilstrand" or defName="AutoHydroponic_DevilstrandSm"]</xpath>
+          <value>
+            <uiIconPath>Things/Item/RawDevilstrand</uiIconPath>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/PipeSystem.ProcessDef[defName="AutoHydroponic_Devilstrand"]/results/li/count</xpath>
+          <value>
+            <count>192</count>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/PipeSystem.ProcessDef[defName="AutoHydroponic_Devilstrand"]/ticks</xpath>
+          <value>
+            <ticks>1350000</ticks>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/PipeSystem.ProcessDef[defName="AutoHydroponic_Devilstrand"]/labelOverride</xpath>
+          <value>
+            <labelOverride>Grow 192 raw devilstrand in 22.5 days</labelOverride>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/PipeSystem.ProcessDef[defName="AutoHydroponic_DevilstrandSm"]/results/li/count</xpath>
+          <value>
+            <count>96</count>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/PipeSystem.ProcessDef[defName="AutoHydroponic_DevilstrandSm"]/ticks</xpath>
+          <value>
+            <ticks>1350000</ticks>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/PipeSystem.ProcessDef[defName="AutoHydroponic_DevilstrandSm"]/labelOverride</xpath>
+          <value>
+            <labelOverride>Grow 96 raw devilstrand in 22.5 days</labelOverride>
+          </value>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+</Patch>

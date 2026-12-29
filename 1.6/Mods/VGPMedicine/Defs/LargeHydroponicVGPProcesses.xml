@@ -1,10 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Defs>
-  <!-- One full VGP growDays cycle at 60,000 ticks/day. Batch = harvestYield x 32 plants. -->
+  <!-- I used one full growing cycle and counted 32 plants in this bay. -->
   <PipeSystem.ProcessDef MayRequire="dismarzero.vgp.vgpgardenmedicine">
     <defName>AutoHydroponic_VGPNeutroFlower</defName>
     <label>Growing neutro flower petals</label>
     <description>Grow neutro flower petals.</description>
+    <uiIconPath>Things/Plants/NeutroFlower</uiIconPath>
     <spawnOnInteractionCell>true</spawnOnInteractionCell>
     <labelOverride>Grow 160 neutro flower petals in 10 days</labelOverride>
     <priorityInBillList>0</priorityInBillList>
@@ -30,6 +31,7 @@
     <defName>AutoHydroponic_VGPAlyssum</defName>
     <label>Growing alyssum trimmings</label>
     <description>Grow alyssum trimmings.</description>
+    <uiIconPath>Things/Plants/Alyssum</uiIconPath>
     <spawnOnInteractionCell>true</spawnOnInteractionCell>
     <labelOverride>Grow 64 alyssum trimmings in 15 days</labelOverride>
     <priorityInBillList>0</priorityInBillList>
@@ -55,6 +57,7 @@
     <defName>AutoHydroponic_VGPTobacco</defName>
     <label>Growing tobacco</label>
     <description>Grow tobacco.</description>
+    <uiIconPath>Things/Plants/TobaccoPlant</uiIconPath>
     <spawnOnInteractionCell>true</spawnOnInteractionCell>
     <labelOverride>Grow 320 tobacco in 10 days</labelOverride>
     <priorityInBillList>0</priorityInBillList>
@@ -74,13 +77,14 @@
     <autoExtract>true</autoExtract>
   </PipeSystem.ProcessDef>
   <PipeSystem.ProcessDef MayRequire="dismarzero.vgp.vgpgardenmedicine">
-    <defName>AutoHydroponic_VGPMedicineAmbrosia</defName>
-    <label>Growing ambrosia</label>
-    <description>Grow ambrosia.</description>
+    <defName>AutoHydroponic_VGPDandelion</defName>
+    <label>Growing dandelion cuttings</label>
+    <description>Grow dandelion cuttings.</description>
+    <uiIconPath>Things/Plants/DandelionPlant/DandelionPlant_a</uiIconPath>
     <spawnOnInteractionCell>true</spawnOnInteractionCell>
-    <labelOverride>Grow 128 ambrosia in 6 days</labelOverride>
+    <labelOverride>Grow 160 dandelion cuttings in 4.5 days</labelOverride>
     <priorityInBillList>0</priorityInBillList>
-    <ticks>360000</ticks>
+    <ticks>270000</ticks>
     <ingredients>
       <li>
         <thing>WoodLog</thing>
@@ -89,13 +93,10 @@
     </ingredients>
     <results>
       <li>
-        <thing>Ambrosia</thing>
-        <count>128</count>
+        <thing>VG_DandelionCuttings</thing>
+        <count>160</count>
       </li>
     </results>
     <autoExtract>true</autoExtract>
-    <researchPrerequisites>
-      <li>VG_Ambrosia</li>
-    </researchPrerequisites>
   </PipeSystem.ProcessDef>
 </Defs>

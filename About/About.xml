@@ -21,6 +21,10 @@
     <li>erin.hotdrink</li>
     <li>vanillaracesexpanded.android</li>
     <li>vanillaexpanded.gravship</li>
+    <li>dismarzero.vgp.vgpvegetablegarden</li>
+    <li>dismarzero.vgp.vgpgardenfabrics</li>
+    <li>dismarzero.vgp.vgpgardenmedicine</li>
+    <li>dismarzero.vgp.vgpgardenresources</li>
     </loadAfter>
 	<modDependencies>
 		<li>

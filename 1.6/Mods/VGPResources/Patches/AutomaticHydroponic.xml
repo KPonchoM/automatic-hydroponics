@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Patch>
+  <!-- I almost kept steel because of the shrooms, but VGP calls it a tree. Bioferrite is one too. -->
   <Operation Class="PatchOperationAdd">
     <xpath>Defs/ThingDef[defName="AutoHydroponic"]/comps/li[@Class="PipeSystem.CompProperties_AdvancedResourceProcessor"]/processes</xpath>
     <value>
-      <li>AutoHydroponic_VGPSteelLeaf</li>
       <li>AutoHydroponic_VGPPlasteelLeaf</li>
       <li>AutoHydroponic_VGPGoldLeaf</li>
       <li>AutoHydroponic_VGPJadeLeaf</li>
@@ -14,7 +14,6 @@
   <Operation Class="PatchOperationAdd">
     <xpath>Defs/ThingDef[defName="SmallAutoHydroponic"]/comps/li[@Class="PipeSystem.CompProperties_AdvancedResourceProcessor"]/processes</xpath>
     <value>
-      <li>AutoHydroponic_VGPSteelLeafSm</li>
       <li>AutoHydroponic_VGPPlasteelLeafSm</li>
       <li>AutoHydroponic_VGPGoldLeafSm</li>
       <li>AutoHydroponic_VGPJadeLeafSm</li>
