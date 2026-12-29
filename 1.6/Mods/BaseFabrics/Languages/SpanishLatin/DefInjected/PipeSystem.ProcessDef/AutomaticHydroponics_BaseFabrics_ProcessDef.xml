@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <AutoHydroponic_Cotton.description>Cultiva algodón.</AutoHydroponic_Cotton.description>
+  <AutoHydroponic_Cotton.label>Cultivando algodón</AutoHydroponic_Cotton.label>
+  <AutoHydroponic_Cotton.labelOverride>Cultiva 319 algodón en 6.5 días</AutoHydroponic_Cotton.labelOverride>
+  <AutoHydroponic_CottonSm.description>Cultiva algodón.</AutoHydroponic_CottonSm.description>
+  <AutoHydroponic_CottonSm.label>Cultivando algodón</AutoHydroponic_CottonSm.label>
+  <AutoHydroponic_CottonSm.labelOverride>Cultiva 159 algodón en 6.5 días</AutoHydroponic_CottonSm.labelOverride>
+  <AutoHydroponic_Devilstrand.description>Cultiva hilodiablo.</AutoHydroponic_Devilstrand.description>
+  <AutoHydroponic_Devilstrand.label>Cultivando hilodiablo</AutoHydroponic_Devilstrand.label>
+  <AutoHydroponic_Devilstrand.labelOverride>Cultiva 153 hilodiablo en 18.8 días</AutoHydroponic_Devilstrand.labelOverride>
+  <AutoHydroponic_DevilstrandSm.description>Cultiva hilodiablo.</AutoHydroponic_DevilstrandSm.description>
+  <AutoHydroponic_DevilstrandSm.label>Cultivando hilodiablo</AutoHydroponic_DevilstrandSm.label>
+  <AutoHydroponic_DevilstrandSm.labelOverride>Cultiva 76 hilodiablo en 18.8 días</AutoHydroponic_DevilstrandSm.labelOverride>
+</LanguageData>

@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <AutoHydroponic_VPEAgave.description>Cultiva agave.</AutoHydroponic_VPEAgave.description>
+  <AutoHydroponic_VPEAgave.label>Cultivando agave</AutoHydroponic_VPEAgave.label>
+  <AutoHydroponic_VPEAgave.labelOverride>Cultiva 204 agave en 6.4 días</AutoHydroponic_VPEAgave.labelOverride>
+  <AutoHydroponic_VPEAgaveSm.description>Cultiva agave.</AutoHydroponic_VPEAgaveSm.description>
+  <AutoHydroponic_VPEAgaveSm.label>Cultivando agave</AutoHydroponic_VPEAgaveSm.label>
+  <AutoHydroponic_VPEAgaveSm.labelOverride>Cultiva 102 agave en 6.4 días</AutoHydroponic_VPEAgaveSm.labelOverride>
+  <AutoHydroponic_VPEBeet.description>Cultiva remolachas.</AutoHydroponic_VPEBeet.description>
+  <AutoHydroponic_VPEBeet.label>Cultivando remolachas</AutoHydroponic_VPEBeet.label>
+  <AutoHydroponic_VPEBeet.labelOverride>Cultiva 256 remolachas en 4.7 días</AutoHydroponic_VPEBeet.labelOverride>
+  <AutoHydroponic_VPEBeetSm.description>Cultiva remolachas.</AutoHydroponic_VPEBeetSm.description>
+  <AutoHydroponic_VPEBeetSm.label>Cultivando remolachas</AutoHydroponic_VPEBeetSm.label>
+  <AutoHydroponic_VPEBeetSm.labelOverride>Cultiva 128 remolachas en 4.7 días</AutoHydroponic_VPEBeetSm.labelOverride>
+  <AutoHydroponic_VPECabbage.description>Cultiva coles.</AutoHydroponic_VPECabbage.description>
+  <AutoHydroponic_VPECabbage.label>Cultivando coles</AutoHydroponic_VPECabbage.label>
+  <AutoHydroponic_VPECabbage.labelOverride>Cultiva 281 coles en 5.3 días</AutoHydroponic_VPECabbage.labelOverride>
+  <AutoHydroponic_VPECabbageSm.description>Cultiva coles.</AutoHydroponic_VPECabbageSm.description>
+  <AutoHydroponic_VPECabbageSm.label>Cultivando coles</AutoHydroponic_VPECabbageSm.label>
+  <AutoHydroponic_VPECabbageSm.labelOverride>Cultiva 140 coles en 5.3 días</AutoHydroponic_VPECabbageSm.labelOverride>
+  <AutoHydroponic_VPEEggplant.description>Cultiva berenjenas.</AutoHydroponic_VPEEggplant.description>
+  <AutoHydroponic_VPEEggplant.label>Cultivando berenjenas</AutoHydroponic_VPEEggplant.label>
+  <AutoHydroponic_VPEEggplant.labelOverride>Cultiva 256 berenjenas en 5 días</AutoHydroponic_VPEEggplant.labelOverride>
+  <AutoHydroponic_VPEEggplantSm.description>Cultiva berenjenas.</AutoHydroponic_VPEEggplantSm.description>
+  <AutoHydroponic_VPEEggplantSm.label>Cultivando berenjenas</AutoHydroponic_VPEEggplantSm.label>
+  <AutoHydroponic_VPEEggplantSm.labelOverride>Cultiva 128 berenjenas en 5 días</AutoHydroponic_VPEEggplantSm.labelOverride>
+  <AutoHydroponic_VPEOnion.description>Cultiva cebollas.</AutoHydroponic_VPEOnion.description>
+  <AutoHydroponic_VPEOnion.label>Cultivando cebollas</AutoHydroponic_VPEOnion.label>
+  <AutoHydroponic_VPEOnion.labelOverride>Cultiva 281 cebollas en 4.7 días</AutoHydroponic_VPEOnion.labelOverride>
+  <AutoHydroponic_VPEOnionSm.description>Cultiva cebollas.</AutoHydroponic_VPEOnionSm.description>
+  <AutoHydroponic_VPEOnionSm.label>Cultivando cebollas</AutoHydroponic_VPEOnionSm.label>
+  <AutoHydroponic_VPEOnionSm.labelOverride>Cultiva 140 cebollas en 4.7 días</AutoHydroponic_VPEOnionSm.labelOverride>
+  <AutoHydroponic_VPEPeas.description>Cultiva guisantes.</AutoHydroponic_VPEPeas.description>
+  <AutoHydroponic_VPEPeas.label>Cultivando guisantes</AutoHydroponic_VPEPeas.label>
+  <AutoHydroponic_VPEPeas.labelOverride>Cultiva 307 guisantes en 5.1 días</AutoHydroponic_VPEPeas.labelOverride>
+  <AutoHydroponic_VPEPeasSm.description>Cultiva guisantes.</AutoHydroponic_VPEPeasSm.description>
+  <AutoHydroponic_VPEPeasSm.label>Cultivando guisantes</AutoHydroponic_VPEPeasSm.label>
+  <AutoHydroponic_VPEPeasSm.labelOverride>Cultiva 153 guisantes en 5.1 días</AutoHydroponic_VPEPeasSm.labelOverride>
+  <AutoHydroponic_VPEPepper.description>Cultiva pimientos.</AutoHydroponic_VPEPepper.description>
+  <AutoHydroponic_VPEPepper.label>Cultivando pimientos</AutoHydroponic_VPEPepper.label>
+  <AutoHydroponic_VPEPepper.labelOverride>Cultiva 256 pimientos en 4.3 días</AutoHydroponic_VPEPepper.labelOverride>
+  <AutoHydroponic_VPEPepperSm.description>Cultiva pimientos.</AutoHydroponic_VPEPepperSm.description>
+  <AutoHydroponic_VPEPepperSm.label>Cultivando pimientos</AutoHydroponic_VPEPepperSm.label>
+  <AutoHydroponic_VPEPepperSm.labelOverride>Cultiva 128 pimientos en 4.3 días</AutoHydroponic_VPEPepperSm.labelOverride>
+  <AutoHydroponic_VPEPumpkin.description>Cultiva calabazas.</AutoHydroponic_VPEPumpkin.description>
+  <AutoHydroponic_VPEPumpkin.label>Cultivando calabazas</AutoHydroponic_VPEPumpkin.label>
+  <AutoHydroponic_VPEPumpkin.labelOverride>Cultiva 486 calabazas en 11.1 días</AutoHydroponic_VPEPumpkin.labelOverride>
+  <AutoHydroponic_VPEPumpkinSm.description>Cultiva calabazas.</AutoHydroponic_VPEPumpkinSm.description>
+  <AutoHydroponic_VPEPumpkinSm.label>Cultivando calabazas</AutoHydroponic_VPEPumpkinSm.label>
+  <AutoHydroponic_VPEPumpkinSm.labelOverride>Cultiva 243 calabazas en 11.1 días</AutoHydroponic_VPEPumpkinSm.labelOverride>
+  <AutoHydroponic_VPETomato.description>Cultiva tomates.</AutoHydroponic_VPETomato.description>
+  <AutoHydroponic_VPETomato.label>Cultivando tomates</AutoHydroponic_VPETomato.label>
+  <AutoHydroponic_VPETomato.labelOverride>Cultiva 256 tomates en 6 días</AutoHydroponic_VPETomato.labelOverride>
+  <AutoHydroponic_VPETomatoSm.description>Cultiva tomates.</AutoHydroponic_VPETomatoSm.description>
+  <AutoHydroponic_VPETomatoSm.label>Cultivando tomates</AutoHydroponic_VPETomatoSm.label>
+  <AutoHydroponic_VPETomatoSm.labelOverride>Cultiva 128 tomates en 6 días</AutoHydroponic_VPETomatoSm.labelOverride>
+</LanguageData>
