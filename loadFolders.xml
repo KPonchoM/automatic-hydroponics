@@ -10,6 +10,7 @@
 		<li IfModActive="vanillaexpanded.vplantse">1.6/Mods/VPE</li>
 		<li IfModActive="lingluo.giantcrop">1.6/Mods/GiantCrops</li>
 		<li IfModActive="vanillaexpanded.gravship">1.6/Mods/VGE</li>
+		<li IfModActive="dismarzero.vgp.vgpvegetablegarden">1.6/Mods/VGP</li>
 	</v1.6>	
 </loadFolders>
 

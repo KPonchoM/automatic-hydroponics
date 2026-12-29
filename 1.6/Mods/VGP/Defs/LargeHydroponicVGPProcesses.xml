@@ -1,0 +1,381 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <!-- Batch times and yields are estimates based on comparable Auto Hydroponics crops. -->
+  <PipeSystem.ProcessDef MayRequire="dismarzero.vgp.vgpvegetablegarden">
+    <defName>AutoHydroponic_VGPBarley</defName>
+    <label>Growing barley</label>
+    <description>Grow barley.</description>
+    <spawnOnInteractionCell>true</spawnOnInteractionCell>
+    <labelOverride>Grow 320 barley in 5 days</labelOverride>
+    <priorityInBillList>0</priorityInBillList>
+    <ticks>300000</ticks>
+    <ingredients>
+      <li>
+        <thing>WoodLog</thing>
+        <countNeeded>0</countNeeded>
+      </li>
+    </ingredients>
+    <results>
+      <li>
+        <thing>RawBarley</thing>
+        <count>320</count>
+      </li>
+    </results>
+    <autoExtract>true</autoExtract>
+  </PipeSystem.ProcessDef>
+
+  <PipeSystem.ProcessDef MayRequire="dismarzero.vgp.vgpvegetablegarden">
+    <defName>AutoHydroponic_VGPSnowbeet</defName>
+    <label>Growing snow beets</label>
+    <description>Grow snow beets.</description>
+    <spawnOnInteractionCell>true</spawnOnInteractionCell>
+    <labelOverride>Grow 256 snow beets in 4.7 days</labelOverride>
+    <priorityInBillList>0</priorityInBillList>
+    <ticks>282000</ticks>
+    <ingredients>
+      <li>
+        <thing>WoodLog</thing>
+        <countNeeded>0</countNeeded>
+      </li>
+    </ingredients>
+    <results>
+      <li>
+        <thing>Rawsnowbeet</thing>
+        <count>256</count>
+      </li>
+    </results>
+    <autoExtract>true</autoExtract>
+    <researchPrerequisites>
+      <li>agriculture</li>
+    </researchPrerequisites>
+  </PipeSystem.ProcessDef>
+
+  <PipeSystem.ProcessDef MayRequire="dismarzero.vgp.vgpvegetablegarden">
+    <defName>AutoHydroponic_VGPRedLentil</defName>
+    <label>Growing red lentils</label>
+    <description>Grow red lentils.</description>
+    <spawnOnInteractionCell>true</spawnOnInteractionCell>
+    <labelOverride>Grow 256 red lentils in 5.1 days</labelOverride>
+    <priorityInBillList>0</priorityInBillList>
+    <ticks>306000</ticks>
+    <ingredients>
+      <li>
+        <thing>WoodLog</thing>
+        <countNeeded>0</countNeeded>
+      </li>
+    </ingredients>
+    <results>
+      <li>
+        <thing>RawRedLentil</thing>
+        <count>256</count>
+      </li>
+    </results>
+    <autoExtract>true</autoExtract>
+    <researchPrerequisites>
+      <li>agriculture</li>
+    </researchPrerequisites>
+  </PipeSystem.ProcessDef>
+
+  <PipeSystem.ProcessDef MayRequire="dismarzero.vgp.vgpvegetablegarden">
+    <defName>AutoHydroponic_VGPBean</defName>
+    <label>Growing beans</label>
+    <description>Grow beans.</description>
+    <spawnOnInteractionCell>true</spawnOnInteractionCell>
+    <labelOverride>Grow 306 beans in 5.1 days</labelOverride>
+    <priorityInBillList>0</priorityInBillList>
+    <ticks>306000</ticks>
+    <ingredients>
+      <li>
+        <thing>WoodLog</thing>
+        <countNeeded>0</countNeeded>
+      </li>
+    </ingredients>
+    <results>
+      <li>
+        <thing>Rawbean</thing>
+        <count>306</count>
+      </li>
+    </results>
+    <autoExtract>true</autoExtract>
+    <researchPrerequisites>
+      <li>agriculture</li>
+    </researchPrerequisites>
+  </PipeSystem.ProcessDef>
+
+  <PipeSystem.ProcessDef MayRequire="dismarzero.vgp.vgpvegetablegarden">
+    <defName>AutoHydroponic_VGPGrape</defName>
+    <label>Growing grapes</label>
+    <description>Grow grapes.</description>
+    <spawnOnInteractionCell>true</spawnOnInteractionCell>
+    <labelOverride>Grow 220 grapes in 3.2 days</labelOverride>
+    <priorityInBillList>0</priorityInBillList>
+    <ticks>192000</ticks>
+    <ingredients>
+      <li>
+        <thing>WoodLog</thing>
+        <countNeeded>0</countNeeded>
+      </li>
+    </ingredients>
+    <results>
+      <li>
+        <thing>Rawgrape</thing>
+        <count>220</count>
+      </li>
+    </results>
+    <autoExtract>true</autoExtract>
+    <researchPrerequisites>
+      <li>agricultureII</li>
+    </researchPrerequisites>
+  </PipeSystem.ProcessDef>
+
+  <PipeSystem.ProcessDef MayRequire="dismarzero.vgp.vgpvegetablegarden">
+    <defName>AutoHydroponic_VGPBlueberry</defName>
+    <label>Growing blueberries</label>
+    <description>Grow blueberries.</description>
+    <spawnOnInteractionCell>true</spawnOnInteractionCell>
+    <labelOverride>Grow 220 blueberries in 3.2 days</labelOverride>
+    <priorityInBillList>0</priorityInBillList>
+    <ticks>192000</ticks>
+    <ingredients>
+      <li>
+        <thing>WoodLog</thing>
+        <countNeeded>0</countNeeded>
+      </li>
+    </ingredients>
+    <results>
+      <li>
+        <thing>Rawblueberry</thing>
+        <count>220</count>
+      </li>
+    </results>
+    <autoExtract>true</autoExtract>
+    <researchPrerequisites>
+      <li>agricultureII</li>
+    </researchPrerequisites>
+  </PipeSystem.ProcessDef>
+
+  <PipeSystem.ProcessDef MayRequire="dismarzero.vgp.vgpvegetablegarden">
+    <defName>AutoHydroponic_VGPWatermelon</defName>
+    <label>Growing watermelons</label>
+    <description>Grow watermelons.</description>
+    <spawnOnInteractionCell>true</spawnOnInteractionCell>
+    <labelOverride>Grow 486 watermelons in 11.1 days</labelOverride>
+    <priorityInBillList>0</priorityInBillList>
+    <ticks>666000</ticks>
+    <ingredients>
+      <li>
+        <thing>WoodLog</thing>
+        <countNeeded>0</countNeeded>
+      </li>
+    </ingredients>
+    <results>
+      <li>
+        <thing>Rawwatermelon</thing>
+        <count>486</count>
+      </li>
+    </results>
+    <autoExtract>true</autoExtract>
+    <researchPrerequisites>
+      <li>agricultureII</li>
+    </researchPrerequisites>
+  </PipeSystem.ProcessDef>
+
+  <PipeSystem.ProcessDef MayRequire="dismarzero.vgp.vgpvegetablegarden">
+    <defName>AutoHydroponic_VGPPineapple</defName>
+    <label>Growing pineapples</label>
+    <description>Grow pineapples.</description>
+    <spawnOnInteractionCell>true</spawnOnInteractionCell>
+    <labelOverride>Grow 256 pineapples in 6 days</labelOverride>
+    <priorityInBillList>0</priorityInBillList>
+    <ticks>360000</ticks>
+    <ingredients>
+      <li>
+        <thing>WoodLog</thing>
+        <countNeeded>0</countNeeded>
+      </li>
+    </ingredients>
+    <results>
+      <li>
+        <thing>Rawpineapple</thing>
+        <count>256</count>
+      </li>
+    </results>
+    <autoExtract>true</autoExtract>
+    <researchPrerequisites>
+      <li>agricultureIV</li>
+    </researchPrerequisites>
+  </PipeSystem.ProcessDef>
+
+  <PipeSystem.ProcessDef MayRequire="dismarzero.vgp.vgpvegetablegarden">
+    <defName>AutoHydroponic_VGPCloudberry</defName>
+    <label>Growing cloudberries</label>
+    <description>Grow cloudberries.</description>
+    <spawnOnInteractionCell>true</spawnOnInteractionCell>
+    <labelOverride>Grow 220 cloudberries in 3.2 days</labelOverride>
+    <priorityInBillList>0</priorityInBillList>
+    <ticks>192000</ticks>
+    <ingredients>
+      <li>
+        <thing>WoodLog</thing>
+        <countNeeded>0</countNeeded>
+      </li>
+    </ingredients>
+    <results>
+      <li>
+        <thing>Rawcloudberry</thing>
+        <count>220</count>
+      </li>
+    </results>
+    <autoExtract>true</autoExtract>
+    <researchPrerequisites>
+      <li>agricultureIV</li>
+    </researchPrerequisites>
+  </PipeSystem.ProcessDef>
+
+  <PipeSystem.ProcessDef MayRequire="dismarzero.vgp.vgpvegetablegarden">
+    <defName>AutoHydroponic_VGPGooseberry</defName>
+    <label>Growing gooseberries</label>
+    <description>Grow gooseberries.</description>
+    <spawnOnInteractionCell>true</spawnOnInteractionCell>
+    <labelOverride>Grow 220 gooseberries in 3.2 days</labelOverride>
+    <priorityInBillList>0</priorityInBillList>
+    <ticks>192000</ticks>
+    <ingredients>
+      <li>
+        <thing>WoodLog</thing>
+        <countNeeded>0</countNeeded>
+      </li>
+    </ingredients>
+    <results>
+      <li>
+        <thing>Rawgooseberry</thing>
+        <count>220</count>
+      </li>
+    </results>
+    <autoExtract>true</autoExtract>
+    <researchPrerequisites>
+      <li>agricultureIV</li>
+    </researchPrerequisites>
+  </PipeSystem.ProcessDef>
+
+  <PipeSystem.ProcessDef MayRequire="dismarzero.vgp.vgpvegetablegarden">
+    <defName>AutoHydroponic_VGPCoffee</defName>
+    <label>Growing coffee beans</label>
+    <description>Grow coffee beans.</description>
+    <spawnOnInteractionCell>true</spawnOnInteractionCell>
+    <labelOverride>Grow 384 coffee beans in 10 days</labelOverride>
+    <priorityInBillList>0</priorityInBillList>
+    <ticks>600000</ticks>
+    <ingredients>
+      <li>
+        <thing>WoodLog</thing>
+        <countNeeded>0</countNeeded>
+      </li>
+    </ingredients>
+    <results>
+      <li>
+        <thing>CPD_CoffeeBeans</thing>
+        <count>384</count>
+      </li>
+    </results>
+    <autoExtract>true</autoExtract>
+  </PipeSystem.ProcessDef>
+
+  <PipeSystem.ProcessDef MayRequire="dismarzero.vgp.vgpvegetablegarden">
+    <defName>AutoHydroponic_VGPTea</defName>
+    <label>Growing tea leaves</label>
+    <description>Grow tea leaves.</description>
+    <spawnOnInteractionCell>true</spawnOnInteractionCell>
+    <labelOverride>Grow 306 tea leaves in 8.3 days</labelOverride>
+    <priorityInBillList>0</priorityInBillList>
+    <ticks>498000</ticks>
+    <ingredients>
+      <li>
+        <thing>WoodLog</thing>
+        <countNeeded>0</countNeeded>
+      </li>
+    </ingredients>
+    <results>
+      <li>
+        <thing>Rawtea</thing>
+        <count>306</count>
+      </li>
+    </results>
+    <autoExtract>true</autoExtract>
+  </PipeSystem.ProcessDef>
+
+  <PipeSystem.ProcessDef MayRequire="dismarzero.vgp.vgpvegetablegarden">
+    <defName>AutoHydroponic_VGPMushroom</defName>
+    <label>Growing mushrooms</label>
+    <description>Grow mushrooms.</description>
+    <spawnOnInteractionCell>true</spawnOnInteractionCell>
+    <labelOverride>Grow 278 mushrooms in 8.7 days</labelOverride>
+    <priorityInBillList>0</priorityInBillList>
+    <ticks>522000</ticks>
+    <ingredients>
+      <li>
+        <thing>WoodLog</thing>
+        <countNeeded>0</countNeeded>
+      </li>
+    </ingredients>
+    <results>
+      <li>
+        <thing>Rawmushroom</thing>
+        <count>278</count>
+      </li>
+    </results>
+    <autoExtract>true</autoExtract>
+  </PipeSystem.ProcessDef>
+
+  <PipeSystem.ProcessDef MayRequire="dismarzero.vgp.vgpvegetablegarden">
+    <defName>AutoHydroponic_VGPAmbrosia</defName>
+    <label>Growing ambrosia</label>
+    <description>Grow ambrosia.</description>
+    <spawnOnInteractionCell>true</spawnOnInteractionCell>
+    <labelOverride>Grow 64 ambrosia in 11 days</labelOverride>
+    <priorityInBillList>0</priorityInBillList>
+    <ticks>660000</ticks>
+    <ingredients>
+      <li>
+        <thing>WoodLog</thing>
+        <countNeeded>0</countNeeded>
+      </li>
+    </ingredients>
+    <results>
+      <li>
+        <thing>Ambrosia</thing>
+        <count>64</count>
+      </li>
+    </results>
+    <autoExtract>true</autoExtract>
+    <researchPrerequisites>
+      <li>VG_Ambrosia</li>
+    </researchPrerequisites>
+  </PipeSystem.ProcessDef>
+
+  <PipeSystem.ProcessDef MayRequire="dismarzero.vgp.vgpvegetablegarden">
+    <defName>AutoHydroponic_VGPAgave</defName>
+    <label>Growing agave</label>
+    <description>Grow agave.</description>
+    <spawnOnInteractionCell>true</spawnOnInteractionCell>
+    <labelOverride>Grow 204 agave in 6.4 days</labelOverride>
+    <priorityInBillList>0</priorityInBillList>
+    <ticks>384000</ticks>
+    <ingredients>
+      <li>
+        <thing>WoodLog</thing>
+        <countNeeded>0</countNeeded>
+      </li>
+    </ingredients>
+    <results>
+      <li>
+        <thing>RawAgave</thing>
+        <count>204</count>
+      </li>
+    </results>
+    <autoExtract>true</autoExtract>
+    <researchPrerequisites>
+      <li>agricultureII</li>
+    </researchPrerequisites>
+  </PipeSystem.ProcessDef>
+</Defs>

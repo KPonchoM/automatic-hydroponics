@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="AutoHydroponic"]/comps/li[@Class="PipeSystem.CompProperties_AdvancedResourceProcessor"]/processes</xpath>
+    <value>
+      <li>AutoHydroponic_VGPBarley</li>
+      <li>AutoHydroponic_VGPSnowbeet</li>
+      <li>AutoHydroponic_VGPRedLentil</li>
+      <li>AutoHydroponic_VGPBean</li>
+      <li>AutoHydroponic_VGPGrape</li>
+      <li>AutoHydroponic_VGPBlueberry</li>
+      <li>AutoHydroponic_VGPWatermelon</li>
+      <li>AutoHydroponic_VGPPineapple</li>
+      <li>AutoHydroponic_VGPCloudberry</li>
+      <li>AutoHydroponic_VGPGooseberry</li>
+      <li>AutoHydroponic_VGPCoffee</li>
+      <li>AutoHydroponic_VGPTea</li>
+      <li>AutoHydroponic_VGPMushroom</li>
+      <li>AutoHydroponic_VGPAmbrosia</li>
+    </value>
+  </Operation>
+
+  <!-- Vanilla Plants Expanded already supplies an agave bill when enabled. -->
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/PipeSystem.ProcessDef[defName="AutoHydroponic_VPEAgave"]</xpath>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="AutoHydroponic"]/comps/li[@Class="PipeSystem.CompProperties_AdvancedResourceProcessor"]/processes</xpath>
+      <value>
+        <li>AutoHydroponic_VGPAgave</li>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="SmallAutoHydroponic"]/comps/li[@Class="PipeSystem.CompProperties_AdvancedResourceProcessor"]/processes</xpath>
+    <value>
+      <li>AutoHydroponic_VGPBarleySm</li>
+      <li>AutoHydroponic_VGPSnowbeetSm</li>
+      <li>AutoHydroponic_VGPRedLentilSm</li>
+      <li>AutoHydroponic_VGPBeanSm</li>
+      <li>AutoHydroponic_VGPGrapeSm</li>
+      <li>AutoHydroponic_VGPBlueberrySm</li>
+      <li>AutoHydroponic_VGPWatermelonSm</li>
+      <li>AutoHydroponic_VGPPineappleSm</li>
+      <li>AutoHydroponic_VGPCloudberrySm</li>
+      <li>AutoHydroponic_VGPGooseberrySm</li>
+      <li>AutoHydroponic_VGPCoffeeSm</li>
+      <li>AutoHydroponic_VGPTeaSm</li>
+      <li>AutoHydroponic_VGPMushroomSm</li>
+      <li>AutoHydroponic_VGPAmbrosiaSm</li>
+    </value>
+  </Operation>
+
+  <!-- Vanilla Plants Expanded already supplies an agave bill when enabled. -->
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/PipeSystem.ProcessDef[defName="AutoHydroponic_VPEAgaveSm"]</xpath>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="SmallAutoHydroponic"]/comps/li[@Class="PipeSystem.CompProperties_AdvancedResourceProcessor"]/processes</xpath>
+      <value>
+        <li>AutoHydroponic_VGPAgaveSm</li>
+      </value>
+    </nomatch>
+  </Operation>
+</Patch>
