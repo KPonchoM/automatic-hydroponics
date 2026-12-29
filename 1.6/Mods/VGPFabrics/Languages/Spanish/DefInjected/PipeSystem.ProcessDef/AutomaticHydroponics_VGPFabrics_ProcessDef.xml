@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <AutoHydroponic_Cotton.description>Cosecha fibra de algodón en bruto para tejerla en el telar.</AutoHydroponic_Cotton.description>
+  <AutoHydroponic_Cotton.label>Cultivando fibra de algodón en bruto</AutoHydroponic_Cotton.label>
+  <AutoHydroponic_Cotton.labelOverride>Cultiva 320 fibra de algodón en bruto en 8 días</AutoHydroponic_Cotton.labelOverride>
+  <AutoHydroponic_CottonSm.description>Cosecha fibra de algodón en bruto para tejerla en el telar.</AutoHydroponic_CottonSm.description>
+  <AutoHydroponic_CottonSm.label>Cultivando fibra de algodón en bruto</AutoHydroponic_CottonSm.label>
+  <AutoHydroponic_CottonSm.labelOverride>Cultiva 160 fibra de algodón en bruto en 8 días</AutoHydroponic_CottonSm.labelOverride>
+  <AutoHydroponic_Devilstrand.description>Cosecha hilodiablo en bruto para tejerlo en el telar.</AutoHydroponic_Devilstrand.description>
+  <AutoHydroponic_Devilstrand.label>Cultivando hilodiablo en bruto</AutoHydroponic_Devilstrand.label>
+  <AutoHydroponic_Devilstrand.labelOverride>Cultiva 192 hilodiablo en bruto en 22.5 días</AutoHydroponic_Devilstrand.labelOverride>
+  <AutoHydroponic_DevilstrandSm.description>Cosecha hilodiablo en bruto para tejerlo en el telar.</AutoHydroponic_DevilstrandSm.description>
+  <AutoHydroponic_DevilstrandSm.label>Cultivando hilodiablo en bruto</AutoHydroponic_DevilstrandSm.label>
+  <AutoHydroponic_DevilstrandSm.labelOverride>Cultiva 96 hilodiablo en bruto en 22.5 días</AutoHydroponic_DevilstrandSm.labelOverride>
+  <AutoHydroponic_VGPFlax.description>Cultiva lino en bruto.</AutoHydroponic_VGPFlax.description>
+  <AutoHydroponic_VGPFlax.label>Cultivando lino en bruto</AutoHydroponic_VGPFlax.label>
+  <AutoHydroponic_VGPFlax.labelOverride>Cultiva 288 lino en bruto en 16.1 días</AutoHydroponic_VGPFlax.labelOverride>
+  <AutoHydroponic_VGPFlaxSm.description>Cultiva lino en bruto.</AutoHydroponic_VGPFlaxSm.description>
+  <AutoHydroponic_VGPFlaxSm.label>Cultivando lino en bruto</AutoHydroponic_VGPFlaxSm.label>
+  <AutoHydroponic_VGPFlaxSm.labelOverride>Cultiva 144 lino en bruto en 16.1 días</AutoHydroponic_VGPFlaxSm.labelOverride>
+</LanguageData>

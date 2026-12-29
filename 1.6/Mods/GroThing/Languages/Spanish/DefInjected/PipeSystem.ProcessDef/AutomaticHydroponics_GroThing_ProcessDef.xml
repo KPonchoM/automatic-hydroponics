@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <AutoHydroponic_GTAdvancedComponent.description>Cultiva componentes avanzados.</AutoHydroponic_GTAdvancedComponent.description>
+  <AutoHydroponic_GTAdvancedComponent.label>Cultivando componentes avanzados</AutoHydroponic_GTAdvancedComponent.label>
+  <AutoHydroponic_GTAdvancedComponent.labelOverride>Cultiva 25 componentes avanzados en 23.3 días</AutoHydroponic_GTAdvancedComponent.labelOverride>
+  <AutoHydroponic_GTAdvancedComponentSm.description>Cultiva componentes avanzados.</AutoHydroponic_GTAdvancedComponentSm.description>
+  <AutoHydroponic_GTAdvancedComponentSm.label>Cultivando componentes avanzados</AutoHydroponic_GTAdvancedComponentSm.label>
+  <AutoHydroponic_GTAdvancedComponentSm.labelOverride>Cultiva 12 componentes avanzados en 23.3 días</AutoHydroponic_GTAdvancedComponentSm.labelOverride>
+  <AutoHydroponic_GTComponent.description>Cultiva componentes.</AutoHydroponic_GTComponent.description>
+  <AutoHydroponic_GTComponent.label>Cultivando componentes</AutoHydroponic_GTComponent.label>
+  <AutoHydroponic_GTComponent.labelOverride>Cultiva 51 componentes en 10 días</AutoHydroponic_GTComponent.labelOverride>
+  <AutoHydroponic_GTComponentSm.description>Cultiva componentes.</AutoHydroponic_GTComponentSm.description>
+  <AutoHydroponic_GTComponentSm.label>Cultivando componentes</AutoHydroponic_GTComponentSm.label>
+  <AutoHydroponic_GTComponentSm.labelOverride>Cultiva 25 componentes en 10 días</AutoHydroponic_GTComponentSm.labelOverride>
+  <AutoHydroponic_GTGold.description>Cultiva oro.</AutoHydroponic_GTGold.description>
+  <AutoHydroponic_GTGold.label>Cultivando oro</AutoHydroponic_GTGold.label>
+  <AutoHydroponic_GTGold.labelOverride>Cultiva 102 oro en 10 días</AutoHydroponic_GTGold.labelOverride>
+  <AutoHydroponic_GTGoldSm.description>Cultiva oro.</AutoHydroponic_GTGoldSm.description>
+  <AutoHydroponic_GTGoldSm.label>Cultivando oro</AutoHydroponic_GTGoldSm.label>
+  <AutoHydroponic_GTGoldSm.labelOverride>Cultiva 51 oro en 10 días</AutoHydroponic_GTGoldSm.labelOverride>
+  <AutoHydroponic_GTHeavyLeather.description>Cultiva cuero grueso.</AutoHydroponic_GTHeavyLeather.description>
+  <AutoHydroponic_GTHeavyLeather.label>Cultivando cuero grueso</AutoHydroponic_GTHeavyLeather.label>
+  <AutoHydroponic_GTHeavyLeather.labelOverride>Cultiva 102 cuero grueso en 3.3 días</AutoHydroponic_GTHeavyLeather.labelOverride>
+  <AutoHydroponic_GTHeavyLeatherSm.description>Cultiva cuero grueso.</AutoHydroponic_GTHeavyLeatherSm.description>
+  <AutoHydroponic_GTHeavyLeatherSm.label>Cultivando cuero grueso</AutoHydroponic_GTHeavyLeatherSm.label>
+  <AutoHydroponic_GTHeavyLeatherSm.labelOverride>Cultiva 51 cuero grueso en 3.3 días</AutoHydroponic_GTHeavyLeatherSm.labelOverride>
+  <AutoHydroponic_GTHyperweave.description>Cultiva hipertejido.</AutoHydroponic_GTHyperweave.description>
+  <AutoHydroponic_GTHyperweave.label>Cultivando hipertejido</AutoHydroponic_GTHyperweave.label>
+  <AutoHydroponic_GTHyperweave.labelOverride>Cultiva 102 hipertejido en 6.6 días</AutoHydroponic_GTHyperweave.labelOverride>
+  <AutoHydroponic_GTHyperweaveSm.description>Cultiva hipertejido.</AutoHydroponic_GTHyperweaveSm.description>
+  <AutoHydroponic_GTHyperweaveSm.label>Cultivando hipertejido</AutoHydroponic_GTHyperweaveSm.label>
+  <AutoHydroponic_GTHyperweaveSm.labelOverride>Cultiva 51 hipertejido en 6.6 días</AutoHydroponic_GTHyperweaveSm.labelOverride>
+  <AutoHydroponic_GTJade.description>Cultiva jade.</AutoHydroponic_GTJade.description>
+  <AutoHydroponic_GTJade.label>Cultivando jade</AutoHydroponic_GTJade.label>
+  <AutoHydroponic_GTJade.labelOverride>Cultiva 102 jade en 10 días</AutoHydroponic_GTJade.labelOverride>
+  <AutoHydroponic_GTJadeSm.description>Cultiva jade.</AutoHydroponic_GTJadeSm.description>
+  <AutoHydroponic_GTJadeSm.label>Cultivando jade</AutoHydroponic_GTJadeSm.label>
+  <AutoHydroponic_GTJadeSm.labelOverride>Cultiva 51 jade en 10 días</AutoHydroponic_GTJadeSm.labelOverride>
+  <AutoHydroponic_GTLightLeather.description>Cultiva cuero ligero.</AutoHydroponic_GTLightLeather.description>
+  <AutoHydroponic_GTLightLeather.label>Cultivando cuero ligero</AutoHydroponic_GTLightLeather.label>
+  <AutoHydroponic_GTLightLeather.labelOverride>Cultiva 153 cuero ligero en 3.3 días</AutoHydroponic_GTLightLeather.labelOverride>
+  <AutoHydroponic_GTLightLeatherSm.description>Cultiva cuero ligero.</AutoHydroponic_GTLightLeatherSm.description>
+  <AutoHydroponic_GTLightLeatherSm.label>Cultivando cuero ligero</AutoHydroponic_GTLightLeatherSm.label>
+  <AutoHydroponic_GTLightLeatherSm.labelOverride>Cultiva 76 cuero ligero en 3.3 días</AutoHydroponic_GTLightLeatherSm.labelOverride>
+  <AutoHydroponic_GTNeutroshroom.description>Cultiva neutrohongos.</AutoHydroponic_GTNeutroshroom.description>
+  <AutoHydroponic_GTNeutroshroom.label>Cultivando neutrohongos</AutoHydroponic_GTNeutroshroom.label>
+  <AutoHydroponic_GTNeutroshroom.labelOverride>Cultiva 102 neutrohongos en 21.5 días</AutoHydroponic_GTNeutroshroom.labelOverride>
+  <AutoHydroponic_GTNeutroshroomSm.description>Cultiva neutrohongos.</AutoHydroponic_GTNeutroshroomSm.description>
+  <AutoHydroponic_GTNeutroshroomSm.label>Cultivando neutrohongos</AutoHydroponic_GTNeutroshroomSm.label>
+  <AutoHydroponic_GTNeutroshroomSm.labelOverride>Cultiva 51 neutrohongos en 21.5 días</AutoHydroponic_GTNeutroshroomSm.labelOverride>
+  <AutoHydroponic_GTPatchLeather.description>Cultiva cuero parcheado.</AutoHydroponic_GTPatchLeather.description>
+  <AutoHydroponic_GTPatchLeather.label>Cultivando cuero parcheado</AutoHydroponic_GTPatchLeather.label>
+  <AutoHydroponic_GTPatchLeather.labelOverride>Cultiva 204 cuero parcheado en 3.3 días</AutoHydroponic_GTPatchLeather.labelOverride>
+  <AutoHydroponic_GTPatchLeatherSm.description>Cultiva cuero parcheado.</AutoHydroponic_GTPatchLeatherSm.description>
+  <AutoHydroponic_GTPatchLeatherSm.label>Cultivando cuero parcheado</AutoHydroponic_GTPatchLeatherSm.label>
+  <AutoHydroponic_GTPatchLeatherSm.labelOverride>Cultiva 102 cuero parcheado en 3.3 días</AutoHydroponic_GTPatchLeatherSm.labelOverride>
+  <AutoHydroponic_GTPlainLeather.description>Cultiva cuero común.</AutoHydroponic_GTPlainLeather.description>
+  <AutoHydroponic_GTPlainLeather.label>Cultivando cuero común</AutoHydroponic_GTPlainLeather.label>
+  <AutoHydroponic_GTPlainLeather.labelOverride>Cultiva 102 cuero común en 3.3 días</AutoHydroponic_GTPlainLeather.labelOverride>
+  <AutoHydroponic_GTPlainLeatherSm.description>Cultiva cuero común.</AutoHydroponic_GTPlainLeatherSm.description>
+  <AutoHydroponic_GTPlainLeatherSm.label>Cultivando cuero común</AutoHydroponic_GTPlainLeatherSm.label>
+  <AutoHydroponic_GTPlainLeatherSm.labelOverride>Cultiva 51 cuero común en 3.3 días</AutoHydroponic_GTPlainLeatherSm.labelOverride>
+  <AutoHydroponic_GTPlasteel.description>Cultiva plastiacero.</AutoHydroponic_GTPlasteel.description>
+  <AutoHydroponic_GTPlasteel.label>Cultivando plastiacero</AutoHydroponic_GTPlasteel.label>
+  <AutoHydroponic_GTPlasteel.labelOverride>Cultiva 102 plastiacero en 10 días</AutoHydroponic_GTPlasteel.labelOverride>
+  <AutoHydroponic_GTPlasteelSm.description>Cultiva plastiacero.</AutoHydroponic_GTPlasteelSm.description>
+  <AutoHydroponic_GTPlasteelSm.label>Cultivando plastiacero</AutoHydroponic_GTPlasteelSm.label>
+  <AutoHydroponic_GTPlasteelSm.labelOverride>Cultiva 51 plastiacero en 10 días</AutoHydroponic_GTPlasteelSm.labelOverride>
+  <AutoHydroponic_GTSilver.description>Cultiva plata.</AutoHydroponic_GTSilver.description>
+  <AutoHydroponic_GTSilver.label>Cultivando plata</AutoHydroponic_GTSilver.label>
+  <AutoHydroponic_GTSilver.labelOverride>Cultiva 512 plata en 10 días</AutoHydroponic_GTSilver.labelOverride>
+  <AutoHydroponic_GTSilverSm.description>Cultiva plata.</AutoHydroponic_GTSilverSm.description>
+  <AutoHydroponic_GTSilverSm.label>Cultivando plata</AutoHydroponic_GTSilverSm.label>
+  <AutoHydroponic_GTSilverSm.labelOverride>Cultiva 256 plata en 10 días</AutoHydroponic_GTSilverSm.labelOverride>
+  <AutoHydroponic_GTSteel.description>Cultiva acero.</AutoHydroponic_GTSteel.description>
+  <AutoHydroponic_GTSteel.label>Cultivando acero</AutoHydroponic_GTSteel.label>
+  <AutoHydroponic_GTSteel.labelOverride>Cultiva 153 acero en 6.6 días</AutoHydroponic_GTSteel.labelOverride>
+  <AutoHydroponic_GTSteelSm.description>Cultiva acero.</AutoHydroponic_GTSteelSm.description>
+  <AutoHydroponic_GTSteelSm.label>Cultivando acero</AutoHydroponic_GTSteelSm.label>
+  <AutoHydroponic_GTSteelSm.labelOverride>Cultiva 76 acero en 6.6 días</AutoHydroponic_GTSteelSm.labelOverride>
+  <AutoHydroponic_GTSynthread.description>Cultiva hilo sintético.</AutoHydroponic_GTSynthread.description>
+  <AutoHydroponic_GTSynthread.label>Cultivando hilo sintético</AutoHydroponic_GTSynthread.label>
+  <AutoHydroponic_GTSynthread.labelOverride>Cultiva 102 hilo sintético en 5 días</AutoHydroponic_GTSynthread.labelOverride>
+  <AutoHydroponic_GTSynthreadSm.description>Cultiva hilo sintético.</AutoHydroponic_GTSynthreadSm.description>
+  <AutoHydroponic_GTSynthreadSm.label>Cultivando hilo sintético</AutoHydroponic_GTSynthreadSm.label>
+  <AutoHydroponic_GTSynthreadSm.labelOverride>Cultiva 51 hilo sintético en 5 días</AutoHydroponic_GTSynthreadSm.labelOverride>
+  <AutoHydroponic_GTUranium.description>Cultiva uranio.</AutoHydroponic_GTUranium.description>
+  <AutoHydroponic_GTUranium.label>Cultivando uranio</AutoHydroponic_GTUranium.label>
+  <AutoHydroponic_GTUranium.labelOverride>Cultiva 102 uranio en 6.6 días</AutoHydroponic_GTUranium.labelOverride>
+  <AutoHydroponic_GTUraniumSm.description>Cultiva uranio.</AutoHydroponic_GTUraniumSm.description>
+  <AutoHydroponic_GTUraniumSm.label>Cultivando uranio</AutoHydroponic_GTUraniumSm.label>
+  <AutoHydroponic_GTUraniumSm.labelOverride>Cultiva 51 uranio en 6.6 días</AutoHydroponic_GTUraniumSm.labelOverride>
+  <AutoHydroponic_GTWood.description>Cultiva madera.</AutoHydroponic_GTWood.description>
+  <AutoHydroponic_GTWood.label>Cultivando madera</AutoHydroponic_GTWood.label>
+  <AutoHydroponic_GTWood.labelOverride>Cultiva 204 madera en 3.3 días</AutoHydroponic_GTWood.labelOverride>
+  <AutoHydroponic_GTWoodSm.description>Cultiva madera.</AutoHydroponic_GTWoodSm.description>
+  <AutoHydroponic_GTWoodSm.label>Cultivando madera</AutoHydroponic_GTWoodSm.label>
+  <AutoHydroponic_GTWoodSm.labelOverride>Cultiva 102 madera en 3.3 días</AutoHydroponic_GTWoodSm.labelOverride>
+</LanguageData>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <AutoHydroponic_NNNeutroamine.description>Procesa neutroamina para bombearla a la red.</AutoHydroponic_NNNeutroamine.description>
+  <AutoHydroponic_NNNeutroamine.label>Procesando neutroamina para bombearla a la red</AutoHydroponic_NNNeutroamine.label>
+  <AutoHydroponic_NNNeutroamine.labelOverride>Produce 15 neutroamina para la red</AutoHydroponic_NNNeutroamine.labelOverride>
+  <AutoHydroponic_NNNeutroamineSm.description>Procesa neutroamina para bombearla a la red.</AutoHydroponic_NNNeutroamineSm.description>
+  <AutoHydroponic_NNNeutroamineSm.label>Procesando neutroamina para bombearla a la red</AutoHydroponic_NNNeutroamineSm.label>
+  <AutoHydroponic_NNNeutroamineSm.labelOverride>Produce 7 neutroamina para la red</AutoHydroponic_NNNeutroamineSm.labelOverride>
+</LanguageData>

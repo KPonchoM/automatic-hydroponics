@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <AutoHydroponic_EHDCoffee.description>Cultiva café.</AutoHydroponic_EHDCoffee.description>
+  <AutoHydroponic_EHDCoffee.label>Cultivando café</AutoHydroponic_EHDCoffee.label>
+  <AutoHydroponic_EHDCoffee.labelOverride>Cultiva 384 granos de café en 10 días</AutoHydroponic_EHDCoffee.labelOverride>
+  <AutoHydroponic_EHDCoffeeSm.description>Cultiva café.</AutoHydroponic_EHDCoffeeSm.description>
+  <AutoHydroponic_EHDCoffeeSm.label>Cultivando café</AutoHydroponic_EHDCoffeeSm.label>
+  <AutoHydroponic_EHDCoffeeSm.labelOverride>Cultiva 192 granos de café en 10 días</AutoHydroponic_EHDCoffeeSm.labelOverride>
+  <AutoHydroponic_EHDTea.description>Cultiva té.</AutoHydroponic_EHDTea.description>
+  <AutoHydroponic_EHDTea.label>Cultivando té</AutoHydroponic_EHDTea.label>
+  <AutoHydroponic_EHDTea.labelOverride>Cultiva 307 hojas de té en 8.3 días</AutoHydroponic_EHDTea.labelOverride>
+  <AutoHydroponic_EHDTeaSm.description>Cultiva té.</AutoHydroponic_EHDTeaSm.description>
+  <AutoHydroponic_EHDTeaSm.label>Cultivando té</AutoHydroponic_EHDTeaSm.label>
+  <AutoHydroponic_EHDTeaSm.labelOverride>Cultiva 153 hojas de té en 8.3 días</AutoHydroponic_EHDTeaSm.labelOverride>
+</LanguageData>

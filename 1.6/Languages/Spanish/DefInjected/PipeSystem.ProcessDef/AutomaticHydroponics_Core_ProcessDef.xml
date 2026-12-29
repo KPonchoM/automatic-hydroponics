@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <AutoHydroponic_Berries.description>Cultiva frutillas.</AutoHydroponic_Berries.description>
+  <AutoHydroponic_Berries.label>Cultivando frutillas</AutoHydroponic_Berries.label>
+  <AutoHydroponic_Berries.labelOverride>Cultiva 221 fresas en 3.2 días</AutoHydroponic_Berries.labelOverride>
+  <AutoHydroponic_BerriesSm.description>Cultiva fresas.</AutoHydroponic_BerriesSm.description>
+  <AutoHydroponic_BerriesSm.label>Cultivando frutillas</AutoHydroponic_BerriesSm.label>
+  <AutoHydroponic_BerriesSm.labelOverride>Cultiva 110 fresas en 3.2 días</AutoHydroponic_BerriesSm.labelOverride>
+  <AutoHydroponic_Chemfuel.description>Cultiva plantas para convertirlas en quimbustible.</AutoHydroponic_Chemfuel.description>
+  <AutoHydroponic_Chemfuel.label>Convirtiendo materia vegetal en quimbustible</AutoHydroponic_Chemfuel.label>
+  <AutoHydroponic_Chemfuel.labelOverride>Produce 80 quimbustible en 2 días</AutoHydroponic_Chemfuel.labelOverride>
+  <AutoHydroponic_ChemfuelNetwork.description>Procesa quimbustible para bombearlo a la red.</AutoHydroponic_ChemfuelNetwork.description>
+  <AutoHydroponic_ChemfuelNetwork.label>Procesando quimbustible para bombearlo a la red</AutoHydroponic_ChemfuelNetwork.label>
+  <AutoHydroponic_ChemfuelNetwork.labelOverride>Produce 80 quimbustible para la red</AutoHydroponic_ChemfuelNetwork.labelOverride>
+  <AutoHydroponic_ChemfuelNetworkSm.description>Procesa quimbustible para bombearlo a la red.</AutoHydroponic_ChemfuelNetworkSm.description>
+  <AutoHydroponic_ChemfuelNetworkSm.label>Procesando quimbustible para bombearlo a la red</AutoHydroponic_ChemfuelNetworkSm.label>
+  <AutoHydroponic_ChemfuelNetworkSm.labelOverride>Produce 40 quimbustible para la red</AutoHydroponic_ChemfuelNetworkSm.labelOverride>
+  <AutoHydroponic_ChemfuelSm.description>Cultiva plantas para convertirlas en quimbustible.</AutoHydroponic_ChemfuelSm.description>
+  <AutoHydroponic_ChemfuelSm.label>Convirtiendo materia vegetal en quimbustible</AutoHydroponic_ChemfuelSm.label>
+  <AutoHydroponic_ChemfuelSm.labelOverride>Produce 40 quimbustible en 2 días</AutoHydroponic_ChemfuelSm.labelOverride>
+  <AutoHydroponic_Corn.description>Cultiva maíz.</AutoHydroponic_Corn.description>
+  <AutoHydroponic_Corn.label>Cultivando maíz</AutoHydroponic_Corn.label>
+  <AutoHydroponic_Corn.labelOverride>Cultiva 701 maíz en 9.4 días</AutoHydroponic_Corn.labelOverride>
+  <AutoHydroponic_CornSm.description>Cultiva maíz.</AutoHydroponic_CornSm.description>
+  <AutoHydroponic_CornSm.label>Cultivando maíz</AutoHydroponic_CornSm.label>
+  <AutoHydroponic_CornSm.labelOverride>Cultiva 350 maíz en 9.4 días</AutoHydroponic_CornSm.labelOverride>
+  <AutoHydroponic_Dye.description>Cultiva tintórea.</AutoHydroponic_Dye.description>
+  <AutoHydroponic_Dye.label>Cultivando tintórea</AutoHydroponic_Dye.label>
+  <AutoHydroponic_Dye.labelOverride>Cultiva 31 tintórea en 1.2 días</AutoHydroponic_Dye.labelOverride>
+  <AutoHydroponic_DyeSm.description>Cultiva tintórea.</AutoHydroponic_DyeSm.description>
+  <AutoHydroponic_DyeSm.label>Cultivando tintórea</AutoHydroponic_DyeSm.label>
+  <AutoHydroponic_DyeSm.labelOverride>Cultiva 15 tinctoria en 1.2 días</AutoHydroponic_DyeSm.labelOverride>
+  <AutoHydroponic_Fibercorn.description>Cultiva fibromaíz.</AutoHydroponic_Fibercorn.description>
+  <AutoHydroponic_Fibercorn.label>Cultivando fibromaíz</AutoHydroponic_Fibercorn.label>
+  <AutoHydroponic_Fibercorn.labelOverride>Cultiva 64 fibromaíz en 8 días</AutoHydroponic_Fibercorn.labelOverride>
+  <AutoHydroponic_FibercornSm.description>Cultiva fibromaíz.</AutoHydroponic_FibercornSm.description>
+  <AutoHydroponic_FibercornSm.label>Cultivando fibromaíz</AutoHydroponic_FibercornSm.label>
+  <AutoHydroponic_FibercornSm.labelOverride>Cultiva 32 fibromaíz en 8 días</AutoHydroponic_FibercornSm.labelOverride>
+  <AutoHydroponic_Hay.description>Cultiva heno.</AutoHydroponic_Hay.description>
+  <AutoHydroponic_Hay.label>Cultivando heno</AutoHydroponic_Hay.label>
+  <AutoHydroponic_Hay.labelOverride>Cultiva 580 heno en 5.8 días</AutoHydroponic_Hay.labelOverride>
+  <AutoHydroponic_HaySm.description>Cultiva heno.</AutoHydroponic_HaySm.description>
+  <AutoHydroponic_HaySm.label>Cultivando heno</AutoHydroponic_HaySm.label>
+  <AutoHydroponic_HaySm.labelOverride>Cultiva 290 heno en 5.8 días</AutoHydroponic_HaySm.labelOverride>
+  <AutoHydroponic_Healroot.description>Cultiva hierba medicinal.</AutoHydroponic_Healroot.description>
+  <AutoHydroponic_Healroot.label>Cultivando hierba medicinal</AutoHydroponic_Healroot.label>
+  <AutoHydroponic_Healroot.labelOverride>Cultiva 32 hierba medicinal en 5 días</AutoHydroponic_Healroot.labelOverride>
+  <AutoHydroponic_HealrootSm.description>Cultiva hierba medicinal.</AutoHydroponic_HealrootSm.description>
+  <AutoHydroponic_HealrootSm.label>Cultivando hierba medicinal</AutoHydroponic_HealrootSm.label>
+  <AutoHydroponic_HealrootSm.labelOverride>Cultiva 16 hierba medicinal en 5 días</AutoHydroponic_HealrootSm.labelOverride>
+  <AutoHydroponic_Hops.description>Cultiva lúpulo.</AutoHydroponic_Hops.description>
+  <AutoHydroponic_Hops.label>Cultivando lúpulo</AutoHydroponic_Hops.label>
+  <AutoHydroponic_Hops.labelOverride>Cultiva 320 lúpulo en 4.5 días</AutoHydroponic_Hops.labelOverride>
+  <AutoHydroponic_HopsSm.description>Cultiva lúpulo.</AutoHydroponic_HopsSm.description>
+  <AutoHydroponic_HopsSm.label>Cultivando lúpulo</AutoHydroponic_HopsSm.label>
+  <AutoHydroponic_HopsSm.labelOverride>Cultiva 160 lúpulo en 4.5 días</AutoHydroponic_HopsSm.labelOverride>
+  <AutoHydroponic_NutrientPaste.description>Cultiva alimentos y tritúralos para preparar pasta nutritiva.</AutoHydroponic_NutrientPaste.description>
+  <AutoHydroponic_NutrientPaste.label>Cultivando y preparando alimentos</AutoHydroponic_NutrientPaste.label>
+  <AutoHydroponic_NutrientPaste.labelOverride>Produce 26 pasta nutritiva en 2 días</AutoHydroponic_NutrientPaste.labelOverride>
+  <AutoHydroponic_NutrientPasteNetwork.description>Cultiva alimentos, tritúralos y bombea la pasta nutritiva a la red.</AutoHydroponic_NutrientPasteNetwork.description>
+  <AutoHydroponic_NutrientPasteNetwork.label>Cultivando alimentos para abastecer la red de pasta nutritiva</AutoHydroponic_NutrientPasteNetwork.label>
+  <AutoHydroponic_NutrientPasteNetwork.labelOverride>Produce 26 pasta nutritiva para la red</AutoHydroponic_NutrientPasteNetwork.labelOverride>
+  <AutoHydroponic_NutrientPasteNetworkSm.description>Cultiva alimentos, tritúralos y bombea la pasta nutritiva a la red.</AutoHydroponic_NutrientPasteNetworkSm.description>
+  <AutoHydroponic_NutrientPasteNetworkSm.label>Cultivando alimentos para abastecer la red de pasta nutritiva</AutoHydroponic_NutrientPasteNetworkSm.label>
+  <AutoHydroponic_NutrientPasteNetworkSm.labelOverride>Produce 13 pasta nutritiva para la red</AutoHydroponic_NutrientPasteNetworkSm.labelOverride>
+  <AutoHydroponic_NutrientPasteSm.description>Cultiva alimentos y tritúralos para preparar pasta nutritiva.</AutoHydroponic_NutrientPasteSm.description>
+  <AutoHydroponic_NutrientPasteSm.label>Cultivando y preparando alimentos</AutoHydroponic_NutrientPasteSm.label>
+  <AutoHydroponic_NutrientPasteSm.labelOverride>Produce 13 pasta nutritiva en 2 días</AutoHydroponic_NutrientPasteSm.labelOverride>
+  <AutoHydroponic_Nutrifungus.description>Cultiva nutrihongos.</AutoHydroponic_Nutrifungus.description>
+  <AutoHydroponic_Nutrifungus.label>Cultivando nutrihongos</AutoHydroponic_Nutrifungus.label>
+  <AutoHydroponic_Nutrifungus.labelOverride>Cultiva 278 nutrihongos en 8.7 días</AutoHydroponic_Nutrifungus.labelOverride>
+  <AutoHydroponic_NutrifungusSm.description>Cultiva nutrihongos.</AutoHydroponic_NutrifungusSm.description>
+  <AutoHydroponic_NutrifungusSm.label>Cultivando nutrihongos</AutoHydroponic_NutrifungusSm.label>
+  <AutoHydroponic_NutrifungusSm.labelOverride>Cultiva 139 nutrihongos en 8.7 días</AutoHydroponic_NutrifungusSm.labelOverride>
+  <AutoHydroponic_Potato.description>Cultiva patatas.</AutoHydroponic_Potato.description>
+  <AutoHydroponic_Potato.label>Cultivando patatas</AutoHydroponic_Potato.label>
+  <AutoHydroponic_Potato.labelOverride>Cultiva 285 patatas en 6.2 días</AutoHydroponic_Potato.labelOverride>
+  <AutoHydroponic_PotatoSm.description>Cultiva patatas.</AutoHydroponic_PotatoSm.description>
+  <AutoHydroponic_PotatoSm.label>Cultivando patatas</AutoHydroponic_PotatoSm.label>
+  <AutoHydroponic_PotatoSm.labelOverride>Cultiva 142 patatas en 6.2 días</AutoHydroponic_PotatoSm.labelOverride>
+  <AutoHydroponic_Psychoid.description>Cultiva plantas psicoides.</AutoHydroponic_Psychoid.description>
+  <AutoHydroponic_Psychoid.label>Cultivando plantas psicoides</AutoHydroponic_Psychoid.label>
+  <AutoHydroponic_Psychoid.labelOverride>Cultiva 253 plantas psicoides en 11 días</AutoHydroponic_Psychoid.labelOverride>
+  <AutoHydroponic_PsychoidSm.description>Cultiva plantas psicoides.</AutoHydroponic_PsychoidSm.description>
+  <AutoHydroponic_PsychoidSm.label>Cultivando plantas psicoides</AutoHydroponic_PsychoidSm.label>
+  <AutoHydroponic_PsychoidSm.labelOverride>Cultiva 126 plantas psicoides en 11 días</AutoHydroponic_PsychoidSm.labelOverride>
+  <AutoHydroponic_Rice.description>Cultiva arroz.</AutoHydroponic_Rice.description>
+  <AutoHydroponic_Rice.label>Cultivando arroz</AutoHydroponic_Rice.label>
+  <AutoHydroponic_Rice.labelOverride>Cultiva 160 arroz en 2 días</AutoHydroponic_Rice.labelOverride>
+  <AutoHydroponic_RiceSm.description>Cultiva arroz.</AutoHydroponic_RiceSm.description>
+  <AutoHydroponic_RiceSm.label>Cultivando arroz</AutoHydroponic_RiceSm.label>
+  <AutoHydroponic_RiceSm.labelOverride>Cultiva 80 arroz en 2 días</AutoHydroponic_RiceSm.labelOverride>
+  <AutoHydroponic_Smoke.description>Cultiva hojahumeante.</AutoHydroponic_Smoke.description>
+  <AutoHydroponic_Smoke.label>Cultivando hojahumeante</AutoHydroponic_Smoke.label>
+  <AutoHydroponic_Smoke.labelOverride>Cultiva 285 hojahumeante en 5 días</AutoHydroponic_Smoke.labelOverride>
+  <AutoHydroponic_SmokeSm.description>Cultiva hojahumeante.</AutoHydroponic_SmokeSm.description>
+  <AutoHydroponic_SmokeSm.label>Cultivando hojahumeante</AutoHydroponic_SmokeSm.label>
+  <AutoHydroponic_SmokeSm.labelOverride>Cultiva 142 hojahumeante en 5 días</AutoHydroponic_SmokeSm.labelOverride>
+</LanguageData>

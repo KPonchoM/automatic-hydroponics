@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <AutoHydroponic_VGEOxyalgae.description>Cultiva oxialgas.</AutoHydroponic_VGEOxyalgae.description>
+  <AutoHydroponic_VGEOxyalgae.label>Cultivando oxialgas</AutoHydroponic_VGEOxyalgae.label>
+  <AutoHydroponic_VGEOxyalgae.labelOverride>Cultiva 384 oxialgas en 3.3 días</AutoHydroponic_VGEOxyalgae.labelOverride>
+  <AutoHydroponic_VGEOxyalgaeNetwork.description>Cultiva oxialgas para bombearlas a la red.</AutoHydroponic_VGEOxyalgaeNetwork.description>
+  <AutoHydroponic_VGEOxyalgaeNetwork.label>Cultivando oxialgas para bombearlas a la red</AutoHydroponic_VGEOxyalgaeNetwork.label>
+  <AutoHydroponic_VGEOxyalgaeNetwork.labelOverride>Produce 384 oxialgas para la red</AutoHydroponic_VGEOxyalgaeNetwork.labelOverride>
+  <AutoHydroponic_VGEOxyalgaeNetworkSm.description>Cultiva oxialgas para bombearlas a la red.</AutoHydroponic_VGEOxyalgaeNetworkSm.description>
+  <AutoHydroponic_VGEOxyalgaeNetworkSm.label>Cultivando oxialgas para bombearlas a la red</AutoHydroponic_VGEOxyalgaeNetworkSm.label>
+  <AutoHydroponic_VGEOxyalgaeNetworkSm.labelOverride>Produce 192 oxialgas para la red</AutoHydroponic_VGEOxyalgaeNetworkSm.labelOverride>
+  <AutoHydroponic_VGEOxyalgaeSm.description>Cultiva oxialgas.</AutoHydroponic_VGEOxyalgaeSm.description>
+  <AutoHydroponic_VGEOxyalgaeSm.label>Cultivando oxialgas</AutoHydroponic_VGEOxyalgaeSm.label>
+  <AutoHydroponic_VGEOxyalgaeSm.labelOverride>Cultiva 192 oxialgas en 3.3 días</AutoHydroponic_VGEOxyalgaeSm.labelOverride>
+</LanguageData>

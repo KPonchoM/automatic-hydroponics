@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <AutoHydroponic_VGPAlyssum.description>Cultiva cortes de alyssum.</AutoHydroponic_VGPAlyssum.description>
+  <AutoHydroponic_VGPAlyssum.label>Cultivando cortes de alyssum</AutoHydroponic_VGPAlyssum.label>
+  <AutoHydroponic_VGPAlyssum.labelOverride>Cultiva 64 cortes de alyssum en 15 días</AutoHydroponic_VGPAlyssum.labelOverride>
+  <AutoHydroponic_VGPAlyssumSm.description>Cultiva cortes de alyssum.</AutoHydroponic_VGPAlyssumSm.description>
+  <AutoHydroponic_VGPAlyssumSm.label>Cultivando cortes de alyssum</AutoHydroponic_VGPAlyssumSm.label>
+  <AutoHydroponic_VGPAlyssumSm.labelOverride>Cultiva 32 cortes de alyssum en 15 días</AutoHydroponic_VGPAlyssumSm.labelOverride>
+  <AutoHydroponic_VGPBloodroot.description>Cultiva pistilos de raíz sangrienta.</AutoHydroponic_VGPBloodroot.description>
+  <AutoHydroponic_VGPBloodroot.label>Cultivando pistilos de raíz sangrienta</AutoHydroponic_VGPBloodroot.label>
+  <AutoHydroponic_VGPBloodroot.labelOverride>Cultiva 160 pistilos de raíz sangrienta en 10 días</AutoHydroponic_VGPBloodroot.labelOverride>
+  <AutoHydroponic_VGPBloodrootSm.description>Cultiva pistilos de raíz sangrienta.</AutoHydroponic_VGPBloodrootSm.description>
+  <AutoHydroponic_VGPBloodrootSm.label>Cultivando pistilos de raíz sangrienta</AutoHydroponic_VGPBloodrootSm.label>
+  <AutoHydroponic_VGPBloodrootSm.labelOverride>Cultiva 80 pistilos de raíz sangrienta en 10 días</AutoHydroponic_VGPBloodrootSm.labelOverride>
+  <AutoHydroponic_VGPDandelion.description>Cultiva recortes de diente de león.</AutoHydroponic_VGPDandelion.description>
+  <AutoHydroponic_VGPDandelion.label>Cultivando recortes de diente de león</AutoHydroponic_VGPDandelion.label>
+  <AutoHydroponic_VGPDandelion.labelOverride>Cultiva 160 recortes de diente de león en 4.5 días</AutoHydroponic_VGPDandelion.labelOverride>
+  <AutoHydroponic_VGPDandelionSm.description>Cultiva recortes de diente de león.</AutoHydroponic_VGPDandelionSm.description>
+  <AutoHydroponic_VGPDandelionSm.label>Cultivando recortes de diente de león</AutoHydroponic_VGPDandelionSm.label>
+  <AutoHydroponic_VGPDandelionSm.labelOverride>Cultiva 80 recortes de diente de león en 4.5 días</AutoHydroponic_VGPDandelionSm.labelOverride>
+  <AutoHydroponic_VGPMedicineAmbrosia.description>Cultiva ambrosía.</AutoHydroponic_VGPMedicineAmbrosia.description>
+  <AutoHydroponic_VGPMedicineAmbrosia.label>Cultivando ambrosía</AutoHydroponic_VGPMedicineAmbrosia.label>
+  <AutoHydroponic_VGPMedicineAmbrosia.labelOverride>Cultiva 128 ambrosía en 6 días</AutoHydroponic_VGPMedicineAmbrosia.labelOverride>
+  <AutoHydroponic_VGPMedicineAmbrosiaSm.description>Cultiva ambrosía.</AutoHydroponic_VGPMedicineAmbrosiaSm.description>
+  <AutoHydroponic_VGPMedicineAmbrosiaSm.label>Cultivando ambrosía</AutoHydroponic_VGPMedicineAmbrosiaSm.label>
+  <AutoHydroponic_VGPMedicineAmbrosiaSm.labelOverride>Cultiva 64 ambrosía en 6 días</AutoHydroponic_VGPMedicineAmbrosiaSm.labelOverride>
+  <AutoHydroponic_VGPNeutroFlower.description>Cultiva pétalos de flor de neutroamina.</AutoHydroponic_VGPNeutroFlower.description>
+  <AutoHydroponic_VGPNeutroFlower.label>Cultivando pétalos de flor de neutroamina</AutoHydroponic_VGPNeutroFlower.label>
+  <AutoHydroponic_VGPNeutroFlower.labelOverride>Cultiva 160 pétalos de flor de neutroamina en 10 días</AutoHydroponic_VGPNeutroFlower.labelOverride>
+  <AutoHydroponic_VGPNeutroFlowerSm.description>Cultiva pétalos de flor de neutroamina.</AutoHydroponic_VGPNeutroFlowerSm.description>
+  <AutoHydroponic_VGPNeutroFlowerSm.label>Cultivando pétalos de flor de neutroamina</AutoHydroponic_VGPNeutroFlowerSm.label>
+  <AutoHydroponic_VGPNeutroFlowerSm.labelOverride>Cultiva 80 pétalos de flor de neutroamina en 10 días</AutoHydroponic_VGPNeutroFlowerSm.labelOverride>
+  <AutoHydroponic_VGPTobacco.description>Cultiva tabaco.</AutoHydroponic_VGPTobacco.description>
+  <AutoHydroponic_VGPTobacco.label>Cultivando tabaco</AutoHydroponic_VGPTobacco.label>
+  <AutoHydroponic_VGPTobacco.labelOverride>Cultiva 320 tabaco en 10 días</AutoHydroponic_VGPTobacco.labelOverride>
+  <AutoHydroponic_VGPTobaccoSm.description>Cultiva tabaco.</AutoHydroponic_VGPTobaccoSm.description>
+  <AutoHydroponic_VGPTobaccoSm.label>Cultivando tabaco</AutoHydroponic_VGPTobaccoSm.label>
+  <AutoHydroponic_VGPTobaccoSm.labelOverride>Cultiva 160 tabaco en 10 días</AutoHydroponic_VGPTobaccoSm.labelOverride>
+</LanguageData>

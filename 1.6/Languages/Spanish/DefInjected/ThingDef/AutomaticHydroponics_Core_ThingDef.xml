@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <AutoHydroponic.description>Esta unidad hidropónica automática grande permite producir distintos tipos de plantas con sierras mecánicas y cultivadores sin intervención humana. Las plantas crecen a gran profundidad bajo tierra, lo que las protege de los cambios de temperatura y de la toxicidad. Una modificación genética especial les permite crecer las 24 horas del día.
+
+Una unidad de este tamaño equivale a 8 unidades hidropónicas convencionales en funcionamiento día y noche.</AutoHydroponic.description>
+  <AutoHydroponic.label>Hidropónica automática grande</AutoHydroponic.label>
+  <SmallAutoHydroponic.description>Esta unidad hidropónica automática pequeña permite producir distintos tipos de plantas con sierras mecánicas y cultivadores sin intervención humana. Las plantas crecen a gran profundidad bajo tierra, lo que las protege de los cambios de temperatura y de la toxicidad. Una modificación genética especial les permite crecer las 24 horas del día.
+
+Una unidad de este tamaño equivale a 4 unidades hidropónicas convencionales en funcionamiento día y noche.</SmallAutoHydroponic.description>
+  <SmallAutoHydroponic.label>Hidropónica automática pequeña</SmallAutoHydroponic.label>
+</LanguageData>

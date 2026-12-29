@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <AutoHydroponic_LGCBellPepper.description>Cultiva pimientos morrones.</AutoHydroponic_LGCBellPepper.description>
+  <AutoHydroponic_LGCBellPepper.label>Cultivando pimientos morrones</AutoHydroponic_LGCBellPepper.label>
+  <AutoHydroponic_LGCBellPepper.labelOverride>Cultiva 255 pimientos morrones en 4.6 días</AutoHydroponic_LGCBellPepper.labelOverride>
+  <AutoHydroponic_LGCBellPepperSm.description>Cultiva pimientos morrones.</AutoHydroponic_LGCBellPepperSm.description>
+  <AutoHydroponic_LGCBellPepperSm.label>Cultivando pimientos morrones</AutoHydroponic_LGCBellPepperSm.label>
+  <AutoHydroponic_LGCBellPepperSm.labelOverride>Cultiva 127 pimientos morrones en 4.6 días</AutoHydroponic_LGCBellPepperSm.labelOverride>
+  <AutoHydroponic_LGCCabbage.description>Cultiva coles.</AutoHydroponic_LGCCabbage.description>
+  <AutoHydroponic_LGCCabbage.label>Cultivando coles</AutoHydroponic_LGCCabbage.label>
+  <AutoHydroponic_LGCCabbage.labelOverride>Cultiva 208 coles en 3.3 días</AutoHydroponic_LGCCabbage.labelOverride>
+  <AutoHydroponic_LGCCabbageSm.description>Cultiva coles.</AutoHydroponic_LGCCabbageSm.description>
+  <AutoHydroponic_LGCCabbageSm.label>Cultivando coles</AutoHydroponic_LGCCabbageSm.label>
+  <AutoHydroponic_LGCCabbageSm.labelOverride>Cultiva 104 coles en 3.3 días</AutoHydroponic_LGCCabbageSm.labelOverride>
+  <AutoHydroponic_LGCCarrot.description>Cultiva zanahorias.</AutoHydroponic_LGCCarrot.description>
+  <AutoHydroponic_LGCCarrot.label>Cultivando zanahorias</AutoHydroponic_LGCCarrot.label>
+  <AutoHydroponic_LGCCarrot.labelOverride>Cultiva 204 zanahorias en 5.1 días</AutoHydroponic_LGCCarrot.labelOverride>
+  <AutoHydroponic_LGCCarrotSm.description>Cultiva zanahorias.</AutoHydroponic_LGCCarrotSm.description>
+  <AutoHydroponic_LGCCarrotSm.label>Cultivando zanahorias</AutoHydroponic_LGCCarrotSm.label>
+  <AutoHydroponic_LGCCarrotSm.labelOverride>Cultiva 102 zanahorias en 3.3 días</AutoHydroponic_LGCCarrotSm.labelOverride>
+  <AutoHydroponic_LGCCauliflower.description>Cultiva coliflores.</AutoHydroponic_LGCCauliflower.description>
+  <AutoHydroponic_LGCCauliflower.label>Cultivando coliflores</AutoHydroponic_LGCCauliflower.label>
+  <AutoHydroponic_LGCCauliflower.labelOverride>Cultiva 229 coliflores en 3.7 días</AutoHydroponic_LGCCauliflower.labelOverride>
+  <AutoHydroponic_LGCCauliflowerSm.description>Cultiva coliflores.</AutoHydroponic_LGCCauliflowerSm.description>
+  <AutoHydroponic_LGCCauliflowerSm.label>Cultivando coliflores</AutoHydroponic_LGCCauliflowerSm.label>
+  <AutoHydroponic_LGCCauliflowerSm.labelOverride>Cultiva 114 coliflores en 3.7 días</AutoHydroponic_LGCCauliflowerSm.labelOverride>
+  <AutoHydroponic_LGCEggplant.description>Cultiva berenjenas.</AutoHydroponic_LGCEggplant.description>
+  <AutoHydroponic_LGCEggplant.label>Cultivando berenjenas</AutoHydroponic_LGCEggplant.label>
+  <AutoHydroponic_LGCEggplant.labelOverride>Cultiva 307 berenjenas en 5 días</AutoHydroponic_LGCEggplant.labelOverride>
+  <AutoHydroponic_LGCEggplantSm.description>Cultiva berenjenas.</AutoHydroponic_LGCEggplantSm.description>
+  <AutoHydroponic_LGCEggplantSm.label>Cultivando berenjenas</AutoHydroponic_LGCEggplantSm.label>
+  <AutoHydroponic_LGCEggplantSm.labelOverride>Cultiva 153 berenjenas en 5 días</AutoHydroponic_LGCEggplantSm.labelOverride>
+  <AutoHydroponic_LGCLettuce.description>Cultiva lechugas.</AutoHydroponic_LGCLettuce.description>
+  <AutoHydroponic_LGCLettuce.label>Cultivando lechugas</AutoHydroponic_LGCLettuce.label>
+  <AutoHydroponic_LGCLettuce.labelOverride>Cultiva 204 lechugas en 3.5 días</AutoHydroponic_LGCLettuce.labelOverride>
+  <AutoHydroponic_LGCLettuceSm.description>Cultiva lechugas.</AutoHydroponic_LGCLettuceSm.description>
+  <AutoHydroponic_LGCLettuceSm.label>Cultivando lechugas</AutoHydroponic_LGCLettuceSm.label>
+  <AutoHydroponic_LGCLettuceSm.labelOverride>Cultiva 102 lechugas en 3.5 días</AutoHydroponic_LGCLettuceSm.labelOverride>
+  <AutoHydroponic_LGCOnion.description>Cultiva cebollas.</AutoHydroponic_LGCOnion.description>
+  <AutoHydroponic_LGCOnion.label>Cultivando cebollas</AutoHydroponic_LGCOnion.label>
+  <AutoHydroponic_LGCOnion.labelOverride>Cultiva 358 cebollas en 8.2 días</AutoHydroponic_LGCOnion.labelOverride>
+  <AutoHydroponic_LGCOnionSm.description>Cultiva cebollas.</AutoHydroponic_LGCOnionSm.description>
+  <AutoHydroponic_LGCOnionSm.label>Cultivando cebollas</AutoHydroponic_LGCOnionSm.label>
+  <AutoHydroponic_LGCOnionSm.labelOverride>Cultiva 172 cebollas en 8.2 días</AutoHydroponic_LGCOnionSm.labelOverride>
+  <AutoHydroponic_LGCPineapple.description>Cultiva piñas.</AutoHydroponic_LGCPineapple.description>
+  <AutoHydroponic_LGCPineapple.label>Cultivando piñas</AutoHydroponic_LGCPineapple.label>
+  <AutoHydroponic_LGCPineapple.labelOverride>Cultiva 512 piñas en 10 días</AutoHydroponic_LGCPineapple.labelOverride>
+  <AutoHydroponic_LGCPineappleSm.description>Cultiva piñas.</AutoHydroponic_LGCPineappleSm.description>
+  <AutoHydroponic_LGCPineappleSm.label>Cultivando piñas</AutoHydroponic_LGCPineappleSm.label>
+  <AutoHydroponic_LGCPineappleSm.labelOverride>Cultiva 256 piñas en 10 días</AutoHydroponic_LGCPineappleSm.labelOverride>
+  <AutoHydroponic_LGCPumpkin.description>Cultiva calabazas.</AutoHydroponic_LGCPumpkin.description>
+  <AutoHydroponic_LGCPumpkin.label>Cultivando calabazas</AutoHydroponic_LGCPumpkin.label>
+  <AutoHydroponic_LGCPumpkin.labelOverride>Cultiva 332 calabazas en 5 días</AutoHydroponic_LGCPumpkin.labelOverride>
+  <AutoHydroponic_LGCPumpkinSm.description>Cultiva calabazas.</AutoHydroponic_LGCPumpkinSm.description>
+  <AutoHydroponic_LGCPumpkinSm.label>Cultivando calabazas</AutoHydroponic_LGCPumpkinSm.label>
+  <AutoHydroponic_LGCPumpkinSm.labelOverride>Cultiva 166 calabazas en 5 días</AutoHydroponic_LGCPumpkinSm.labelOverride>
+  <AutoHydroponic_LGCTomato.description>Cultiva tomates.</AutoHydroponic_LGCTomato.description>
+  <AutoHydroponic_LGCTomato.label>Cultivando tomates</AutoHydroponic_LGCTomato.label>
+  <AutoHydroponic_LGCTomato.labelOverride>Cultiva 204 tomates en 3.9 días</AutoHydroponic_LGCTomato.labelOverride>
+  <AutoHydroponic_LGCTomatoSm.description>Cultiva tomates.</AutoHydroponic_LGCTomatoSm.description>
+  <AutoHydroponic_LGCTomatoSm.label>Cultivando tomates</AutoHydroponic_LGCTomatoSm.label>
+  <AutoHydroponic_LGCTomatoSm.labelOverride>Cultiva 102 tomates en 3.9 días</AutoHydroponic_LGCTomatoSm.labelOverride>
+  <AutoHydroponic_LGCWatermelon.description>Cultiva sandías.</AutoHydroponic_LGCWatermelon.description>
+  <AutoHydroponic_LGCWatermelon.label>Cultivando sandías</AutoHydroponic_LGCWatermelon.label>
+  <AutoHydroponic_LGCWatermelon.labelOverride>Cultiva 206 sandías en 5.8 días</AutoHydroponic_LGCWatermelon.labelOverride>
+  <AutoHydroponic_LGCWatermelonSm.description>Cultiva sandías.</AutoHydroponic_LGCWatermelonSm.description>
+  <AutoHydroponic_LGCWatermelonSm.label>Cultivando sandías</AutoHydroponic_LGCWatermelonSm.label>
+  <AutoHydroponic_LGCWatermelonSm.labelOverride>Cultiva 103 sandías en 5.8 días</AutoHydroponic_LGCWatermelonSm.labelOverride>
+</LanguageData>

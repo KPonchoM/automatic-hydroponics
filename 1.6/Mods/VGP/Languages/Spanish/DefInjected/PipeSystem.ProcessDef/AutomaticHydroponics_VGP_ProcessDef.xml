@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <AutoHydroponic_VGPAgarilux.description>Cultiva agarilux (hongo).</AutoHydroponic_VGPAgarilux.description>
+  <AutoHydroponic_VGPAgarilux.label>Cultivando agarilux (hongo)</AutoHydroponic_VGPAgarilux.label>
+  <AutoHydroponic_VGPAgarilux.labelOverride>Cultiva 544 agarilux (hongo) en 12 días</AutoHydroponic_VGPAgarilux.labelOverride>
+  <AutoHydroponic_VGPAgariluxSm.description>Cultiva agarilux (hongo).</AutoHydroponic_VGPAgariluxSm.description>
+  <AutoHydroponic_VGPAgariluxSm.label>Cultivando agarilux (hongo)</AutoHydroponic_VGPAgariluxSm.label>
+  <AutoHydroponic_VGPAgariluxSm.labelOverride>Cultiva 272 agarilux (hongo) en 12 días</AutoHydroponic_VGPAgariluxSm.labelOverride>
+  <AutoHydroponic_VGPAgave.description>Cultiva agave.</AutoHydroponic_VGPAgave.description>
+  <AutoHydroponic_VGPAgave.label>Cultivando agave</AutoHydroponic_VGPAgave.label>
+  <AutoHydroponic_VGPAgave.labelOverride>Cultiva 192 agave en 5 días</AutoHydroponic_VGPAgave.labelOverride>
+  <AutoHydroponic_VGPAgaveSm.description>Cultiva agave.</AutoHydroponic_VGPAgaveSm.description>
+  <AutoHydroponic_VGPAgaveSm.label>Cultivando agave</AutoHydroponic_VGPAgaveSm.label>
+  <AutoHydroponic_VGPAgaveSm.labelOverride>Cultiva 96 agave en 5 días</AutoHydroponic_VGPAgaveSm.labelOverride>
+  <AutoHydroponic_VGPAmbrosia.description>Cultiva ambrosía.</AutoHydroponic_VGPAmbrosia.description>
+  <AutoHydroponic_VGPAmbrosia.label>Cultivando ambrosía</AutoHydroponic_VGPAmbrosia.label>
+  <AutoHydroponic_VGPAmbrosia.labelOverride>Cultiva 128 ambrosía en 6 días</AutoHydroponic_VGPAmbrosia.labelOverride>
+  <AutoHydroponic_VGPAmbrosiaSm.description>Cultiva ambrosía.</AutoHydroponic_VGPAmbrosiaSm.description>
+  <AutoHydroponic_VGPAmbrosiaSm.label>Cultivando ambrosía</AutoHydroponic_VGPAmbrosiaSm.label>
+  <AutoHydroponic_VGPAmbrosiaSm.labelOverride>Cultiva 64 ambrosía en 6 días</AutoHydroponic_VGPAmbrosiaSm.labelOverride>
+  <AutoHydroponic_VGPBamboo.description>Cultiva bambú.</AutoHydroponic_VGPBamboo.description>
+  <AutoHydroponic_VGPBamboo.label>Cultivando bambú</AutoHydroponic_VGPBamboo.label>
+  <AutoHydroponic_VGPBamboo.labelOverride>Cultiva 448 bambú en 10 días</AutoHydroponic_VGPBamboo.labelOverride>
+  <AutoHydroponic_VGPBambooSm.description>Cultiva bambú.</AutoHydroponic_VGPBambooSm.description>
+  <AutoHydroponic_VGPBambooSm.label>Cultivando bambú</AutoHydroponic_VGPBambooSm.label>
+  <AutoHydroponic_VGPBambooSm.labelOverride>Cultiva 224 bambú en 10 días</AutoHydroponic_VGPBambooSm.labelOverride>
+  <AutoHydroponic_VGPBarley.description>Cultiva cebada.</AutoHydroponic_VGPBarley.description>
+  <AutoHydroponic_VGPBarley.label>Cultivando cebada</AutoHydroponic_VGPBarley.label>
+  <AutoHydroponic_VGPBarley.labelOverride>Cultiva 416 cebada en 7 días</AutoHydroponic_VGPBarley.labelOverride>
+  <AutoHydroponic_VGPBarleySm.description>Cultiva cebada.</AutoHydroponic_VGPBarleySm.description>
+  <AutoHydroponic_VGPBarleySm.label>Cultivando cebada</AutoHydroponic_VGPBarleySm.label>
+  <AutoHydroponic_VGPBarleySm.labelOverride>Cultiva 208 cebada en 7 días</AutoHydroponic_VGPBarleySm.labelOverride>
+  <AutoHydroponic_VGPBean.description>Cultiva frijoles.</AutoHydroponic_VGPBean.description>
+  <AutoHydroponic_VGPBean.label>Cultivando frijoles</AutoHydroponic_VGPBean.label>
+  <AutoHydroponic_VGPBean.labelOverride>Cultiva 256 frijoles en 4.5 días</AutoHydroponic_VGPBean.labelOverride>
+  <AutoHydroponic_VGPBeanSm.description>Cultiva frijoles.</AutoHydroponic_VGPBeanSm.description>
+  <AutoHydroponic_VGPBeanSm.label>Cultivando frijoles</AutoHydroponic_VGPBeanSm.label>
+  <AutoHydroponic_VGPBeanSm.labelOverride>Cultiva 128 frijoles en 4.5 días</AutoHydroponic_VGPBeanSm.labelOverride>
+  <AutoHydroponic_VGPBlueberry.description>Cultiva moras azules.</AutoHydroponic_VGPBlueberry.description>
+  <AutoHydroponic_VGPBlueberry.label>Cultivando moras azules</AutoHydroponic_VGPBlueberry.label>
+  <AutoHydroponic_VGPBlueberry.labelOverride>Cultiva 256 moras azules en 6.5 días</AutoHydroponic_VGPBlueberry.labelOverride>
+  <AutoHydroponic_VGPBlueberrySm.description>Cultiva moras azules.</AutoHydroponic_VGPBlueberrySm.description>
+  <AutoHydroponic_VGPBlueberrySm.label>Cultivando moras azules</AutoHydroponic_VGPBlueberrySm.label>
+  <AutoHydroponic_VGPBlueberrySm.labelOverride>Cultiva 128 moras azules en 6.5 días</AutoHydroponic_VGPBlueberrySm.labelOverride>
+  <AutoHydroponic_VGPCactus.description>Cultiva frutos de cactus.</AutoHydroponic_VGPCactus.description>
+  <AutoHydroponic_VGPCactus.label>Cultivando frutos de cactus</AutoHydroponic_VGPCactus.label>
+  <AutoHydroponic_VGPCactus.labelOverride>Cultiva 96 frutos de cactus en 2.5 días</AutoHydroponic_VGPCactus.labelOverride>
+  <AutoHydroponic_VGPCactusSm.description>Cultiva frutos de cactus.</AutoHydroponic_VGPCactusSm.description>
+  <AutoHydroponic_VGPCactusSm.label>Cultivando frutos de cactus</AutoHydroponic_VGPCactusSm.label>
+  <AutoHydroponic_VGPCactusSm.labelOverride>Cultiva 48 frutos de cactus en 2.5 días</AutoHydroponic_VGPCactusSm.labelOverride>
+  <AutoHydroponic_VGPCloudberry.description>Cultiva camemoros.</AutoHydroponic_VGPCloudberry.description>
+  <AutoHydroponic_VGPCloudberry.label>Cultivando camemoros</AutoHydroponic_VGPCloudberry.label>
+  <AutoHydroponic_VGPCloudberry.labelOverride>Cultiva 224 camemoros en 6 días</AutoHydroponic_VGPCloudberry.labelOverride>
+  <AutoHydroponic_VGPCloudberrySm.description>Cultiva camemoros.</AutoHydroponic_VGPCloudberrySm.description>
+  <AutoHydroponic_VGPCloudberrySm.label>Cultivando camemoros</AutoHydroponic_VGPCloudberrySm.label>
+  <AutoHydroponic_VGPCloudberrySm.labelOverride>Cultiva 112 camemoros en 6 días</AutoHydroponic_VGPCloudberrySm.labelOverride>
+  <AutoHydroponic_VGPCocoa.description>Cultiva chocolate.</AutoHydroponic_VGPCocoa.description>
+  <AutoHydroponic_VGPCocoa.label>Cultivando chocolate</AutoHydroponic_VGPCocoa.label>
+  <AutoHydroponic_VGPCocoa.labelOverride>Cultiva 64 chocolate en 6 días</AutoHydroponic_VGPCocoa.labelOverride>
+  <AutoHydroponic_VGPCocoaSm.description>Cultiva chocolate.</AutoHydroponic_VGPCocoaSm.description>
+  <AutoHydroponic_VGPCocoaSm.label>Cultivando chocolate</AutoHydroponic_VGPCocoaSm.label>
+  <AutoHydroponic_VGPCocoaSm.labelOverride>Cultiva 32 chocolate en 6 días</AutoHydroponic_VGPCocoaSm.labelOverride>
+  <AutoHydroponic_VGPCoffee.description>Cultiva granos de café.</AutoHydroponic_VGPCoffee.description>
+  <AutoHydroponic_VGPCoffee.label>Cultivando granos de café</AutoHydroponic_VGPCoffee.label>
+  <AutoHydroponic_VGPCoffee.labelOverride>Cultiva 160 granos de café en 4.5 días</AutoHydroponic_VGPCoffee.labelOverride>
+  <AutoHydroponic_VGPCoffeeSm.description>Cultiva granos de café.</AutoHydroponic_VGPCoffeeSm.description>
+  <AutoHydroponic_VGPCoffeeSm.label>Cultivando granos de café</AutoHydroponic_VGPCoffeeSm.label>
+  <AutoHydroponic_VGPCoffeeSm.labelOverride>Cultiva 80 granos de café en 4.5 días</AutoHydroponic_VGPCoffeeSm.labelOverride>
+  <AutoHydroponic_VGPGooseberry.description>Cultiva grosellas.</AutoHydroponic_VGPGooseberry.description>
+  <AutoHydroponic_VGPGooseberry.label>Cultivando grosellas</AutoHydroponic_VGPGooseberry.label>
+  <AutoHydroponic_VGPGooseberry.labelOverride>Cultiva 224 grosellas en 6.25 días</AutoHydroponic_VGPGooseberry.labelOverride>
+  <AutoHydroponic_VGPGooseberrySm.description>Cultiva grosellas.</AutoHydroponic_VGPGooseberrySm.description>
+  <AutoHydroponic_VGPGooseberrySm.label>Cultivando grosellas</AutoHydroponic_VGPGooseberrySm.label>
+  <AutoHydroponic_VGPGooseberrySm.labelOverride>Cultiva 112 grosellas en 6.25 días</AutoHydroponic_VGPGooseberrySm.labelOverride>
+  <AutoHydroponic_VGPGrape.description>Cultiva uvas.</AutoHydroponic_VGPGrape.description>
+  <AutoHydroponic_VGPGrape.label>Cultivando uvas</AutoHydroponic_VGPGrape.label>
+  <AutoHydroponic_VGPGrape.labelOverride>Cultiva 256 uvas en 6.5 días</AutoHydroponic_VGPGrape.labelOverride>
+  <AutoHydroponic_VGPGrapeSm.description>Cultiva uvas.</AutoHydroponic_VGPGrapeSm.description>
+  <AutoHydroponic_VGPGrapeSm.label>Cultivando uvas</AutoHydroponic_VGPGrapeSm.label>
+  <AutoHydroponic_VGPGrapeSm.labelOverride>Cultiva 128 uvas en 6.5 días</AutoHydroponic_VGPGrapeSm.labelOverride>
+  <AutoHydroponic_VGPMushroom.description>Cultiva hongos.</AutoHydroponic_VGPMushroom.description>
+  <AutoHydroponic_VGPMushroom.label>Cultivando hongos</AutoHydroponic_VGPMushroom.label>
+  <AutoHydroponic_VGPMushroom.labelOverride>Cultiva 160 hongos en 4.75 días</AutoHydroponic_VGPMushroom.labelOverride>
+  <AutoHydroponic_VGPMushroomSm.description>Cultiva hongos.</AutoHydroponic_VGPMushroomSm.description>
+  <AutoHydroponic_VGPMushroomSm.label>Cultivando hongos</AutoHydroponic_VGPMushroomSm.label>
+  <AutoHydroponic_VGPMushroomSm.labelOverride>Cultiva 80 hongos en 4.75 días</AutoHydroponic_VGPMushroomSm.labelOverride>
+  <AutoHydroponic_VGPPineapple.description>Cultiva piñas.</AutoHydroponic_VGPPineapple.description>
+  <AutoHydroponic_VGPPineapple.label>Cultivando piñas</AutoHydroponic_VGPPineapple.label>
+  <AutoHydroponic_VGPPineapple.labelOverride>Cultiva 224 piñas en 5.75 días</AutoHydroponic_VGPPineapple.labelOverride>
+  <AutoHydroponic_VGPPineappleSm.description>Cultiva piñas.</AutoHydroponic_VGPPineappleSm.description>
+  <AutoHydroponic_VGPPineappleSm.label>Cultivando piñas</AutoHydroponic_VGPPineappleSm.label>
+  <AutoHydroponic_VGPPineappleSm.labelOverride>Cultiva 112 piñas en 5.75 días</AutoHydroponic_VGPPineappleSm.labelOverride>
+  <AutoHydroponic_VGPRedLentil.description>Cultiva lentejas rojas.</AutoHydroponic_VGPRedLentil.description>
+  <AutoHydroponic_VGPRedLentil.label>Cultivando lentejas rojas</AutoHydroponic_VGPRedLentil.label>
+  <AutoHydroponic_VGPRedLentil.labelOverride>Cultiva 192 lentejas rojas en 3.75 días</AutoHydroponic_VGPRedLentil.labelOverride>
+  <AutoHydroponic_VGPRedLentilSm.description>Cultiva lentejas rojas.</AutoHydroponic_VGPRedLentilSm.description>
+  <AutoHydroponic_VGPRedLentilSm.label>Cultivando lentejas rojas</AutoHydroponic_VGPRedLentilSm.label>
+  <AutoHydroponic_VGPRedLentilSm.labelOverride>Cultiva 96 lentejas rojas en 3.75 días</AutoHydroponic_VGPRedLentilSm.labelOverride>
+  <AutoHydroponic_VGPSnowbeet.description>Cultiva remolachas de nieve.</AutoHydroponic_VGPSnowbeet.description>
+  <AutoHydroponic_VGPSnowbeet.label>Cultivando remolachas de nieve</AutoHydroponic_VGPSnowbeet.label>
+  <AutoHydroponic_VGPSnowbeet.labelOverride>Cultiva 352 remolachas de nieve en 6 días</AutoHydroponic_VGPSnowbeet.labelOverride>
+  <AutoHydroponic_VGPSnowbeetSm.description>Cultiva remolachas de nieve.</AutoHydroponic_VGPSnowbeetSm.description>
+  <AutoHydroponic_VGPSnowbeetSm.label>Cultivando remolachas de nieve</AutoHydroponic_VGPSnowbeetSm.label>
+  <AutoHydroponic_VGPSnowbeetSm.labelOverride>Cultiva 176 remolachas de nieve en 6 días</AutoHydroponic_VGPSnowbeetSm.labelOverride>
+  <AutoHydroponic_VGPTea.description>Cultiva hojas de té.</AutoHydroponic_VGPTea.description>
+  <AutoHydroponic_VGPTea.label>Cultivando hojas de té</AutoHydroponic_VGPTea.label>
+  <AutoHydroponic_VGPTea.labelOverride>Cultiva 160 hojas de té en 4.25 días</AutoHydroponic_VGPTea.labelOverride>
+  <AutoHydroponic_VGPTeaSm.description>Cultiva hojas de té.</AutoHydroponic_VGPTeaSm.description>
+  <AutoHydroponic_VGPTeaSm.label>Cultivando hojas de té</AutoHydroponic_VGPTeaSm.label>
+  <AutoHydroponic_VGPTeaSm.labelOverride>Cultiva 80 hojas de té en 4.25 días</AutoHydroponic_VGPTeaSm.labelOverride>
+  <AutoHydroponic_VGPWatermelon.description>Cultiva sandías.</AutoHydroponic_VGPWatermelon.description>
+  <AutoHydroponic_VGPWatermelon.label>Cultivando sandías</AutoHydroponic_VGPWatermelon.label>
+  <AutoHydroponic_VGPWatermelon.labelOverride>Cultiva 192 sandías en 5 días</AutoHydroponic_VGPWatermelon.labelOverride>
+  <AutoHydroponic_VGPWatermelonSm.description>Cultiva sandías.</AutoHydroponic_VGPWatermelonSm.description>
+  <AutoHydroponic_VGPWatermelonSm.label>Cultivando sandías</AutoHydroponic_VGPWatermelonSm.label>
+  <AutoHydroponic_VGPWatermelonSm.labelOverride>Cultiva 96 sandías en 5 días</AutoHydroponic_VGPWatermelonSm.labelOverride>
+  <AutoHydroponic_VGPWildCloudberry.description>Cultiva camemoros silvestres.</AutoHydroponic_VGPWildCloudberry.description>
+  <AutoHydroponic_VGPWildCloudberry.label>Cultivando camemoros silvestres</AutoHydroponic_VGPWildCloudberry.label>
+  <AutoHydroponic_VGPWildCloudberry.labelOverride>Cultiva 224 camemoros silvestres en 6.25 días</AutoHydroponic_VGPWildCloudberry.labelOverride>
+  <AutoHydroponic_VGPWildCloudberrySm.description>Cultiva camemoros silvestres.</AutoHydroponic_VGPWildCloudberrySm.description>
+  <AutoHydroponic_VGPWildCloudberrySm.label>Cultivando camemoros silvestres</AutoHydroponic_VGPWildCloudberrySm.label>
+  <AutoHydroponic_VGPWildCloudberrySm.labelOverride>Cultiva 112 camemoros silvestres en 6.25 días</AutoHydroponic_VGPWildCloudberrySm.labelOverride>
+  <AutoHydroponic_VGPWildGooseberry.description>Cultiva grosellas silvestres.</AutoHydroponic_VGPWildGooseberry.description>
+  <AutoHydroponic_VGPWildGooseberry.label>Cultivando grosellas silvestres</AutoHydroponic_VGPWildGooseberry.label>
+  <AutoHydroponic_VGPWildGooseberry.labelOverride>Cultiva 224 grosellas silvestres en 6.25 días</AutoHydroponic_VGPWildGooseberry.labelOverride>
+  <AutoHydroponic_VGPWildGooseberrySm.description>Cultiva grosellas silvestres.</AutoHydroponic_VGPWildGooseberrySm.description>
+  <AutoHydroponic_VGPWildGooseberrySm.label>Cultivando grosellas silvestres</AutoHydroponic_VGPWildGooseberrySm.label>
+  <AutoHydroponic_VGPWildGooseberrySm.labelOverride>Cultiva 112 grosellas silvestres en 6.25 días</AutoHydroponic_VGPWildGooseberrySm.labelOverride>
+  <AutoHydroponic_VGPWildPineapple.description>Cultiva piñas silvestres.</AutoHydroponic_VGPWildPineapple.description>
+  <AutoHydroponic_VGPWildPineapple.label>Cultivando piñas silvestres</AutoHydroponic_VGPWildPineapple.label>
+  <AutoHydroponic_VGPWildPineapple.labelOverride>Cultiva 192 piñas silvestres en 5.75 días</AutoHydroponic_VGPWildPineapple.labelOverride>
+  <AutoHydroponic_VGPWildPineappleSm.description>Cultiva piñas silvestres.</AutoHydroponic_VGPWildPineappleSm.description>
+  <AutoHydroponic_VGPWildPineappleSm.label>Cultivando piñas silvestres</AutoHydroponic_VGPWildPineappleSm.label>
+  <AutoHydroponic_VGPWildPineappleSm.labelOverride>Cultiva 96 piñas silvestres en 5.75 días</AutoHydroponic_VGPWildPineappleSm.labelOverride>
+</LanguageData>

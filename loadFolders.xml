@@ -11,6 +11,7 @@
 		<li IfModActive="lingluo.giantcrop">1.6/Mods/GiantCrops</li>
 		<li IfModActive="vanillaexpanded.gravship">1.6/Mods/VGE</li>
 		<li IfModActive="dismarzero.vgp.vgpvegetablegarden">1.6/Mods/VGP</li>
+		<li IfModNotActive="dismarzero.vgp.vgpgardenfabrics">1.6/Mods/BaseFabrics</li>
 		<li IfModActive="dismarzero.vgp.vgpgardenfabrics">1.6/Mods/VGPFabrics</li>
 		<li IfModActive="dismarzero.vgp.vgpgardenmedicine">1.6/Mods/VGPMedicine</li>
 		<li IfModActive="dismarzero.vgp.vgpgardenresources">1.6/Mods/VGPResources</li>
